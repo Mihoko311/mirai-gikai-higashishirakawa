@@ -2,1220 +2,896 @@
   "sessions": [
     {
       "id": "r8-june",
-      "name": "令和8年池田町議会第2回定例会（6月定例会）",
+      "name": "令和8年第2回北方町議会定例会（6月定例会）",
       "kind": "定例会",
-      "starts_on": "2026-06-03",
-      "ends_on": "2026-06-12",
+      "starts_on": "2026-06-08",
+      "ends_on": "2026-06-18",
       "status": "held",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
       "sort_order": 1,
-      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、10月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。6月定例会は6月3日に開会し、6月12日に一般質問、委員長報告、採決を行って閉会しました。報告・選挙・議案あわせて13件を収録し、承認・選挙・同意・可決・原案可決となりました。一般質問は5人が行い、答弁要旨は議会だよりNo.201（2026年8月1日発行）に基づきます。議員別賛否は公式サイトで公表されていません。"
+      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。6月定例会は6月8日から18日まで開催され、6月15日に一般質問が行われました。同意1件・専決処分承認3件・議案8件の計12件を収録し、議会だよりVol.203（令和8年8月1日号）によれば全ての提出議案が全会一致で同意・承認・可決されました。一般質問は5人が行い、答弁要旨は議会だよりVol.203に基づきます。議員別賛否は公式サイトで公表されていません。"
     },
     {
-      "id": "r8-aug-rinji",
-      "name": "令和8年池田町議会第2回臨時会（8月臨時会）",
+      "id": "r8-august-extra",
+      "name": "令和8年第3回北方町議会臨時会（8月臨時会）",
       "kind": "臨時会",
-      "starts_on": "2026-08-03",
-      "ends_on": "2026-08-03",
+      "starts_on": "2026-08-18",
+      "ends_on": "2026-08-18",
       "status": "held",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/1/3713.html",
       "sort_order": 2,
-      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、10月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。8月3日の臨時会では、池田温泉施設条例の全部改正、指定管理者の指定、一般会計補正予算（第4号）の3件が審議され、いずれも可決されました。6月定例会の公共施設整備検討特別委員会で報告された池田温泉の方針を受けた案件です。議員別賛否は公式サイトで公表されていません。"
+      "summary": "8月18日に開会・閉会しました。公式の会期日程に開催は掲載されていますが、会議録ページ（令和8年12月22日更新）にこの臨時会の全議案と議決結果・会議録は掲載されておらず、付議案件の件名と結果は公式サイトで未公表のため、議案は収録できていません（収録済み分のみ）。議員別賛否は公式サイトで公表されていません。"
     },
     {
-      "id": "r8-sep",
-      "name": "令和8年池田町議会第3回定例会（9月定例会）",
+      "id": "r8-september",
+      "name": "令和8年第4回北方町議会定例会（9月定例会）",
       "kind": "定例会",
-      "starts_on": "2026-09-03",
-      "ends_on": "2026-09-14",
+      "starts_on": "2026-08-31",
+      "ends_on": "2026-09-11",
       "status": "held",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
       "sort_order": 3,
-      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、10月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。9月定例会は9月3日に開会し、9月14日に一般質問、委員長報告、採決を行って閉会しました。議案・意見・認定・報告あわせて21件を収録し、令和7年度決算9件は認定されました。一般質問は4人が行い、答弁要旨は議会だよりNo.202（2026年11月1日発行）に基づきます。同号には委員会質疑の要旨と、森政郎議員の陳謝処分をめぐる損害賠償請求を棄却した岐阜地裁判決（9月16日）の報告も掲載されています。議員別賛否は公式サイトで公表されていません。"
+      "summary": "8月31日から9月11日まで開催され、9月7日に一般質問、9月9日に決算審査特別委員会が行われました。同意1件・諮問1件・専決処分承認1件・議案10件・決算認定5件・発議1件の計19件を収録しました。令和7年度決算5件は原案認定、発議第2号「核廃絶を求める意見書について」は原案否決となりました。一般質問の質問者・項目・答弁要旨は、会議録と議会だより（最新はVol.203、令和8年8月号＝6月定例会分）が未公表のため収録できていません。議員別賛否は公式サイトで公表されていません。"
     },
     {
-      "id": "r8-oct-rinji",
-      "name": "令和8年池田町議会第3回臨時会（10月臨時会）",
-      "kind": "臨時会",
-      "starts_on": "2026-10-21",
-      "ends_on": "2026-10-21",
-      "status": "held",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/20261021.pdf",
-      "sort_order": 4,
-      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、10月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。10月21日の臨時会では、令和8年度一般会計補正予算（第6号）1件が審議され、可決されました。議員別賛否は公式サイトで公表されていません。"
-    },
-    {
-      "id": "r8-dec",
-      "name": "令和8年池田町議会第4回定例会（12月定例会）",
+      "id": "r8-december",
+      "name": "令和8年第5回北方町議会定例会（12月定例会）",
       "kind": "定例会",
-      "starts_on": "2026-12-01",
+      "starts_on": "2026-11-30",
       "ends_on": "2026-12-11",
       "status": "held",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
-      "sort_order": 5,
-      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、10月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。12月定例会は12月1日に開会し、12月11日に一般質問、委員長報告、採決を行って閉会しました。議案11件を収録し、原案可決・可決となりました。電子投票に関する条例（議第70号）は、9月定例会で岩谷真海議員が導入検討を質問した流れを受けたものです。一般質問は6人が行いましたが、議会だよりの12月定例会分は未発行のため、質問項目と答弁要旨は未公表です。議員別賛否は公式サイトで公表されていません。"
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
+      "sort_order": 4,
+      "summary": "11月30日から12月11日まで開催され、12月7日に一般質問が行われました。議案8件を収録し、全て原案可決となりました。一般質問の質問者・項目・答弁要旨は、会議録と議会だよりが未公表のため収録できていません。議員別賛否は公式サイトで公表されていません。"
     },
     {
-      "id": "r9-mar",
-      "name": "令和9年池田町議会第1回定例会（3月定例会・開催予定）",
+      "id": "r9-march",
+      "name": "令和9年3月定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003504.html",
-      "sort_order": 6,
-      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、10月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。令和9年3月定例会は開催予定としてのみ掲載します。日程・議案・一般質問者は公式サイトで未公表です。"
+      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/index.html",
+      "sort_order": 5,
+      "summary": "開催予定です。公式サイトの会期日程は令和8年第5回（12月）定例会までが掲載されており、令和9年3月定例会の日程・議案・質問者は未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "ikeda-r8-june-01",
+      "id": "kitagata-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "報第2号",
-      "kind": "報告",
-      "title": "専決処分事項（池田町税条例の一部を改正する条例について）の報告について",
-      "result": "承認",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
+      "number_label": "同意1号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命同意について",
+      "result": "原案同意",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "ikeda-r8-june-02",
+      "id": "kitagata-r8-june-02",
       "session_id": "r8-june",
-      "number_label": "報第3号",
-      "kind": "報告",
-      "title": "専決処分事項（池田町国民健康保険税条例の一部を改正する条例について）の報告について",
-      "result": "承認",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
+      "number_label": "承認2号",
+      "kind": "専決処分",
+      "title": "専決処分の承認を求めることについて（北方町税条例の一部を改正する条例）",
+      "result": "原案承認",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "ikeda-r8-june-03",
+      "id": "kitagata-r8-june-03",
       "session_id": "r8-june",
-      "number_label": "報第4号",
-      "kind": "報告",
-      "title": "専決処分事項（令和7年度池田町一般会計補正予算（第11号））の報告について",
-      "result": "承認",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
+      "number_label": "承認3号",
+      "kind": "専決処分",
+      "title": "専決処分の承認を求めることについて（北方町国民健康保険税条例の一部を改正する条例）",
+      "result": "原案承認",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "ikeda-r8-june-04",
+      "id": "kitagata-r8-june-04",
       "session_id": "r8-june",
-      "number_label": "報第5号",
-      "kind": "報告",
-      "title": "専決処分事項（令和8年度池田町一般会計補正予算（第2号））の報告について",
-      "result": "承認",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
+      "number_label": "承認4号",
+      "kind": "専決処分",
+      "title": "専決処分の承認を求めることについて（令和８年度北方町一般会計補正予算（第１号））",
+      "result": "原案承認",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "ikeda-r8-june-05",
+      "id": "kitagata-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "選第5号",
-      "kind": "選挙",
-      "title": "揖斐郡養基小学校、養基保育所組合議会議員の選挙について",
-      "result": "選挙",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
+      "number_label": "議案第14号",
+      "kind": "議案",
+      "title": "北方町印鑑条例の一部を改正する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "ikeda-r8-june-06",
+      "id": "kitagata-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "報第6号",
-      "kind": "報告",
-      "title": "令和7年度池田町一般会計繰越明許費繰越計算書について",
-      "result": "承認",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
+      "number_label": "議案第15号",
+      "kind": "議案",
+      "title": "北方町国民健康保険税条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "ikeda-r8-june-07",
+      "id": "kitagata-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "報第7号",
-      "kind": "報告",
-      "title": "令和7年度池田町公共下水道事業会計予算繰越計算書について",
-      "result": "承認",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
+      "number_label": "議案第16号",
+      "kind": "議案",
+      "title": "北方町消防団員等公務災害補償条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "ikeda-r8-june-08",
+      "id": "kitagata-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "議第51号",
-      "kind": "議案",
-      "title": "池田町農業委員会委員任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "ikeda-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議第52号",
+      "number_label": "議案第17号",
       "kind": "議案",
       "title": "工事請負契約の締結について",
-      "result": "可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "ikeda-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "議第53号",
-      "kind": "議案",
-      "title": "池田町防災会議条例の一部を改正する条例について",
       "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "ikeda-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議第54号",
-      "kind": "議案",
-      "title": "池田町消防団員等公務災害補償条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "ikeda-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "議第55号",
-      "kind": "議案",
-      "title": "池田町印鑑条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "ikeda-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "議第56号",
-      "kind": "議案",
-      "title": "令和8年度池田町一般会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "ikeda-r8-aug-rinji-01",
-      "session_id": "r8-aug-rinji",
-      "number_label": "議第57号",
-      "kind": "議案",
-      "title": "池田町温泉施設の設置及び管理に関する条例の全部を改正する条例について",
-      "result": "可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "ikeda-r8-aug-rinji-02",
-      "session_id": "r8-aug-rinji",
-      "number_label": "議第58号",
-      "kind": "議案",
-      "title": "指定管理者の指定について",
-      "result": "可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "ikeda-r8-aug-rinji-03",
-      "session_id": "r8-aug-rinji",
-      "number_label": "議第59号",
-      "kind": "議案",
-      "title": "令和8年度池田町一般会計補正予算（第4号）",
-      "result": "可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "ikeda-r8-sep-01",
-      "session_id": "r8-sep",
-      "number_label": "議第60号",
-      "kind": "議案",
-      "title": "池田町固定資産評価審査委員会委員選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "ikeda-r8-sep-02",
-      "session_id": "r8-sep",
-      "number_label": "意第2号",
-      "kind": "意見",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "同意",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "ikeda-r8-sep-03",
-      "session_id": "r8-sep",
-      "number_label": "議第61号",
-      "kind": "議案",
-      "title": "池田町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
-      "result": "可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "ikeda-r8-sep-04",
-      "session_id": "r8-sep",
-      "number_label": "議第62号",
-      "kind": "議案",
-      "title": "池田町防災会議条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "ikeda-r8-sep-05",
-      "session_id": "r8-sep",
-      "number_label": "議第63号",
-      "kind": "議案",
-      "title": "町道の路線認定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "ikeda-r8-sep-06",
-      "session_id": "r8-sep",
-      "number_label": "議第64号",
-      "kind": "議案",
-      "title": "令和7年度池田町水道事業会計未処分利益剰余金の処分について",
-      "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "ikeda-r8-sep-07",
-      "session_id": "r8-sep",
-      "number_label": "議第65号",
-      "kind": "議案",
-      "title": "池田町手数料条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "ikeda-r8-sep-08",
-      "session_id": "r8-sep",
-      "number_label": "認第1号",
-      "kind": "認定",
-      "title": "令和7年度池田町一般会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "ikeda-r8-sep-09",
-      "session_id": "r8-sep",
-      "number_label": "認第2号",
-      "kind": "認定",
-      "title": "令和7年度池田町国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "id": "kitagata-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議案第18号",
+      "kind": "議案",
+      "title": "令和８年度北方町一般会計補正予算（第２号）を定めるについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "ikeda-r8-sep-10",
-      "session_id": "r8-sep",
-      "number_label": "認第3号",
-      "kind": "認定",
-      "title": "令和7年度池田町後期高齢者医療事業特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "id": "kitagata-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議案第19号",
+      "kind": "議案",
+      "title": "令和８年度北方町国民健康保険特別会計補正予算（第１号）を定めるについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "ikeda-r8-sep-11",
-      "session_id": "r8-sep",
-      "number_label": "認第4号",
-      "kind": "認定",
-      "title": "令和7年度池田町温泉施設特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "id": "kitagata-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議案第20号",
+      "kind": "議案",
+      "title": "令和８年度北方町下水道事業会計補正予算（第１号）を定めるについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "ikeda-r8-sep-12",
-      "session_id": "r8-sep",
-      "number_label": "認第5号",
-      "kind": "認定",
-      "title": "令和7年度池田町小水力発電事業特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "id": "kitagata-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議案第21号",
+      "kind": "議案",
+      "title": "和解及び損害賠償の額を定めることについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "ikeda-r8-sep-13",
-      "session_id": "r8-sep",
-      "number_label": "認第6号",
-      "kind": "認定",
-      "title": "令和7年度池田町土地取得特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "id": "kitagata-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "同意第2号",
+      "kind": "同意",
+      "title": "教育委員会委員の任命同意について",
+      "result": "原案同意",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kitagata-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "諮問第１号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "原案適任",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "kitagata-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "承認第５号",
+      "kind": "専決処分",
+      "title": "専決処分の承認を求めることについて（令和８年度北方町下水道事業会計補正予算（第２号））",
+      "result": "原案承認",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "kitagata-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "議案第24号",
+      "kind": "議案",
+      "title": "北方町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "kitagata-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議案第25号",
+      "kind": "議案",
+      "title": "北方町職員等の旅費に関する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "kitagata-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議案第26号",
+      "kind": "議案",
+      "title": "北方町立学校施設使用条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "kitagata-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案第27号",
+      "kind": "議案",
+      "title": "北方町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "kitagata-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案第28号",
+      "kind": "議案",
+      "title": "北方町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "kitagata-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "令和８年度北方町一般会計補正予算（第４号）を定めるについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "kitagata-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "令和８年度北方町国民健康保険特別会計補正予算（第２号）を定めるについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "kitagata-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "令和８年度北方町後期高齢者医療特別会計補正予算（第１号）を定めるについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "kitagata-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "令和８年度北方町下水道事業会計補正予算（第３号）を定めるについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "kitagata-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "令和８年度北方町下水道事業会計補正予算（第４号）を定めるについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "ikeda-r8-sep-14",
-      "session_id": "r8-sep",
-      "number_label": "認第7号",
-      "kind": "認定",
-      "title": "令和7年度池田町水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "id": "kitagata-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "認定第１号",
+      "kind": "決算認定",
+      "title": "令和７年度北方町一般会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "ikeda-r8-sep-15",
-      "session_id": "r8-sep",
-      "number_label": "認第8号",
-      "kind": "認定",
-      "title": "令和7年度池田町農業集落排水事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "id": "kitagata-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "認定第２号",
+      "kind": "決算認定",
+      "title": "令和７年度北方町国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "ikeda-r8-sep-16",
-      "session_id": "r8-sep",
-      "number_label": "認第9号",
-      "kind": "認定",
-      "title": "令和7年度池田町公共下水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "id": "kitagata-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "認定第３号",
+      "kind": "決算認定",
+      "title": "令和７年度北方町後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "ikeda-r8-sep-17",
-      "session_id": "r8-sep",
-      "number_label": "報第8号",
-      "kind": "報告",
-      "title": "令和7年度池田町健全化判断比率の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "id": "kitagata-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "認定第４号",
+      "kind": "決算認定",
+      "title": "令和７年度北方町上水道事業会計利益の処分及び決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "ikeda-r8-sep-18",
-      "session_id": "r8-sep",
-      "number_label": "報第9号",
-      "kind": "報告",
-      "title": "令和7年度池田町資金不足比率の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "id": "kitagata-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "認定第５号",
+      "kind": "決算認定",
+      "title": "令和７年度北方町下水道事業会計利益の処分及び決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "ikeda-r8-sep-19",
-      "session_id": "r8-sep",
-      "number_label": "議第66号",
-      "kind": "議案",
-      "title": "令和8年度池田町一般会計補正予算（第5号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "id": "kitagata-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "発議第２号",
+      "kind": "発議",
+      "title": "核廃絶を求める意見書について",
+      "result": "原案否決",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "ikeda-r8-sep-20",
-      "session_id": "r8-sep",
-      "number_label": "議第67号",
+      "id": "kitagata-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "議案第34号",
       "kind": "議案",
-      "title": "令和8年度池田町国民健康保険特別会計補正予算（第1号）",
+      "title": "北方町議会議員の議員報酬、費用弁償及び期末手当に関する条例等の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "ikeda-r8-sep-21",
-      "session_id": "r8-sep",
-      "number_label": "議第68号",
-      "kind": "議案",
-      "title": "令和8年度池田町温泉施設特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "ikeda-r8-oct-rinji-01",
-      "session_id": "r8-oct-rinji",
-      "number_label": "議第69号",
-      "kind": "議案",
-      "title": "令和8年度池田町一般会計補正予算（第6号）",
-      "result": "可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/20261021.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "ikeda-r8-dec-01",
-      "session_id": "r8-dec",
-      "number_label": "議第70号",
+      "id": "kitagata-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "議案第35号",
       "kind": "議案",
-      "title": "池田町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例について",
+      "title": "北方町保育所の設置及び管理に関する条例を廃止する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "ikeda-r8-dec-02",
-      "session_id": "r8-dec",
-      "number_label": "議第71号",
-      "kind": "議案",
-      "title": "池田町温泉施設の設置及び管理に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "ikeda-r8-dec-03",
-      "session_id": "r8-dec",
-      "number_label": "議第72号",
+      "id": "kitagata-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "議案第36号",
       "kind": "議案",
-      "title": "池田町下水道条例の一部を改正する条例について",
+      "title": "北方町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "ikeda-r8-dec-04",
-      "session_id": "r8-dec",
-      "number_label": "議第73号",
+      "id": "kitagata-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議案第37号",
       "kind": "議案",
-      "title": "池田町福祉医療費助成に関する条例の一部を改正する条例について",
+      "title": "北方町福祉医療費助成に関する条例の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "ikeda-r8-dec-05",
-      "session_id": "r8-dec",
-      "number_label": "議第74号",
+      "id": "kitagata-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議案第38号",
       "kind": "議案",
-      "title": "池田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "title": "令和８年度北方町一般会計補正予算（第５号）を定めるについて",
       "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "ikeda-r8-dec-06",
-      "session_id": "r8-dec",
-      "number_label": "議第75号",
+      "id": "kitagata-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議案第39号",
       "kind": "議案",
-      "title": "池田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "title": "令和８年度北方町国民健康保険特別会計補正予算（第３号）を定めるについて",
       "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "ikeda-r8-dec-07",
-      "session_id": "r8-dec",
-      "number_label": "議第76号",
+      "id": "kitagata-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議案第40号",
       "kind": "議案",
-      "title": "池田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "title": "令和８年度北方町上水道事業会計補正予算（第１号）を定めるについて",
       "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "ikeda-r8-dec-08",
-      "session_id": "r8-dec",
-      "number_label": "議第77号",
+      "id": "kitagata-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議案第41号",
       "kind": "議案",
-      "title": "令和8年度池田町一般会計補正予算（第7号）",
+      "title": "令和８年度北方町下水道事業会計補正予算（第５号）を定めるについて",
       "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
       "source_is_pdf": true,
       "sort_order": 8
-    },
-    {
-      "id": "ikeda-r8-dec-09",
-      "session_id": "r8-dec",
-      "number_label": "議第78号",
-      "kind": "議案",
-      "title": "令和8年度池田町国民健康保険特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "ikeda-r8-dec-10",
-      "session_id": "r8-dec",
-      "number_label": "議第79号",
-      "kind": "議案",
-      "title": "令和8年度池田町温泉施設特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "ikeda-r8-dec-11",
-      "session_id": "r8-dec",
-      "number_label": "議第80号",
-      "kind": "議案",
-      "title": "令和8年度池田町一般会計補正予算（第8号）",
-      "result": "可決",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "ikeda-r8-june-01",
+      "bill_id": "kitagata-r8-june-01",
       "level": "normal",
-      "summary": "「専決処分事項（池田町税条例の一部を改正する条例について）の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第2号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「専決処分事項（池田町税条例の一部を改正する条例について）の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第2号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
+      "summary": "「農業委員会委員の任命同意について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に同意1号として掲載されています。結果は「原案同意」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命同意について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に同意1号として掲載されています。結果は「原案同意」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
     },
     {
-      "bill_id": "ikeda-r8-june-02",
+      "bill_id": "kitagata-r8-june-02",
       "level": "normal",
-      "summary": "「専決処分事項（池田町国民健康保険税条例の一部を改正する条例について）の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第3号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「専決処分事項（池田町国民健康保険税条例の一部を改正する条例について）の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第3号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
+      "summary": "「専決処分の承認を求めることについて（北方町税条例の一部を改正する条例）」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に承認2号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分の承認を求めることについて（北方町税条例の一部を改正する条例）」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に承認2号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
     },
     {
-      "bill_id": "ikeda-r8-june-03",
+      "bill_id": "kitagata-r8-june-03",
       "level": "normal",
-      "summary": "「専決処分事項（令和7年度池田町一般会計補正予算（第11号））の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第4号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「専決処分事項（令和7年度池田町一般会計補正予算（第11号））の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第4号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
+      "summary": "「専決処分の承認を求めることについて（北方町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に承認3号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分の承認を求めることについて（北方町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に承認3号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
     },
     {
-      "bill_id": "ikeda-r8-june-04",
+      "bill_id": "kitagata-r8-june-04",
       "level": "normal",
-      "summary": "「専決処分事項（令和8年度池田町一般会計補正予算（第2号））の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第5号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「専決処分事項（令和8年度池田町一般会計補正予算（第2号））の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第5号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
+      "summary": "「専決処分の承認を求めることについて（令和８年度北方町一般会計補正予算（第１号））」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に承認4号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分の承認を求めることについて（令和８年度北方町一般会計補正予算（第１号））」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に承認4号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
     },
     {
-      "bill_id": "ikeda-r8-june-05",
+      "bill_id": "kitagata-r8-june-05",
       "level": "normal",
-      "summary": "「揖斐郡養基小学校、養基保育所組合議会議員の選挙について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に選第5号として掲載されています。結果は「選挙」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「揖斐郡養基小学校、養基保育所組合議会議員の選挙について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に選第5号として掲載されています。結果は「選挙」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
+      "summary": "「北方町印鑑条例の一部を改正する条例の一部を改正する条例制定について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第14号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「北方町印鑑条例の一部を改正する条例の一部を改正する条例制定について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第14号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
     },
     {
-      "bill_id": "ikeda-r8-june-06",
+      "bill_id": "kitagata-r8-june-06",
       "level": "normal",
-      "summary": "「令和7年度池田町一般会計繰越明許費繰越計算書について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第6号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町一般会計繰越明許費繰越計算書について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第6号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
+      "summary": "「北方町国民健康保険税条例の一部を改正する条例制定について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第15号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「北方町国民健康保険税条例の一部を改正する条例制定について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第15号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
     },
     {
-      "bill_id": "ikeda-r8-june-07",
+      "bill_id": "kitagata-r8-june-07",
       "level": "normal",
-      "summary": "「令和7年度池田町公共下水道事業会計予算繰越計算書について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第7号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町公共下水道事業会計予算繰越計算書について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第7号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
+      "summary": "「北方町消防団員等公務災害補償条例の一部を改正する条例制定について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第16号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「北方町消防団員等公務災害補償条例の一部を改正する条例制定について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第16号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
     },
     {
-      "bill_id": "ikeda-r8-june-08",
+      "bill_id": "kitagata-r8-june-08",
       "level": "normal",
-      "summary": "「池田町農業委員会委員任命につき同意を求めることについて」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第51号として掲載されています。結果は「同意」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町農業委員会委員任命につき同意を求めることについて」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第51号として掲載されています。結果は「同意」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
+      "summary": "「工事請負契約の締結について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第17号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「工事請負契約の締結について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第17号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
     },
     {
-      "bill_id": "ikeda-r8-june-09",
+      "bill_id": "kitagata-r8-june-09",
       "level": "normal",
-      "summary": "「工事請負契約の締結について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第52号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「工事請負契約の締結について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第52号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
+      "summary": "「令和８年度北方町一般会計補正予算（第２号）を定めるについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第18号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和８年度北方町一般会計補正予算（第２号）を定めるについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第18号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
     },
     {
-      "bill_id": "ikeda-r8-june-10",
+      "bill_id": "kitagata-r8-june-10",
       "level": "normal",
-      "summary": "「池田町防災会議条例の一部を改正する条例について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第53号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町防災会議条例の一部を改正する条例について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第53号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
+      "summary": "「令和８年度北方町国民健康保険特別会計補正予算（第１号）を定めるについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第19号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和８年度北方町国民健康保険特別会計補正予算（第１号）を定めるについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第19号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
     },
     {
-      "bill_id": "ikeda-r8-june-11",
+      "bill_id": "kitagata-r8-june-11",
       "level": "normal",
-      "summary": "「池田町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第54号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第54号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
+      "summary": "「令和８年度北方町下水道事業会計補正予算（第１号）を定めるについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第20号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和８年度北方町下水道事業会計補正予算（第１号）を定めるについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第20号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
     },
     {
-      "bill_id": "ikeda-r8-june-12",
+      "bill_id": "kitagata-r8-june-12",
       "level": "normal",
-      "summary": "「池田町印鑑条例の一部を改正する条例について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第55号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町印鑑条例の一部を改正する条例について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第55号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
+      "summary": "「和解及び損害賠償の額を定めることについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第21号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「和解及び損害賠償の額を定めることについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第21号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
     },
     {
-      "bill_id": "ikeda-r8-june-13",
+      "bill_id": "kitagata-r8-september-01",
       "level": "normal",
-      "summary": "「令和8年度池田町一般会計補正予算（第3号）」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第56号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和8年度池田町一般会計補正予算（第3号）」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第56号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
+      "summary": "「教育委員会委員の任命同意について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に同意第2号として掲載されています。結果は「原案同意」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「教育委員会委員の任命同意について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に同意第2号として掲載されています。結果は「原案同意」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-aug-rinji-01",
+      "bill_id": "kitagata-r8-september-02",
       "level": "normal",
-      "summary": "「池田町温泉施設の設置及び管理に関する条例の全部を改正する条例について」は、令和8年池田町議会第2回臨時会（8月臨時会）の公式資料に議第57号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町温泉施設の設置及び管理に関する条例の全部を改正する条例について」は、令和8年池田町議会第2回臨時会（8月臨時会）の公式資料に議第57号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf"
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に諮問第１号として掲載されています。結果は「原案適任」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に諮問第１号として掲載されています。結果は「原案適任」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-aug-rinji-02",
+      "bill_id": "kitagata-r8-september-03",
       "level": "normal",
-      "summary": "「指定管理者の指定について」は、令和8年池田町議会第2回臨時会（8月臨時会）の公式資料に議第58号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「指定管理者の指定について」は、令和8年池田町議会第2回臨時会（8月臨時会）の公式資料に議第58号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf"
+      "summary": "「専決処分の承認を求めることについて（令和８年度北方町下水道事業会計補正予算（第２号））」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に承認第５号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分の承認を求めることについて（令和８年度北方町下水道事業会計補正予算（第２号））」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に承認第５号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-aug-rinji-03",
+      "bill_id": "kitagata-r8-september-04",
       "level": "normal",
-      "summary": "「令和8年度池田町一般会計補正予算（第4号）」は、令和8年池田町議会第2回臨時会（8月臨時会）の公式資料に議第59号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和8年度池田町一般会計補正予算（第4号）」は、令和8年池田町議会第2回臨時会（8月臨時会）の公式資料に議第59号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf"
+      "summary": "「北方町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第24号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「北方町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第24号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-01",
+      "bill_id": "kitagata-r8-september-05",
       "level": "normal",
-      "summary": "「池田町固定資産評価審査委員会委員選任につき同意を求めることについて」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第60号として掲載されています。結果は「同意」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町固定資産評価審査委員会委員選任につき同意を求めることについて」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第60号として掲載されています。結果は「同意」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「北方町職員等の旅費に関する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第25号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「北方町職員等の旅費に関する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第25号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-02",
+      "bill_id": "kitagata-r8-september-06",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に意第2号として掲載されています。結果は「同意」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に意第2号として掲載されています。結果は「同意」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「北方町立学校施設使用条例の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第26号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「北方町立学校施設使用条例の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第26号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-03",
+      "bill_id": "kitagata-r8-september-07",
       "level": "normal",
-      "summary": "「池田町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第61号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第61号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「北方町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第27号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「北方町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第27号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-04",
+      "bill_id": "kitagata-r8-september-08",
       "level": "normal",
-      "summary": "「池田町防災会議条例の一部を改正する条例について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第62号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町防災会議条例の一部を改正する条例について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第62号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「北方町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第28号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「北方町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第28号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-05",
+      "bill_id": "kitagata-r8-september-09",
       "level": "normal",
-      "summary": "「町道の路線認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第63号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「町道の路線認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第63号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「令和８年度北方町一般会計補正予算（第４号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第29号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和８年度北方町一般会計補正予算（第４号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第29号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-06",
+      "bill_id": "kitagata-r8-september-10",
       "level": "normal",
-      "summary": "「令和7年度池田町水道事業会計未処分利益剰余金の処分について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第64号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町水道事業会計未処分利益剰余金の処分について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第64号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「令和８年度北方町国民健康保険特別会計補正予算（第２号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第30号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和８年度北方町国民健康保険特別会計補正予算（第２号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第30号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-07",
+      "bill_id": "kitagata-r8-september-11",
       "level": "normal",
-      "summary": "「池田町手数料条例の一部を改正する条例について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第65号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町手数料条例の一部を改正する条例について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第65号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「令和８年度北方町後期高齢者医療特別会計補正予算（第１号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第31号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和８年度北方町後期高齢者医療特別会計補正予算（第１号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第31号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-08",
+      "bill_id": "kitagata-r8-september-12",
       "level": "normal",
-      "summary": "「令和7年度池田町一般会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第1号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町一般会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第1号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「令和８年度北方町下水道事業会計補正予算（第３号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第32号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和８年度北方町下水道事業会計補正予算（第３号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第32号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-09",
+      "bill_id": "kitagata-r8-september-13",
       "level": "normal",
-      "summary": "「令和7年度池田町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第2号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第2号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「令和８年度北方町下水道事業会計補正予算（第４号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第33号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和８年度北方町下水道事業会計補正予算（第４号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第33号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-10",
+      "bill_id": "kitagata-r8-september-14",
       "level": "normal",
-      "summary": "「令和7年度池田町後期高齢者医療事業特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第3号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町後期高齢者医療事業特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第3号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「令和７年度北方町一般会計歳入歳出決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第１号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和７年度北方町一般会計歳入歳出決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第１号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-11",
+      "bill_id": "kitagata-r8-september-15",
       "level": "normal",
-      "summary": "「令和7年度池田町温泉施設特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第4号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町温泉施設特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第4号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「令和７年度北方町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第２号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和７年度北方町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第２号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-12",
+      "bill_id": "kitagata-r8-september-16",
       "level": "normal",
-      "summary": "「令和7年度池田町小水力発電事業特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第5号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町小水力発電事業特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第5号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「令和７年度北方町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第３号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和７年度北方町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第３号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-13",
+      "bill_id": "kitagata-r8-september-17",
       "level": "normal",
-      "summary": "「令和7年度池田町土地取得特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第6号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町土地取得特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第6号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「令和７年度北方町上水道事業会計利益の処分及び決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第４号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和７年度北方町上水道事業会計利益の処分及び決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第４号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-14",
+      "bill_id": "kitagata-r8-september-18",
       "level": "normal",
-      "summary": "「令和7年度池田町水道事業会計決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町水道事業会計決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「令和７年度北方町下水道事業会計利益の処分及び決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第５号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和７年度北方町下水道事業会計利益の処分及び決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第５号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-15",
+      "bill_id": "kitagata-r8-september-19",
       "level": "normal",
-      "summary": "「令和7年度池田町農業集落排水事業会計決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町農業集落排水事業会計決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「核廃絶を求める意見書について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に発議第２号として掲載されています。結果は「原案否決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「核廃絶を求める意見書について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に発議第２号として掲載されています。結果は「原案否決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-16",
+      "bill_id": "kitagata-r8-december-01",
       "level": "normal",
-      "summary": "「令和7年度池田町公共下水道事業会計決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町公共下水道事業会計決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「北方町議会議員の議員報酬、費用弁償及び期末手当に関する条例等の一部を改正する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第34号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「北方町議会議員の議員報酬、費用弁償及び期末手当に関する条例等の一部を改正する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第34号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-17",
+      "bill_id": "kitagata-r8-december-02",
       "level": "normal",
-      "summary": "「令和7年度池田町健全化判断比率の報告について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に報第8号として掲載されています。結果は「報告」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町健全化判断比率の報告について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に報第8号として掲載されています。結果は「報告」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「北方町保育所の設置及び管理に関する条例を廃止する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第35号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「北方町保育所の設置及び管理に関する条例を廃止する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第35号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-18",
+      "bill_id": "kitagata-r8-december-03",
       "level": "normal",
-      "summary": "「令和7年度池田町資金不足比率の報告について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に報第9号として掲載されています。結果は「報告」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度池田町資金不足比率の報告について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に報第9号として掲載されています。結果は「報告」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「北方町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第36号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「北方町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第36号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-19",
+      "bill_id": "kitagata-r8-december-04",
       "level": "normal",
-      "summary": "「令和8年度池田町一般会計補正予算（第5号）」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第66号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和8年度池田町一般会計補正予算（第5号）」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第66号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「北方町福祉医療費助成に関する条例の一部を改正する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第37号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「北方町福祉医療費助成に関する条例の一部を改正する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第37号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-20",
+      "bill_id": "kitagata-r8-december-05",
       "level": "normal",
-      "summary": "「令和8年度池田町国民健康保険特別会計補正予算（第1号）」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第67号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和8年度池田町国民健康保険特別会計補正予算（第1号）」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第67号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「令和８年度北方町一般会計補正予算（第５号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第38号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和８年度北方町一般会計補正予算（第５号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第38号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-sep-21",
+      "bill_id": "kitagata-r8-december-06",
       "level": "normal",
-      "summary": "「令和8年度池田町温泉施設特別会計補正予算（第1号）」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和8年度池田町温泉施設特別会計補正予算（第1号）」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+      "summary": "「令和８年度北方町国民健康保険特別会計補正予算（第３号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第39号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和８年度北方町国民健康保険特別会計補正予算（第３号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第39号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-oct-rinji-01",
+      "bill_id": "kitagata-r8-december-07",
       "level": "normal",
-      "summary": "「令和8年度池田町一般会計補正予算（第6号）」は、令和8年池田町議会第3回臨時会（10月臨時会）の公式資料に議第69号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和8年度池田町一般会計補正予算（第6号）」は、令和8年池田町議会第3回臨時会（10月臨時会）の公式資料に議第69号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/20261021.pdf"
+      "summary": "「令和８年度北方町上水道事業会計補正予算（第１号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第40号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和８年度北方町上水道事業会計補正予算（第１号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第40号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
     },
     {
-      "bill_id": "ikeda-r8-dec-01",
+      "bill_id": "kitagata-r8-december-08",
       "level": "normal",
-      "summary": "「池田町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
-    },
-    {
-      "bill_id": "ikeda-r8-dec-02",
-      "level": "normal",
-      "summary": "「池田町温泉施設の設置及び管理に関する条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町温泉施設の設置及び管理に関する条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
-    },
-    {
-      "bill_id": "ikeda-r8-dec-03",
-      "level": "normal",
-      "summary": "「池田町下水道条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町下水道条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
-    },
-    {
-      "bill_id": "ikeda-r8-dec-04",
-      "level": "normal",
-      "summary": "「池田町福祉医療費助成に関する条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第73号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町福祉医療費助成に関する条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第73号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
-    },
-    {
-      "bill_id": "ikeda-r8-dec-05",
-      "level": "normal",
-      "summary": "「池田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
-    },
-    {
-      "bill_id": "ikeda-r8-dec-06",
-      "level": "normal",
-      "summary": "「池田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
-    },
-    {
-      "bill_id": "ikeda-r8-dec-07",
-      "level": "normal",
-      "summary": "「池田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第76号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「池田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第76号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
-    },
-    {
-      "bill_id": "ikeda-r8-dec-08",
-      "level": "normal",
-      "summary": "「令和8年度池田町一般会計補正予算（第7号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第77号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和8年度池田町一般会計補正予算（第7号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第77号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
-    },
-    {
-      "bill_id": "ikeda-r8-dec-09",
-      "level": "normal",
-      "summary": "「令和8年度池田町国民健康保険特別会計補正予算（第2号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和8年度池田町国民健康保険特別会計補正予算（第2号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
-    },
-    {
-      "bill_id": "ikeda-r8-dec-10",
-      "level": "normal",
-      "summary": "「令和8年度池田町温泉施設特別会計補正予算（第2号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和8年度池田町温泉施設特別会計補正予算（第2号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
-    },
-    {
-      "bill_id": "ikeda-r8-dec-11",
-      "level": "normal",
-      "summary": "「令和8年度池田町一般会計補正予算（第8号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第80号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和8年度池田町一般会計補正予算（第8号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第80号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
+      "summary": "「令和８年度北方町下水道事業会計補正予算（第５号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第41号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和８年度北方町下水道事業会計補正予算（第５号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第41号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "林孝英",
+      "member_name": "安藤浩孝",
       "faction": null,
       "topics": [
-        "部活動遠征時の安全確保と町の責任のある体制について",
-        "スケートボード施設の設置について"
+        "「地域再生計画」南東部まちづくり構想について"
       ],
-      "answer_summary": "部活動の遠征や大会の送迎は顧問を含む教職員が行わず、近場の送迎は保護者が実地しているとし、県のガイドラインは公共交通機関の利用と貸切バス、保護者の送迎を基本としていると答えました。町は各クラブに運営負担金を出しており、安全・安心な活動となるよう情報共有も含め対応していくとしました。スケートボードについては、公共施設での遊びとしての利用を原則禁止している一方、スポーツとしての価値の高まりは認識しているとし、専用施設の整備は利用者確保と持続性、町民の理解と応援、予算の課題があると答えました（議会だよりNo.201）。",
+      "answer_summary": "イオンタウン全面オープンを受けた南東部開発事業について、企業誘致エリアへの大洋電機・プレミアムウォーターの進出は新たな雇用創出と安定的な税収により持続可能なまちづくりの土台の一つになっているとし、開店は遅れたが「終わりよければ全てよし」と答えました。広域交流拠点の決算額は合計約27億7,120万円、今後の税収見込みは合計約4,000万円としました。イオンタウンへの事業用定期借地権は2026年3月24日開始・2050年度までで、年額地代は約1,307円／㎡です。アグリ新産業エリアは法規制やインフラ整備の壁で思うように進展しておらず、農業者等の意向確認の中で方向性を見直していくと答えました（議会だよりVol.203）。",
       "notice_only": false,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3667/No.201.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/202608Kita_Gikai-2.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "大西照彦",
+      "member_name": "古野裕美子",
       "faction": null,
       "topics": [
-        "自転車の交通ルールが改正され、小中学生への指導方法について",
-        "役場開庁時間の変更とセキュリティについて"
+        "住民主体のまちづくりと地域コミュニティの活性化について",
+        "小児科・産婦人科のオンライン相談事業について"
       ],
-      "answer_summary": "自転車の交通ルール改正は16歳以上が対象で、小中学生には交通安全教育や街頭指導、自転車の乗り方・交通ルールとマナーの指導・啓発を行っていると答えました。昨年度は生徒会主体で通学路の危険箇所マップを作成し、今後は実体験を元に命の大切さを学ぶ授業を開催する予定としました。役場開庁時間は令和8年4月10日から9時〜16時30分に変更され、短縮時間の来庁者は全体の11％という調査結果等を踏まえたと説明し、セキュリティは職員出入口の電子錠化や監視カメラの解像度向上を進めていると答えました（議会だよりNo.201）。",
+      "answer_summary": "女性神輿をはじめとする住民主体の活動は地域コミュニティを活性化させ人と人とのつながりを深める大変意義のある活動とし、今後も行政として後押しできる範囲で協力を惜しまないと答えました。助成申請は令和6年度5件・採択5件、令和7年度5件・採択4件、令和8年度3件・採択3件で、プレゼン形式は審査会でのプレッシャーも考慮し慎重に検討、募集は当初申請が少なかった場合に2次募集を行うなど検討するとしました。オンライン相談は、近隣に医療機関が多く子ども医療電話相談なども充実しているため現時点で民間のオンライン相談サービスを導入する予定はないが、研究と既存体制の充実に努めると答えました（議会だよりVol.203）。",
       "notice_only": false,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3667/No.201.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/202608Kita_Gikai-2.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "河野直人",
+      "member_name": "井野勝已",
       "faction": null,
       "topics": [
-        "展望を楽しめる散策・周遊コースの整備について（願成寺古墳群〜大津谷公園）",
-        "『宮地清流発電所』の広報・整備について"
+        "旧本巣消防事務組合施設について",
+        "旧西小学校跡地問題について",
+        "紫外線・猛暑対策について"
       ],
-      "answer_summary": "願成寺古墳群は7haの範囲に100基を超える古墳があり、県では最大級の古墳群として昭和44年に県の史跡に指定されていると説明し、史跡保全に支障のない範囲で歩行環境や見通しの改善、案内看板や周遊ルート情報の充実、歩道の維持管理強化に努めていくと答えました。宮地清流発電所については、現地に施設の概要や仕組みを説明したパネルの設置、既設看板の改修、紹介パンフレットの配布など広報活動に取り組んでいくと答えました（議会だよりNo.201）。",
+      "answer_summary": "旧本巣消防施設は本巣市との協議を継続中で売却の方針を確認しており、共有持分は土地・建物とも本巣市69.3％・北方町30.7％で、跡地処分時は持分割合で精算する予定と答えました。旧西小学校跡地は出店意向のある大手スーパーと協議中で、中東情勢の悪化による資材価格高騰で出店者が慎重になり最後の詰めの協議が長引いているとしました。紫外線対策は帽子や日傘の使用などを指導し、サングラスは禁止していないが学校として推進はしておらず、学校医の意見を基に取扱いを検討すると答えました（議会だよりVol.203）。",
       "notice_only": false,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3667/No.201.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/202608Kita_Gikai-2.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "森政郎",
+      "member_name": "河村正通",
       "faction": null,
       "topics": [
-        "小・中学校クラブ活動等の移動手段について",
-        "クマ対策",
-        "防災ラジオと屋外防災行政無線"
+        "北方まつりについて"
       ],
-      "answer_summary": "クラブ活動等の移動は公共交通、貸切バス、保護者送迎を基本とし、地域クラブは学校管理下ではないため教育委員会は関与していないと答えました。各クラブの運営負担金は今年度増額したが、今後も検討していくとしました。クマ対策では、緊急銃猟マニュアル運用と捕獲者出動手当は4月より3町で統一対応とし、関係区長や猟友会等へ情報提供していると答えました。防災ラジオと屋外防災行政無線は定時・臨時・緊急放送に分類し、運用基準の見直しを検討していると答えました（議会だよりNo.201）。",
+      "answer_summary": "担ぎ手不足などで練り歩きの神輿が減少していることに危機感を持っているとし、今後は町が事前に各自治会ごとのニーズ調査を行い、その情報を自治会別に整理して広報・ホームページなどで周知することで、神輿を担ぎたい人が直接各自治会とコンタクトできる仕組みを構築したいと答えました。各自治会・実行委員会との調整や担ぎ手募集の条件・安全管理の検討が必要だが前向きに進めていくとしました（議会だよりVol.203）。",
       "notice_only": false,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3667/No.201.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/202608Kita_Gikai-2.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "野網義一",
+      "member_name": "石井伸弘",
       "faction": null,
       "topics": [
-        "大津谷公園（宮地地区農村基盤総合整備事業）の改善を",
-        "願成寺町営住宅（空き家26戸）目的外使用で入居増を",
-        "宮地小の複式学級の解消を小規模特認校制度の導入で"
+        "消防水利用井戸・防災用井戸の管理状況について",
+        "公共施設利用のキャッシュレス化について",
+        "北方学園における闇バイト加担防止教育の取り組みについて"
       ],
-      "answer_summary": "大津谷公園は次年度以降に樹木等の伐採・剪定を行い、使用できないベンチは撤去、トイレは不具合等があれば修繕対応し、更新も含め検討すると答えました。願成寺町営住宅は72戸中26戸が空き家で、真に住宅を必要とする方が入居できる環境を維持しつつ、目的外使用は他市町の事例も参考に検討するとし、即入居可能なのは4戸と答えました。小規模特認校制度については、通学区域の決定は町教育委員会の専決事項であり、メリットがあるか議論していると答えました（議会だよりNo.201）。",
+      "answer_summary": "消防水利用井戸は特殊井戸74箇所・掘り抜き井戸36箇所の合計110箇所で利用不可能なものはなく、月1回の点検や消防団の井戸替えで維持管理していると答えました。防災用井戸は合計9箇所のうち中央公園の1箇所が使用できず、部品供給がないため廃止を含めて検討しているとしました。公共施設のキャッシュレス化は、公共施設予約システムの再構築の中で使用料支払いのキャッシュレス化も含め全庁的に協議しており、最小経費・最大効果を念頭に慎重に検討すると答えました。闇バイト防止教育は、ポスターや動画を活用して見破るポイントや応募の危険性を説明し、長期休業前には「くらしの約束」に記述して保護者とも共有しているとしました（議会だよりVol.203）。",
       "notice_only": false,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3667/No.201.pdf",
+      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/202608Kita_Gikai-2.pdf",
       "sort_order": 5
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "岩谷真海",
-      "faction": null,
-      "topics": [
-        "電子投票導入に向けた検討を"
-      ],
-      "answer_summary": "電子投票は投票所へ出向きタブレットで候補者を選択する方式で、開票はUSBメモリーにより2万票を7分程度で集計でき、無効票や疑問票がなくなると説明しました。費用は機器のリース代等で800万円程度、国の特別交付税が750万円程度見込めるとし、令和8年度中に条例制定をし、令和10年予定の町議会議員選挙・町長選挙において電子投票を実施できるよう進めていくと答えました。有権者への広報として、事前に電子投票を体験する日を数日間設ける予定としました（議会だよりNo.202）。",
-      "notice_only": false,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3736/No.202.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "八田隆士",
-      "faction": null,
-      "topics": [
-        "住民サービスの向上",
-        "命を守る先手の安全・防災対策"
-      ],
-      "answer_summary": "コンビニ交付の利用率は令和6年度15.96％で全国平均27.6％を下回っており、利用方法が分からないことが要因の一つと分析し、広報や窓口での周知、実機を使った体験の機会を設けることも有効と考えると答えました。台風等では気象情報を踏まえ教育委員会と校長会が協議して臨時休校等を決定し、猛暑対策では小学1年生への日傘支給に加え特別教室への空調機設置を進めるとしました。災害時協力井戸は今年度から井戸の現況調査を進めており、登録・公表や要綱整備を含め前向きに検討すると答えました（議会だよりNo.202）。",
-      "notice_only": false,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3736/No.202.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "森政郎",
-      "faction": null,
-      "topics": [
-        "大規模災害対策",
-        "池田山断層の直下型地震対策",
-        "クマ被害対策"
-      ],
-      "answer_summary": "洪水ハザードマップは一級河川の浸水を想定し、杭瀬川は概ね千年に1回規模の降雨（1日総雨量812mm）を想定していると答えました。水道施設の耐震化計画は10年間で延長3,138m、工事費5億円の概要が示されました。池田山断層はSランクとされ、直下型地震への備えとして家具固定、食品・飲料水・日用品の備蓄、避難経路の確認を推進し、感震ブレーカー支援制度を県の補助金制度を早期導入していくと答えました。クマ被害対策ではパトロール継続と箱罠・監視用トレイルカメラ設置、個体数調査は来年度から国が実施し、生息分布・推定個体数・捕獲目標数で適正な管理体制を図るとしました（議会だよりNo.202）。",
-      "notice_only": false,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3736/No.202.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "野網義一",
-      "faction": null,
-      "topics": [
-        "熊本地震を教訓として（避難所の食事対応・災害時協力井戸の確保、水道の計画的な耐震化、避難所の小学校体育館にエアコン設置、災害ゴミ置き場の確保・車中泊所の確保）",
-        "住民基本台帳の自衛隊への名簿提供除外申請を認めよ"
-      ],
-      "answer_summary": "避難所の食対応はキッチンカー組合と協議中で、給食センターの業務委託業者とは災害時の給食支援を協定済みと答えました。災害対応用井戸を公共施設の敷地内に設置することは有効だが、水質の安全性や停電時に利用可能な手動ポンプの併設等課題が多いため慎重に検討するとしました。体育館のエアコンは必要性は認識しており、どここの体育館から整備するかなど検討すると答えました。車中泊は池田温泉の指定管理者と災害時非常対応は事前協議済み、災害ゴミ置き場は池田公園北側の土地も利用指定して利用するとしました。自衛隊への名簿提供については、町長は自衛隊には公益性があり該当者には案内が行くのでご自身で判断を願うとし、除外申請制度については今後検討すると答えました（議会だよりNo.202）。",
-      "notice_only": false,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3736/No.202.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "河野直人",
-      "faction": null,
-      "topics": [
-        "一般質問（質問項目は公式サイトで未公表）"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003435.html",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "林孝英",
-      "faction": null,
-      "topics": [
-        "一般質問（質問項目は公式サイトで未公表）"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003435.html",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "大西照彦",
-      "faction": null,
-      "topics": [
-        "一般質問（質問項目は公式サイトで未公表）"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003435.html",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "八田隆士",
-      "faction": null,
-      "topics": [
-        "一般質問（質問項目は公式サイトで未公表）"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003435.html",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "森政郎",
-      "faction": null,
-      "topics": [
-        "一般質問（質問項目は公式サイトで未公表）"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003435.html",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "野網義一",
-      "faction": null,
-      "topics": [
-        "一般質問（質問項目は公式サイトで未公表）"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003435.html",
-      "sort_order": 6
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "八田隆士",
+      "name": "古野裕美子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
+      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
     },
     {
       "seat_number": 2,
-      "name": "林孝英",
+      "name": "朝日智哉",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
+      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
     },
     {
       "seat_number": 3,
-      "name": "河野直人",
+      "name": "河村正通",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
+      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
     },
     {
       "seat_number": 4,
-      "name": "内藤孝義",
+      "name": "石井伸弘",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
-    },
-    {
-      "seat_number": 5,
-      "name": "大西照彦",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
+      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
     },
     {
       "seat_number": 6,
-      "name": "重綱秀次",
+      "name": "杉本真由美",
       "role": "議長",
       "faction": null,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
+      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
     },
     {
       "seat_number": 7,
-      "name": "森政郎",
-      "role": null,
+      "name": "安藤哲雄",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
+      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
     },
     {
       "seat_number": 8,
-      "name": "臼井幹夫",
-      "role": "副議長",
+      "name": "鈴木浩之",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
+      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
     },
     {
       "seat_number": 9,
-      "name": "岩谷真海",
+      "name": "安藤浩孝",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
+      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
     },
     {
       "seat_number": 10,
-      "name": "野網義一",
+      "name": "井野勝已",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
+      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
     }
   ]
 }
