@@ -1,1101 +1,949 @@
 {
- "sessions": [
-  {
-   "id": "r8-june",
-   "name": "令和8年第3回揖斐川町議会（6月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-06-05",
-   "ends_on": "2026-06-12",
-   "status": "held",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "sort_order": 1,
-   "summary": "令和8年度の流れ：6月定例会（第3回）、9月定例会（第4回・令和7年度決算認定）、12月定例会（第5回）と続き、令和9年3月定例会が開催予定です。6月定例会は6月5日から12日までの8日間の会期で開催され、承認案件4件・報告案件2件・条例案件2件・予算案件2件・その他案件11件の計21案件が提出されました。初日に17案件が可決・承認・同意され、常任委員会に付託された4議案も最終日にいずれも原案のとおり可決されました。6月11日に3名が一般質問を行い、答弁要旨は議会だより（広報いびがわ令和8年8月号）に基づきます。議会だよりは「案件の主な内容」の掲載で、承認案件4件・報告案件2件の件名と各案件の議案番号は公式サイトで未公表のため、件名が公表されている15件を収録しています。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r8-september",
-   "name": "令和8年第4回揖斐川町議会（9月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-09-04",
-   "ends_on": "2026-09-11",
-   "status": "held",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "sort_order": 2,
-   "summary": "令和8年度の流れ：6月定例会（第3回）、9月定例会（第4回・令和7年度決算認定）、12月定例会（第5回）と続き、令和9年3月定例会が開催予定です。9月定例会は9月4日から11日までの8日間の会期で開催され、承認案件1件・報告案件3件・条例案件3件・予算案件5件・決算案件15件など合計34議案が提出されました。決算特別委員会（9月7日）で令和7年度15会計の決算が審査され、最終日にすべての議案が原案のとおり可決され、決算は認定されました。9月10日に3名が一般質問を行い、答弁要旨は議会だより（広報いびがわ令和8年11月号）に基づきます。各案件の議案番号は公式サイトで未公表です。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r8-december",
-   "name": "令和8年第5回揖斐川町議会（12月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-12-04",
-   "ends_on": "2026-12-11",
-   "status": "held",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/5588.html",
-   "sort_order": 3,
-   "summary": "令和8年度の流れ：6月定例会（第3回）、9月定例会（第4回・令和7年度決算認定）、12月定例会（第5回）と続き、令和9年3月定例会が開催予定です。12月定例会は公式「令和8年 活動報告・日程」により12月4日に初日、12月7日に総務文教・民生建設常任委員会、12月10日に一般質問、12月11日に最終日が開かれたことが確認できます。議会だより（広報いびがわ）への掲載は令和9年1月号までなく、提出案件・議決結果・一般質問の質問者と答弁要旨は公式サイトで未公表のため、案件と質問は収録していません。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r9-march",
-   "name": "令和9年3月定例会",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1481.html",
-   "sort_order": 4,
-   "summary": "開催予定です。公式「揖斐川町議会の概要」では定例会は毎年3月・6月・9月・12月に開かれるとされており、令和9年3月定例会の日程・議案・質問者は未公表です。"
-  }
- ],
- "bills": [
-  {
-   "id": "ibigawa-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "条例",
-   "title": "揖斐川町印鑑条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "ibigawa-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "条例",
-   "title": "揖斐川町計画審議会設置条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "ibigawa-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "予算",
-   "title": "令和8年度揖斐川町一般会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "ibigawa-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "予算",
-   "title": "令和8年度揖斐川町杉原地域土地取得等特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "ibigawa-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "人事",
-   "title": "農業委員会委員の任命（同意・19名）",
-   "result": "同意",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "ibigawa-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "財産の処分（譲渡）について（高齢者若者ふれあいの館）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "ibigawa-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "工事請負契約の締結について（川上地区孤立対策事業緊急ヘリポート整備工事）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "ibigawa-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "工事請負契約の締結について（道の駅 星のふる里ふじはしリニューアル工事（建築））",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 8
-  },
-  {
-   "id": "ibigawa-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "工事請負契約の締結について（道の駅 星のふる里ふじはしリニューアル工事（機械設備））",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "ibigawa-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "工事請負契約の締結について（ぎふ木遊館サテライト施設建設工事）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "ibigawa-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "工事請負契約の締結について（防災・安全交付金（債務）井ノ口橋耐震補強（P11下部工）工事）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "ibigawa-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "工事請負契約の締結について（清水分団消防車庫新築工事）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "ibigawa-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "物品購入契約の締結について（はなももバス運行車両（ミニバン）購入業務）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "ibigawa-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "物品購入契約の締結について（塵芥収集用パッカー車購入業務）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 14
-  },
-  {
-   "id": "ibigawa-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "物品購入契約の締結について（小型動力ポンプ軽積載車購入事業）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html",
-   "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "ibigawa-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "条例",
-   "title": "揖斐川町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "ibigawa-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "条例",
-   "title": "揖斐川町監査委員条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "ibigawa-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "条例",
-   "title": "揖斐川町消防団員等公務災害補償条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "ibigawa-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "予算",
-   "title": "令和8年度揖斐川町一般会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "ibigawa-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "予算",
-   "title": "令和8年度揖斐川町国民健康保険特別会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "ibigawa-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "予算",
-   "title": "令和8年度揖斐川町後期高齢者医療特別会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "ibigawa-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "予算",
-   "title": "令和8年度揖斐川町水道事業会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "ibigawa-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "予算",
-   "title": "令和8年度揖斐川町下水道事業会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 8
-  },
-  {
-   "id": "ibigawa-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町一般会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "ibigawa-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町国民健康保険特別会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "ibigawa-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町後期高齢者医療特別会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "ibigawa-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町国民健康保険直診勘定特別会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "ibigawa-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町杉原地域土地取得等特別会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "ibigawa-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町徳山ダム上流域公有地化特別会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 14
-  },
-  {
-   "id": "ibigawa-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町小水力発電事業特別会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "ibigawa-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町企業用地造成事業特別会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 16
-  },
-  {
-   "id": "ibigawa-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町北方財産区特別会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 17
-  },
-  {
-   "id": "ibigawa-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町大和財産区特別会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 18
-  },
-  {
-   "id": "ibigawa-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町谷汲財産区特別会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 19
-  },
-  {
-   "id": "ibigawa-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町長瀬財産区特別会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 20
-  },
-  {
-   "id": "ibigawa-r8-september-21",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町横蔵財産区特別会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 21
-  },
-  {
-   "id": "ibigawa-r8-september-22",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町水道事業会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 22
-  },
-  {
-   "id": "ibigawa-r8-september-23",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "決算",
-   "title": "令和7年度揖斐川町下水道事業会計決算認定",
-   "result": "認定",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 23
-  },
-  {
-   "id": "ibigawa-r8-september-24",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "人権擁護委員の推薦（同意・2名）",
-   "result": "同意",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 24
-  },
-  {
-   "id": "ibigawa-r8-september-25",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "指定管理施設の指定期間の変更について（揖斐川町月夜谷ふれあいの里総合利用施設）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 25
-  },
-  {
-   "id": "ibigawa-r8-september-26",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "財産の処分（譲渡）について（西若松複合集会施設）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 26
-  },
-  {
-   "id": "ibigawa-r8-september-27",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "工事請負契約の締結について（脛永水源地電気計装設備更新工事）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 27
-  },
-  {
-   "id": "ibigawa-r8-september-28",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "物品購入契約の締結について（塵芥収集用2トントラック購入業務）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 28
-  },
-  {
-   "id": "ibigawa-r8-september-29",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "物品購入契約の締結について（揖斐川町防災備蓄食糧支援業務）",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 29
-  },
-  {
-   "id": "ibigawa-r8-september-30",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "その他",
-   "title": "揖斐川町過疎地域持続的発展計画の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 30
-  },
-  {
-   "id": "ibigawa-r8-september-31",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "承認",
-   "title": "専決処分の承認について（令和8年度揖斐川町一般会計補正予算）",
-   "result": "承認",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 31
-  },
-  {
-   "id": "ibigawa-r8-september-32",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "報告",
-   "title": "専決処分事項の報告（町道上における事故の損害賠償額の決定及び和解について）",
-   "result": "報告",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 32
-  },
-  {
-   "id": "ibigawa-r8-september-33",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "報告",
-   "title": "令和7年度揖斐川町財政健全化判断比率の報告",
-   "result": "報告",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 33
-  },
-  {
-   "id": "ibigawa-r8-september-34",
-   "session_id": "r8-september",
-   "number_label": "番号は公式サイトで未公表",
-   "kind": "報告",
-   "title": "令和7年度揖斐川町公営企業資金不足比率の報告",
-   "result": "報告",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html",
-   "source_is_pdf": false,
-   "sort_order": 34
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "ibigawa-r8-june-01",
-   "level": "normal",
-   "summary": "「揖斐川町印鑑条例の一部を改正する条例」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）に条例案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「揖斐川町印鑑条例の一部を改正する条例」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）に条例案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-02",
-   "level": "normal",
-   "summary": "「揖斐川町計画審議会設置条例の一部を改正する条例」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）に条例案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「揖斐川町計画審議会設置条例の一部を改正する条例」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）に条例案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-03",
-   "level": "normal",
-   "summary": "「令和8年度揖斐川町一般会計補正予算（第1号）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度揖斐川町一般会計補正予算（第1号）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-04",
-   "level": "normal",
-   "summary": "「令和8年度揖斐川町杉原地域土地取得等特別会計補正予算（第1号）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度揖斐川町杉原地域土地取得等特別会計補正予算（第1号）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-05",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命（同意・19名）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）に人事案件として掲載されています。議案番号は公式サイトで未公表です。結果は「同意」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命（同意・19名）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）に人事案件として掲載されています。議案番号は公式サイトで未公表です。結果は「同意」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-06",
-   "level": "normal",
-   "summary": "「財産の処分（譲渡）について（高齢者若者ふれあいの館）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「財産の処分（譲渡）について（高齢者若者ふれあいの館）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-07",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（川上地区孤立対策事業緊急ヘリポート整備工事）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「工事請負契約の締結について（川上地区孤立対策事業緊急ヘリポート整備工事）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-08",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（道の駅 星のふる里ふじはしリニューアル工事（建築））」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「工事請負契約の締結について（道の駅 星のふる里ふじはしリニューアル工事（建築））」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-09",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（道の駅 星のふる里ふじはしリニューアル工事（機械設備））」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「工事請負契約の締結について（道の駅 星のふる里ふじはしリニューアル工事（機械設備））」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-10",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（ぎふ木遊館サテライト施設建設工事）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「工事請負契約の締結について（ぎふ木遊館サテライト施設建設工事）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-11",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（防災・安全交付金（債務）井ノ口橋耐震補強（P11下部工）工事）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「工事請負契約の締結について（防災・安全交付金（債務）井ノ口橋耐震補強（P11下部工）工事）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-12",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（清水分団消防車庫新築工事）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「工事請負契約の締結について（清水分団消防車庫新築工事）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-13",
-   "level": "normal",
-   "summary": "「物品購入契約の締結について（はなももバス運行車両（ミニバン）購入業務）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「物品購入契約の締結について（はなももバス運行車両（ミニバン）購入業務）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-14",
-   "level": "normal",
-   "summary": "「物品購入契約の締結について（塵芥収集用パッカー車購入業務）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「物品購入契約の締結について（塵芥収集用パッカー車購入業務）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-june-15",
-   "level": "normal",
-   "summary": "「物品購入契約の締結について（小型動力ポンプ軽積載車購入事業）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「物品購入契約の締結について（小型動力ポンプ軽積載車購入事業）」は、令和8年第3回揖斐川町議会（6月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7822.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-01",
-   "level": "normal",
-   "summary": "「揖斐川町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に条例案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「揖斐川町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に条例案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-02",
-   "level": "normal",
-   "summary": "「揖斐川町監査委員条例の一部を改正する条例」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に条例案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「揖斐川町監査委員条例の一部を改正する条例」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に条例案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-03",
-   "level": "normal",
-   "summary": "「揖斐川町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に条例案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「揖斐川町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に条例案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-04",
-   "level": "normal",
-   "summary": "「令和8年度揖斐川町一般会計補正予算」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度揖斐川町一般会計補正予算」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-05",
-   "level": "normal",
-   "summary": "「令和8年度揖斐川町国民健康保険特別会計補正予算」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度揖斐川町国民健康保険特別会計補正予算」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-06",
-   "level": "normal",
-   "summary": "「令和8年度揖斐川町後期高齢者医療特別会計補正予算」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度揖斐川町後期高齢者医療特別会計補正予算」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-07",
-   "level": "normal",
-   "summary": "「令和8年度揖斐川町水道事業会計補正予算」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度揖斐川町水道事業会計補正予算」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-08",
-   "level": "normal",
-   "summary": "「令和8年度揖斐川町下水道事業会計補正予算」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度揖斐川町下水道事業会計補正予算」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に予算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-09",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町一般会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町一般会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-10",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町国民健康保険特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町国民健康保険特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-11",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町後期高齢者医療特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町後期高齢者医療特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-12",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町国民健康保険直診勘定特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町国民健康保険直診勘定特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-13",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町杉原地域土地取得等特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町杉原地域土地取得等特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-14",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町徳山ダム上流域公有地化特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町徳山ダム上流域公有地化特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-15",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町小水力発電事業特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町小水力発電事業特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-16",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町企業用地造成事業特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町企業用地造成事業特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-17",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町北方財産区特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町北方財産区特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-18",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町大和財産区特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町大和財産区特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-19",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町谷汲財産区特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町谷汲財産区特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-20",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町長瀬財産区特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町長瀬財産区特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-21",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町横蔵財産区特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町横蔵財産区特別会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-22",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町水道事業会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町水道事業会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-23",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町下水道事業会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町下水道事業会計決算認定」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に決算案件として掲載されています。議案番号は公式サイトで未公表です。結果は「認定」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-24",
-   "level": "normal",
-   "summary": "「人権擁護委員の推薦（同意・2名）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「同意」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「人権擁護委員の推薦（同意・2名）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「同意」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-25",
-   "level": "normal",
-   "summary": "「指定管理施設の指定期間の変更について（揖斐川町月夜谷ふれあいの里総合利用施設）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「指定管理施設の指定期間の変更について（揖斐川町月夜谷ふれあいの里総合利用施設）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-26",
-   "level": "normal",
-   "summary": "「財産の処分（譲渡）について（西若松複合集会施設）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「財産の処分（譲渡）について（西若松複合集会施設）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-27",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（脛永水源地電気計装設備更新工事）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「工事請負契約の締結について（脛永水源地電気計装設備更新工事）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-28",
-   "level": "normal",
-   "summary": "「物品購入契約の締結について（塵芥収集用2トントラック購入業務）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「物品購入契約の締結について（塵芥収集用2トントラック購入業務）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-29",
-   "level": "normal",
-   "summary": "「物品購入契約の締結について（揖斐川町防災備蓄食糧支援業務）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「物品購入契約の締結について（揖斐川町防災備蓄食糧支援業務）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-30",
-   "level": "normal",
-   "summary": "「揖斐川町過疎地域持続的発展計画の変更について」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「揖斐川町過疎地域持続的発展計画の変更について」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）にその他案件として掲載されています。議案番号は公式サイトで未公表です。結果は「原案可決」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-31",
-   "level": "normal",
-   "summary": "「専決処分の承認について（令和8年度揖斐川町一般会計補正予算）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に承認案件として掲載されています。議案番号は公式サイトで未公表です。結果は「承認」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分の承認について（令和8年度揖斐川町一般会計補正予算）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に承認案件として掲載されています。議案番号は公式サイトで未公表です。結果は「承認」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-32",
-   "level": "normal",
-   "summary": "「専決処分事項の報告（町道上における事故の損害賠償額の決定及び和解について）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に報告案件として掲載されています。議案番号は公式サイトで未公表です。結果は「報告」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分事項の報告（町道上における事故の損害賠償額の決定及び和解について）」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に報告案件として掲載されています。議案番号は公式サイトで未公表です。結果は「報告」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-33",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町財政健全化判断比率の報告」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に報告案件として掲載されています。議案番号は公式サイトで未公表です。結果は「報告」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町財政健全化判断比率の報告」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に報告案件として掲載されています。議案番号は公式サイトで未公表です。結果は「報告」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  },
-  {
-   "bill_id": "ibigawa-r8-september-34",
-   "level": "normal",
-   "summary": "「令和7年度揖斐川町公営企業資金不足比率の報告」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に報告案件として掲載されています。議案番号は公式サイトで未公表です。結果は「報告」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度揖斐川町公営企業資金不足比率の報告」は、令和8年第4回揖斐川町議会（9月定例会）の公式資料（議会だより）に報告案件として掲載されています。議案番号は公式サイトで未公表です。結果は「報告」です。公式資料（揖斐川町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8138.html"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "河瀬和行",
-   "faction": "無所属",
-   "topics": [
-    "災害時におけるトイレについて"
-   ],
-   "answer_summary": "マンホールトイレは揖斐浄化センター・清水公民館に各2か所、大和・脛永公民館に各3か所を整備済みで、簡易トイレ約250基・携帯トイレ約29,000回分を分散備蓄し、避難者全体の3割が避難し1人1日5回使用する想定でも3日程度対応可能と答えました。使い方が分からず活用されなかった事例を踏まえ防災訓練で実践的な取り組みを行い、各家庭でも水・食料などとあわせ最低3日分、できれば1週間分の備蓄を求めました（議会だより・広報いびがわ令和8年8月号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7748.html",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "岸啓司",
-   "faction": "無所属",
-   "topics": [
-    "揖斐川町を元気にする防災行政無線（町内放送システム）の多目的活用について"
-   ],
-   "answer_summary": "防災行政無線は電波法に基づき通信事項を「防災行政事務に関する事項」として免許を受け、条例でも非常災害その他緊急時の連絡および町の広報事項の連絡などに限定されているため、娯楽性や商業性を持つ情報発信媒体ではなく、今後も防災および行政情報伝達という本来の目的に沿って適正かつ厳格に運用すると答えました（議会だより・広報いびがわ令和8年8月号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7748.html",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "平野大介",
-   "faction": "無所属",
-   "topics": [
-    "揖斐川町の農業政策について"
-   ],
-   "answer_summary": "「出作」は農地維持の有効な手法の一つだが機械運搬や作業員確保に課題があり、農業法人や認定農業者への意向把握から支援の在り方を検討すると答えました。兼業・小規模農家向けの町独自の農業機械購入支援は対象機械や補助内容を含め検討中で、地域計画に基づく担い手への農地集積、多様な担い手の確保、スマート農業の導入支援を進めると答えました（議会だより・広報いびがわ令和8年8月号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/7748.html",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "國枝誠樹",
-   "faction": "無所属",
-   "topics": [
-    "県立揖斐高等学校の魅力化について"
-   ],
-   "answer_summary": "町長は、揖斐高校は県立学校で町が関与できない部分がある一方、特産品開発や産業人材育成、公共交通存続など町の発展に欠かせない重要な地域拠点・資源と位置づけ、連携協定に基づく支援を続けてきたと答えました。「どう残すか」ではなく「どのような人材を育てる学校か」「なぜ揖斐川町で行う必要があるのか」を明確にすることが重要とし、県・学校・生徒・PTA・同窓会・企業・地域それぞれの取り組みを期待すると答えました。教育長は学校運営協議会など既設組織の活用、連携型選抜の見直し検討、橋渡し役となる人材配置の検討を答えました（議会だより・広報いびがわ令和8年11月号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8139.html",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "衣斐良治",
-   "faction": "無所属",
-   "topics": [
-    "人口減少時代における「揖斐川町の未来戦略」について"
-   ],
-   "answer_summary": "出生数が令和2年の92人から令和7年度48人へほぼ半減したことを重大な課題とし、子育て支援策と少子化対策は異なるとの認識を示しました。重点として、若者が残り戻るための就業・住宅環境や結婚・妊娠・出産を支える支援、人口減少時代に対応した「賢く縮む（スマートシュリンク）」生活基盤の再構築、地域資源を所得や仕事につなげる地域力・稼ぐ力の強化を挙げ、協働・共創は新たな組織を増やすことではなく既存の役割を高め必要なときに連携することだと答えました（議会だより・広報いびがわ令和8年11月号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8139.html",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "岸啓司",
-   "faction": "無所属",
-   "topics": [
-    "「共創と協働」による町づくりを推進させるプラットホームの構築について"
-   ],
-   "answer_summary": "区長会や議会など町民の声を届ける仕組みが既に存在し、新たな場を設けるには位置付けや役割分担、メンバー選出、権限の整理が不可欠で、既存組織の機能を高めることが優先されると答えました。ふるさと納税についても、返礼品の企画・製作・提供の主体は事業者や生産者であり、新たなプラットフォームではなく既存のつながりの中で情報共有や意見交換を工夫しながら発掘に努めると答えました（議会だより・広報いびがわ令和8年11月号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/8139.html",
-   "sort_order": 3
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "岸啓司",
-   "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
-  },
-  {
-   "seat_number": 2,
-   "name": "河瀬和行",
-   "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
-  },
-  {
-   "seat_number": 3,
-   "name": "岩間誠",
-   "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
-  },
-  {
-   "seat_number": 5,
-   "name": "國枝誠樹",
-   "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
-  },
-  {
-   "seat_number": 6,
-   "name": "平野大介",
-   "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
-  },
-  {
-   "seat_number": 7,
-   "name": "衣斐良治",
-   "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "若園敏朗",
-   "role": "副議長",
-   "faction": "無所属",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
-  },
-  {
-   "seat_number": 9,
-   "name": "高橋径夫",
-   "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
-  },
-  {
-   "seat_number": 10,
-   "name": "立木秀康",
-   "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "栗田昭行",
-   "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
-  },
-  {
-   "seat_number": 12,
-   "name": "大西惠子",
-   "role": "議長",
-   "faction": "無所属",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
-  },
-  {
-   "seat_number": 13,
-   "name": "大久保為芳",
-   "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
-  },
-  {
-   "seat_number": 14,
-   "name": "村瀬三郎",
-   "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-may-extra",
+      "name": "令和8年大野町議会第2回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-05-08",
+      "ends_on": "2026-05-08",
+      "status": "held",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf",
+      "sort_order": 1,
+      "summary": "令和8年度の流れ：5月8日の第2回臨時会で議会構成を決め、6月第2回定例会、9月第3回定例会（令和7年度決算認定）と続き、12月第4回定例会分は確認日（2026年12月28日）時点で公式資料が未公表で、令和9年3月第1回定例会が開催予定です。第2回臨時会は5月8日に1日間の会期で開催し、議会構成並びに人事案件、専決処分を審議し、原案のとおり同意、承認しました。議長に野村光宣議員、副議長に国枝利樹議員が再任・就任し、監査委員に久保田かずしげ議員が選任同意されました。収録は議第34号・承第1号・承第2号の3件です。議員別賛否は公式資料で公表されていません（広報おおの2026年6月号「議会の窓」）。"
+    },
+    {
+      "id": "r8-june",
+      "name": "令和8年大野町議会第2回定例会（6月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-06-02",
+      "ends_on": "2026-06-10",
+      "status": "held",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "sort_order": 2,
+      "summary": "6月2日から10日までの9日間の会期で開催し、人事案件、契約案件、条例案件、予算案件等の11議案を審議し、同意、可決しました。9日には6名の議員が一般質問をしました。収録は議第35号〜議第45号の11件と諸般の報告1件の計12件です。学校再編計画の進め方や指名競争入札の適正運用をめぐり、既存校活用案との比較検討を求める質問に対し、町は小学校1校・中学校1校への統合案が最適との判断を示しました。議員別賛否は公式資料で公表されていません（広報おおの2026年8月号「議会の窓」）。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年大野町議会第3回定例会（9月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-09-01",
+      "ends_on": "2026-09-09",
+      "status": "held",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "sort_order": 3,
+      "summary": "9月1日から9日までの9日間の会期で開催し、人事案件、条例改正、予算案件、決算等の18議案を審議し、同意、可決及び認定しました。8日には7名の議員が一般質問をしました。収録は議第46号〜議第58号・認第1号〜認第5号の18件に、報第1号・報第2号と諸般の報告を加えた計21件です。新設校の施設規模と整備時期、統廃合後の既存学校施設の利活用をめぐる質問に対し、町は新設を選択する理由と基本計画策定後の検討方針を示しました。議員別賛否は公式資料で公表されていません（広報おおの2026年11月号「議会の窓」）。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年大野町議会第4回定例会（12月定例会）",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "held",
+      "source_url": "https://www.town-ono.jp",
+      "sort_order": 4,
+      "summary": "12月定例会分は、確認日（2026年12月28日）時点で議案・審議結果・一般質問を掲載した公式資料（広報おおの「議会の窓」等）が未公表のため、会期・議案・質問者は収録していません。公式資料の公表後に追加します。"
+    },
+    {
+      "id": "r9-march",
+      "name": "令和9年大野町議会第1回定例会（3月定例会・開催予定）",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.town-ono.jp",
+      "sort_order": 5,
+      "summary": "令和9年3月に開催予定の定例会です。日程・議案・一般質問者は確認日（2026年12月28日）時点で公式資料で未公表のため、開催予定としてのみ掲載し、資料は入れていません。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "ono-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "議第34号",
+      "kind": "人事",
+      "title": "大野町監査委員の選任同意について",
+      "result": "同意",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "ono-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "承第1号",
+      "kind": "専決処分",
+      "title": "大野町税条例の一部を改正する条例について",
+      "result": "承認",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "ono-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "承第2号",
+      "kind": "専決処分",
+      "title": "大野町国民健康保険税条例の一部を改正する条例について",
+      "result": "承認",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "ono-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議第35号",
+      "kind": "人事",
+      "title": "大野町固定資産評価審査委員会委員の選任同意について",
+      "result": "同意",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "ono-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議第36号",
+      "kind": "人事",
+      "title": "大野町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "ono-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議第37号",
+      "kind": "その他",
+      "title": "指定金融機関の指定について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "ono-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議第38号",
+      "kind": "契約",
+      "title": "大野中学校屋内運動場トイレ改修工事の請負契約の締結について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "ono-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議第39号",
+      "kind": "条例",
+      "title": "ぎふ大野ふるさと応援基金条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "ono-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議第40号",
+      "kind": "条例",
+      "title": "大野町印鑑条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "ono-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議第41号",
+      "kind": "条例",
+      "title": "大野町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "ono-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議第42号",
+      "kind": "条例",
+      "title": "大野町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "ono-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議第43号",
+      "kind": "条例",
+      "title": "大野町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "ono-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議第44号",
+      "kind": "条例",
+      "title": "大野町上水道事業給水条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "ono-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議第45号",
+      "kind": "予算",
+      "title": "令和8年度大野町一般会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "ono-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "諸般の報告",
+      "kind": "報告",
+      "title": "令和7年度大野町一般会計繰越明許費繰越計算書について",
+      "result": "議決なし",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "ono-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "議第46号",
+      "kind": "人事",
+      "title": "大野町固定資産評価審査委員会委員の選任同意について",
+      "result": "同意",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "ono-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "議第47号",
+      "kind": "条例",
+      "title": "大野町監査委員条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "ono-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "議第48号",
+      "kind": "条例",
+      "title": "大野町企業誘致事業特別会計条例について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "ono-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "議第49号",
+      "kind": "条例",
+      "title": "大野町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "ono-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議第50号",
+      "kind": "条例",
+      "title": "大野町消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "ono-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議第51号",
+      "kind": "条例",
+      "title": "大野町営住宅管理条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "ono-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議第52号",
+      "kind": "条例",
+      "title": "大野町上水道事業の設置等に関する条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "ono-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議第53号",
+      "kind": "決算",
+      "title": "令和7年度大野町上水道事業会計利益の処分及び決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "ono-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議第54号",
+      "kind": "予算",
+      "title": "令和8年度大野町一般会計補正予算（第2号）",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "ono-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議第55号",
+      "kind": "予算",
+      "title": "令和8年度大野町国民健康保険事業特別会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "ono-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議第56号",
+      "kind": "予算",
+      "title": "令和8年度大野町後期高齢者医療特別会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "ono-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議第57号",
+      "kind": "予算",
+      "title": "令和8年度大野町大野神戸インターチェンジ周辺まちづくり整備事業特別会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "ono-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議第58号",
+      "kind": "予算",
+      "title": "令和8年度大野町上水道事業会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "ono-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "認第1号",
+      "kind": "決算",
+      "title": "令和7年度岐阜県市町村会館組合歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "ono-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "認第2号",
+      "kind": "決算",
+      "title": "令和7年度大野町一般会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "ono-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "認第3号",
+      "kind": "決算",
+      "title": "令和7年度大野町国民健康保険事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "ono-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "認第4号",
+      "kind": "決算",
+      "title": "令和7年度大野町後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "ono-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "認第5号",
+      "kind": "決算",
+      "title": "令和7年度大野町大野神戸インターチェンジ周辺まちづくり整備事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "ono-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "報第1号",
+      "kind": "報告",
+      "title": "令和7年度大野町健全化判断比率の報告について",
+      "result": "議決なし",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "ono-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "報第2号",
+      "kind": "報告",
+      "title": "令和7年度大野町の公営企業における資金不足比率の報告について",
+      "result": "議決なし",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "ono-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "諸般の報告",
+      "kind": "報告",
+      "title": "令和7年度大野町教育委員会点検評価について",
+      "result": "議決なし",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "ono-r8-may-extra-01",
+      "level": "normal",
+      "summary": "「大野町監査委員の選任同意について」は、令和8年大野町議会第2回臨時会の公式資料（広報おおの「議会の窓」）に議第34号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町監査委員の選任同意について」は、令和8年大野町議会第2回臨時会の公式資料（広報おおの「議会の窓」）に議第34号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+    },
+    {
+      "bill_id": "ono-r8-may-extra-02",
+      "level": "normal",
+      "summary": "「大野町税条例の一部を改正する条例について」は、令和8年大野町議会第2回臨時会の公式資料（広報おおの「議会の窓」）に承第1号として掲載されています。結果は「承認」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町税条例の一部を改正する条例について」は、令和8年大野町議会第2回臨時会の公式資料（広報おおの「議会の窓」）に承第1号として掲載されています。結果は「承認」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+    },
+    {
+      "bill_id": "ono-r8-may-extra-03",
+      "level": "normal",
+      "summary": "「大野町国民健康保険税条例の一部を改正する条例について」は、令和8年大野町議会第2回臨時会の公式資料（広報おおの「議会の窓」）に承第2号として掲載されています。結果は「承認」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町国民健康保険税条例の一部を改正する条例について」は、令和8年大野町議会第2回臨時会の公式資料（広報おおの「議会の窓」）に承第2号として掲載されています。結果は「承認」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+    },
+    {
+      "bill_id": "ono-r8-june-01",
+      "level": "normal",
+      "summary": "「大野町固定資産評価審査委員会委員の選任同意について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第35号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町固定資産評価審査委員会委員の選任同意について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第35号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+    },
+    {
+      "bill_id": "ono-r8-june-02",
+      "level": "normal",
+      "summary": "「大野町農業委員会委員の任命同意について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第36号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町農業委員会委員の任命同意について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第36号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+    },
+    {
+      "bill_id": "ono-r8-june-03",
+      "level": "normal",
+      "summary": "「指定金融機関の指定について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第37号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「指定金融機関の指定について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第37号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+    },
+    {
+      "bill_id": "ono-r8-june-04",
+      "level": "normal",
+      "summary": "「大野中学校屋内運動場トイレ改修工事の請負契約の締結について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第38号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野中学校屋内運動場トイレ改修工事の請負契約の締結について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第38号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+    },
+    {
+      "bill_id": "ono-r8-june-05",
+      "level": "normal",
+      "summary": "「ぎふ大野ふるさと応援基金条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第39号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「ぎふ大野ふるさと応援基金条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第39号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+    },
+    {
+      "bill_id": "ono-r8-june-06",
+      "level": "normal",
+      "summary": "「大野町印鑑条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第40号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町印鑑条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第40号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+    },
+    {
+      "bill_id": "ono-r8-june-07",
+      "level": "normal",
+      "summary": "「大野町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第41号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第41号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+    },
+    {
+      "bill_id": "ono-r8-june-08",
+      "level": "normal",
+      "summary": "「大野町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第42号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第42号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+    },
+    {
+      "bill_id": "ono-r8-june-09",
+      "level": "normal",
+      "summary": "「大野町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第43号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第43号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+    },
+    {
+      "bill_id": "ono-r8-june-10",
+      "level": "normal",
+      "summary": "「大野町上水道事業給水条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第44号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町上水道事業給水条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第44号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+    },
+    {
+      "bill_id": "ono-r8-june-11",
+      "level": "normal",
+      "summary": "「令和8年度大野町一般会計補正予算（第1号）」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第45号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和8年度大野町一般会計補正予算（第1号）」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第45号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+    },
+    {
+      "bill_id": "ono-r8-june-12",
+      "level": "normal",
+      "summary": "「令和7年度大野町一般会計繰越明許費繰越計算書について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に諸般の報告として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和7年度大野町一般会計繰越明許費繰越計算書について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に諸般の報告として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-01",
+      "level": "normal",
+      "summary": "「大野町固定資産評価審査委員会委員の選任同意について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第46号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町固定資産評価審査委員会委員の選任同意について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第46号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-02",
+      "level": "normal",
+      "summary": "「大野町監査委員条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第47号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町監査委員条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第47号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-03",
+      "level": "normal",
+      "summary": "「大野町企業誘致事業特別会計条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第48号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町企業誘致事業特別会計条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第48号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-04",
+      "level": "normal",
+      "summary": "「大野町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第49号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第49号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-05",
+      "level": "normal",
+      "summary": "「大野町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第50号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第50号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-06",
+      "level": "normal",
+      "summary": "「大野町営住宅管理条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第51号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町営住宅管理条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第51号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-07",
+      "level": "normal",
+      "summary": "「大野町上水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第52号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「大野町上水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第52号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-08",
+      "level": "normal",
+      "summary": "「令和7年度大野町上水道事業会計利益の処分及び決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第53号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和7年度大野町上水道事業会計利益の処分及び決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第53号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-09",
+      "level": "normal",
+      "summary": "「令和8年度大野町一般会計補正予算（第2号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第54号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和8年度大野町一般会計補正予算（第2号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第54号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-10",
+      "level": "normal",
+      "summary": "「令和8年度大野町国民健康保険事業特別会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第55号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和8年度大野町国民健康保険事業特別会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第55号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-11",
+      "level": "normal",
+      "summary": "「令和8年度大野町後期高齢者医療特別会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第56号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和8年度大野町後期高齢者医療特別会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第56号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-12",
+      "level": "normal",
+      "summary": "「令和8年度大野町大野神戸インターチェンジ周辺まちづくり整備事業特別会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第57号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和8年度大野町大野神戸インターチェンジ周辺まちづくり整備事業特別会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第57号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-13",
+      "level": "normal",
+      "summary": "「令和8年度大野町上水道事業会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第58号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和8年度大野町上水道事業会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第58号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-14",
+      "level": "normal",
+      "summary": "「令和7年度岐阜県市町村会館組合歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第1号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和7年度岐阜県市町村会館組合歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第1号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-15",
+      "level": "normal",
+      "summary": "「令和7年度大野町一般会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第2号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和7年度大野町一般会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第2号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-16",
+      "level": "normal",
+      "summary": "「令和7年度大野町国民健康保険事業特別会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第3号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和7年度大野町国民健康保険事業特別会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第3号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-17",
+      "level": "normal",
+      "summary": "「令和7年度大野町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第4号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和7年度大野町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第4号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-18",
+      "level": "normal",
+      "summary": "「令和7年度大野町大野神戸インターチェンジ周辺まちづくり整備事業特別会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第5号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和7年度大野町大野神戸インターチェンジ周辺まちづくり整備事業特別会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第5号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-19",
+      "level": "normal",
+      "summary": "「令和7年度大野町健全化判断比率の報告について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に報第1号として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和7年度大野町健全化判断比率の報告について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に報第1号として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-20",
+      "level": "normal",
+      "summary": "「令和7年度大野町の公営企業における資金不足比率の報告について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に報第2号として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和7年度大野町の公営企業における資金不足比率の報告について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に報第2号として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    },
+    {
+      "bill_id": "ono-r8-september-21",
+      "level": "normal",
+      "summary": "「令和7年度大野町教育委員会点検評価について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に諸般の報告として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "body": "「令和7年度大野町教育委員会点検評価について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に諸般の報告として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "長沼健治郎",
+      "faction": null,
+      "topics": [
+        "第七次総合計画における民間活力の活用について"
+      ],
+      "answer_summary": "行政改革大綱・財政健全化プラン・第2次公共施設等総合管理計画で官民連携の推進を掲げており、公共施設の建て替え・維持管理・運営の効率化には官民連携が有効として、事業特性や地域実情に応じた最適手法の検討と「みんなで創る学校づくりプロジェクト」でのPPP/PFI適用可能性の検討を示しました。指定管理者制度の導入検討やネーミングライツ・広告事業の導入拡大にも取り組むと答えました（広報おおの2026年8月号）。",
+      "notice_only": false,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "宇佐美みやこ",
+      "faction": null,
+      "topics": [
+        "大野町の農業振興と次世代への継承について"
+      ],
+      "answer_summary": "25年間で農家数が約56％、耕地面積が約10％減少し、担い手確保と若い世代の育成が課題としました。第3次農業基本計画に基づく新規就農支援、農地集積、販路拡大、田んぼダム推進を主要施策とし、経営開始資金や機械購入補助、サポートチームによる就農支援を示しました。今後は「大野の太鼓判」など6次産業化や道の駅等での地元農産物提供で所得向上を図ると答えました（広報おおの2026年8月号）。",
+      "notice_only": false,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "ひろせ一彦",
+      "faction": null,
+      "topics": [
+        "高齢者等支援について"
+      ],
+      "answer_summary": "独居や身寄りのない高齢者の総合相談窓口として地域包括支援センターが介護・医療・福祉など生活全般の相談に対応しているとし、既存の行政資源や専門機関ネットワークを活用してより包括的に対応できる窓口の役割を担うと答えました。見守り協定は複数の民間事業者と締結済みで、官民一体のセーフティーネットを広げるため連携先拡大へ働きかけを進めるとしました（広報おおの2026年8月号）。",
+      "notice_only": false,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "永井啓介",
+      "faction": null,
+      "topics": [
+        "学校再編計画の進め方について",
+        "指名競争入札の適正運用について"
+      ],
+      "answer_summary": "学校再編では、外部・内部検討委員会の審議や住民アンケート、3つの再編案の比較を経て、1学年2クラス以上の規模を維持できる小学校1校・中学校1校への統合案への意見が最も多く、9年間一貫教育と新設による学習空間で最大の教育効果が得られる1校新設案が最適と判断したと答えました。2校案は参考として事業費を算出するものの方向性は大きく見直さないとしました。入札では、業者等級格付け基準の見直し、積算内訳書・工事費内訳書の提出義務化、見積徴収による町内業者の受注機会拡大を示しました（広報おおの2026年8月号）。",
+      "notice_only": false,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "井上保子",
+      "faction": null,
+      "topics": [
+        "男女共同参画における女性へのヘルスケアへの理解について"
+      ],
+      "answer_summary": "女性管理職の割合は全国平均を上回る一方、心身の不調を訴える女性職員も一定数いるとして、女性以外の管理職の理解はもちろん組織全体の理解と配慮を促す研修の実施を検討すると答えました。女性自身が身体や健康管理の知識を習得できるよう、専門講師による管理職・女性職員対象の研修会開催も検討するとしました（広報おおの2026年8月号）。",
+      "notice_only": false,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "久保田かずしげ",
+      "faction": null,
+      "topics": [
+        "第七次総合計画に基づく観光振興と名鉄廃線敷活用について"
+      ],
+      "answer_summary": "黒野駅レールパークを起点とする名鉄廃線敷整備を進め、大野小学校西側までの自転車歩行者道が完成し、中之元方面は太陽光パネル活用が有効として推進中と答えました。トレッキング・サイクリングコース延長には課題もあり、立地適正化計画や学校づくり基本計画にも配慮して廃線敷のあり方を検討するとしました。財源は国の地域未来交付金や企業版ふるさと納税、クラウドファンディング等の活用可能性を横断的に調査研究すると答えました（広報おおの2026年8月号）。",
+      "notice_only": false,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "長沼健治郎",
+      "faction": null,
+      "topics": [
+        "人口減少に伴う8がけ社会に向けて行政サービスを上手にスリム化するスマートシュリンク（賢く縮む）という視点の必要性について",
+        "学校統合におけるスクールバスの町内循環バスへの利用拡大について"
+      ],
+      "answer_summary": "人口減少に対応したまちづくりが必要として、こども園統廃合や学校づくりプロジェクト、西美濃地域での行政事務共同化・効率化、デジタル技術やAI活用による事務効率化を進めると答えました。スクールバスの循環バス活用は車両有効活用につながる一方、デマンドタクシー利用者の約90％が70歳以上で自宅前利用のニーズが高いため現状では難しいとし、町民意見を伺いながら選択肢の一つとして総合的に検討するとしました（広報おおの2026年11月号）。",
+      "notice_only": false,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "宇佐美みやこ",
+      "faction": null,
+      "topics": [
+        "大野町の空家等対策計画について"
+      ],
+      "answer_summary": "令和7年の空家数は297件で2年間で29件増加し、所有者の高齢化や相続人不在などで管理・利活用が困難なことが課題としました。管理不全空家には所有者へ適正管理を依頼し法令に基づく対応と早期発見・早期対応に努め、空家等管理活用支援法人と連携した相談会や空家バンク登録促進、改修・除却補助（令和7年度は改修1件・除却3件）を進めると答えました。「住まいのエンディングノート」活用など発生予防から利活用・除却まで一体的に取り組むとしました（広報おおの2026年11月号）。",
+      "notice_only": false,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "国枝利樹",
+      "faction": null,
+      "topics": [
+        "特別職等の報酬について",
+        "防犯対策について"
+      ],
+      "answer_summary": "特別職報酬等審議会は直近15年間で8回開催したが、常勤特別職給与と議員報酬は平成23年度の「現状維持」答申以降諮問しておらず、今後は職責・財政状況・近隣動向を踏まえ審議会に現状を報告して報酬等の見直しを含め意見を伺うと答えました。防犯では、防災行政無線・配信メール・情報アプリでの注意喚起、防犯カメラ9台設置、見守り活動やパトロールを示し、自治会等の防犯カメラ補助制度の創設検討と、地域防犯活動への財政的支援を含めた前向きな検討を答えました（広報おおの2026年11月号）。",
+      "notice_only": false,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "ひろせ一彦",
+      "faction": null,
+      "topics": [
+        "小・中学校の体育館への空調設備設置について"
+      ],
+      "answer_summary": "町内小中学校体育館は断熱性能が十分とは言いにくく、トイレ改修は令和9年度までに完了予定で、空調設備も今後対応すべき課題と認識していると答えました。利用頻度が高く避難所収容人数も多い大野中学校体育館について早ければ令和9年度から設計業務に着手し、その後他の学校も補助制度を活用して整備手法・優先順位・事業期間を具体的に検討するとしました（広報おおの2026年11月号）。",
+      "notice_only": false,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "宇野等",
+      "faction": null,
+      "topics": [
+        "立地適正化計画の策定について",
+        "農地の集積化について",
+        "文化財保護政策について"
+      ],
+      "answer_summary": "立地適正化計画は今年度に基礎調査や庁内検討を進め、揖斐郡3町で方向性を共有し揖斐都市計画との整合を図りながら策定に取り組むと答えました。農地集積では、柿栽培面積が10年間で約27％減少したとして、令和9年4月に「（仮称）大野の柿研修センター」を開設し2年間の研修で担い手を育成、廃業希望者と研修生をマッチングして農地継承につなげるとしました。文化財では、古墳群の調査・復元図作成や国史跡指定に向けた調査を進めていると答えました（広報おおの2026年11月号）。",
+      "notice_only": false,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "永井啓介",
+      "faction": null,
+      "topics": [
+        "新設校の施設規模と整備時期について",
+        "統廃合後の既存学校施設の利活用について"
+      ],
+      "answer_summary": "児童生徒数は令和8年度1,570人から令和13年度1,057人、令和16年度810人へ減少見込みで、令和14年度には複式学級が生じる見込みとして、小学校1校・中学校1校への再編と小中一貫教育で適正な集団規模を確保すると答えました。既存施設活用は増築や二重投資の課題があり新設を選択し、空き教室は支援教室等に柔軟活用できる施設整備を進めるとしました。既存施設・跡地は令和8年度策定の基本計画後に地域ヒアリングや検討委員会で利活用・解体・跡地整備を幅広く検討すると答えました（広報おおの2026年11月号）。",
+      "notice_only": false,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "久保田かずしげ",
+      "faction": null,
+      "topics": [
+        "状況に応じた交通安全施設について",
+        "未利用施設の活用方針と統一的な基準に基づく施設使用料の検証について",
+        "総合教育会議の行政情報公開について"
+      ],
+      "answer_summary": "交通量は全国道路・街路交通情勢調査で把握し事故状況は揖斐警察署等と共有しているとして、東海環状自動車道開通等による交通流変化を踏まえ、矢印信号機の撤去・変更を含め見直しを進めると答えました。用途廃止施設は転用・集約化・売却・賃貸・解体を含め方向性を検討し、使用料・手数料は公共性・受益性・コストに基づく統一的な考え方で見直しを検討するとしました。総合教育会議は原則公開で議事録公表が定められており、開催日時・場所の事前周知を進めると答えました（広報おおの2026年11月号）。",
+      "notice_only": false,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "sort_order": 7
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "野村光宣",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+    },
+    {
+      "seat_number": 2,
+      "name": "国枝利樹",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+    },
+    {
+      "seat_number": 3,
+      "name": "井上保子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+    },
+    {
+      "seat_number": 4,
+      "name": "長沼健治郎",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+    },
+    {
+      "seat_number": 5,
+      "name": "宇野等",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+    },
+    {
+      "seat_number": 6,
+      "name": "ひろせ一彦",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+    },
+    {
+      "seat_number": 7,
+      "name": "山川満",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+    },
+    {
+      "seat_number": 8,
+      "name": "永井啓介",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+    },
+    {
+      "seat_number": 9,
+      "name": "宇佐美みやこ",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+    },
+    {
+      "seat_number": 10,
+      "name": "久保田かずしげ",
+      "role": "監査委員",
+      "faction": null,
+      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+    }
+  ]
 }
