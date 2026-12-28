@@ -2,36 +2,47 @@
  "sessions": [
   {
    "id": "r8-june",
-   "name": "令和8年第2回川辺町議会定例会（6月定例会）",
+   "name": "令和8年七宗町議会第2回定例会（6月定例会）",
    "kind": "定例会",
-   "starts_on": "2026-06-03",
+   "starts_on": "2026-06-05",
    "ends_on": "2026-06-12",
    "status": "held",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "sort_order": 1,
-   "summary": "令和8年度の流れ：6月定例会、9月定例会（令和7年度決算認定、正副議長選挙）、12月定例会と続き、令和9年3月定例会が開催予定です。6月定例会は6月3日から12日まで開催され、報告2件・承認2件・同意13件・議案9件（最終日に追加された議案第30号を含む）の計26件を収録しました。承認・同意・可決となり、一般質問は5人が行いました。答弁要旨は公式会議録に基づきます。賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です（9月定例会分No.189で確認）。"
+   "summary": "令和8年度の流れ：6月定例会、7月臨時会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。6月定例会は6月5日から6月12日まで開催。承認2件・議案21件・報告3件の計26件を収録し、農業委員会委員の任命14件は同意、その他は原案承認・原案可決、報告は報告済みです。一般質問は5人が行い、答弁要旨は公式会議録に基づきます。議員別賛否は公式サイトで公表されていません（会議録では全員起立と記録）。"
+  },
+  {
+   "id": "r8-july-extra",
+   "name": "令和8年七宗町議会第1回臨時会（7月臨時会）",
+   "kind": "臨時会",
+   "starts_on": "2026-07-10",
+   "ends_on": "2026-07-10",
+   "status": "held",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf",
+   "sort_order": 2,
+   "summary": "7月10日に1日間で開催。議案5件・報告1件の計6件を収録し、議案は全て原案可決、報告は報告済みです。一般質問はありません。議長・副議長の辞職と選挙が行われ、松山成美議長・和田真一郎副議長が再選されました。議員別賛否は公式サイトで公表されていません（会議録では全員起立と記録）。"
   },
   {
    "id": "r8-september",
-   "name": "令和8年第3回川辺町議会定例会（9月定例会）",
+   "name": "令和8年七宗町議会第3回定例会（9月定例会）",
    "kind": "定例会",
-   "starts_on": "2026-09-08",
-   "ends_on": "2026-09-18",
+   "starts_on": "2026-09-02",
+   "ends_on": "2026-09-10",
    "status": "held",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
-   "sort_order": 2,
-   "summary": "9月8日から18日まで開催。初日に議長・副議長の辞職許可と選挙が行われ、議長に櫻井芳男議員（5票）、副議長に佐伯雄幸議員（5票）が当選し、委員会構成も改められました。報告4件・同意2件・諮問1件・議案8件・認定6件の計21件を収録し、令和7年度決算6件は認定されました。監査委員の選任（同意第15号）は、議員歴3年で経験が浅いとの反対討論と、勉強を重ね適任との賛成討論があり、賛成4・反対3で同意されました。一般質問は市原敬夫議員1人が行いました。答弁要旨は公式会議録と『かわべ議会だより』No.189（令和8年11月5日発行）に基づきます。議員別賛否は、賛否が分かれた案件について議会だよりNo.189に議員別表が公表されています。"
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "sort_order": 3,
+   "summary": "9月2日から9月10日まで開催。議案11件・認定9件・発議1件・報告3件の計24件を収録し、教育委員会委員の任命は同意、決算9件は認定、その他は原案可決、報告は報告済みです。発議第2号により議員定数及び議会のあり方に関する特別委員会（全議員）が設置されました。一般質問は4人が行い、答弁要旨は公式会議録に基づきます。議員別賛否は公式サイトで公表されていません（会議録では全員起立と記録）。"
   },
   {
    "id": "r8-december",
-   "name": "令和8年第4回川辺町議会定例会（12月定例会）",
+   "name": "令和8年七宗町議会第4回定例会（12月定例会）",
    "kind": "定例会",
    "starts_on": null,
    "ends_on": null,
    "status": "held",
-   "source_url": "https://www.kawabe-gifu.jp/?page_id=48191",
-   "sort_order": 3,
-   "summary": "12月定例会については、2026年12月28日時点で公式サイトの議事録ページの最新が第3回定例会分、『かわべ議会だより』の最新がNo.189（令和8年11月5日発行、9月定例会分）であり、会期日程・議案一覧・一般質問・議決結果の公式掲載を確認できていません。そのため議案・一般質問は未収録（収録済み分のみ）で、公式資料の公表後に追加します。"
+   "source_url": "https://www.hichiso.jp/",
+   "sort_order": 4,
+   "summary": "12月定例会の会議録・議案一覧は2026年12月28日時点で公式サイトに未公表（確認できた最新の会議録は9月定例会分）のため、日程・議案・一般質問は収録していません。公表後に追加します。議員別賛否は公式サイトで公表されていません。"
   },
   {
    "id": "r9-march",
@@ -40,1004 +51,1184 @@
    "starts_on": null,
    "ends_on": null,
    "status": "scheduled",
-   "source_url": "https://www.kawabe-gifu.jp/?page_id=48191",
-   "sort_order": 4,
-   "summary": "開催予定です。公式サイトには令和8年第3回定例会までの議事録が掲載されており、令和9年3月定例会の日程・議案・質問者は未公表です。"
+   "source_url": "https://www.hichiso.jp/",
+   "sort_order": 5,
+   "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
   }
  ],
  "bills": [
   {
-   "id": "kawabe-r8-june-01",
+   "id": "hichiso-r8-june-01",
    "session_id": "r8-june",
-   "number_label": "報告第1号",
-   "kind": "報告",
-   "title": "令和7年度川辺町一般会計及び川辺町介護保険特別会計繰越明許費繰越計算書",
-   "result": "報告のみ",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "number_label": "承認第5号",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（七宗町税条例の一部を改正する条例について）",
+   "result": "原案承認",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "kawabe-r8-june-02",
+   "id": "hichiso-r8-june-02",
    "session_id": "r8-june",
-   "number_label": "報告第2号",
-   "kind": "報告",
-   "title": "令和7年度川辺町下水道事業会計予算繰越計算書",
-   "result": "報告のみ",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "number_label": "承認第6号",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（七宗町国民健康保険税条例の一部を改正する条例について）",
+   "result": "原案承認",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "kawabe-r8-june-03",
+   "id": "hichiso-r8-june-03",
    "session_id": "r8-june",
-   "number_label": "承認第4号",
-   "kind": "承認",
-   "title": "専決処分について承認を求める件《川辺町税条例の一部を改正する条例》",
-   "result": "承認",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "number_label": "議第37号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "kawabe-r8-june-04",
+   "id": "hichiso-r8-june-04",
    "session_id": "r8-june",
-   "number_label": "承認第5号",
-   "kind": "承認",
-   "title": "専決処分について承認を求める件《川辺町国民健康保険税条例の一部を改正する条例》",
-   "result": "承認",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "number_label": "議第38号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 4
   },
   {
-   "id": "kawabe-r8-june-05",
+   "id": "hichiso-r8-june-05",
    "session_id": "r8-june",
-   "number_label": "同意第2号",
-   "kind": "同意",
-   "title": "川辺町固定資産評価審査委員会委員の選任につき同意を求める件",
+   "number_label": "議第39号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 5
   },
   {
-   "id": "kawabe-r8-june-06",
+   "id": "hichiso-r8-june-06",
    "session_id": "r8-june",
-   "number_label": "同意第3号",
-   "kind": "同意",
-   "title": "川辺町農業委員会委員の任命につき同意を求める件",
+   "number_label": "議第40号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 6
   },
   {
-   "id": "kawabe-r8-june-07",
+   "id": "hichiso-r8-june-07",
    "session_id": "r8-june",
-   "number_label": "同意第4号",
-   "kind": "同意",
-   "title": "川辺町農業委員会委員の任命につき同意を求める件",
+   "number_label": "議第41号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 7
   },
   {
-   "id": "kawabe-r8-june-08",
+   "id": "hichiso-r8-june-08",
    "session_id": "r8-june",
-   "number_label": "同意第5号",
-   "kind": "同意",
-   "title": "川辺町農業委員会委員の任命につき同意を求める件",
+   "number_label": "議第42号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 8
   },
   {
-   "id": "kawabe-r8-june-09",
+   "id": "hichiso-r8-june-09",
    "session_id": "r8-june",
-   "number_label": "同意第6号",
-   "kind": "同意",
-   "title": "川辺町農業委員会委員の任命につき同意を求める件",
+   "number_label": "議第43号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 9
   },
   {
-   "id": "kawabe-r8-june-10",
+   "id": "hichiso-r8-june-10",
    "session_id": "r8-june",
-   "number_label": "同意第7号",
-   "kind": "同意",
-   "title": "川辺町農業委員会委員の任命につき同意を求める件",
+   "number_label": "議第44号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 10
   },
   {
-   "id": "kawabe-r8-june-11",
+   "id": "hichiso-r8-june-11",
    "session_id": "r8-june",
-   "number_label": "同意第8号",
-   "kind": "同意",
-   "title": "川辺町農業委員会委員の任命につき同意を求める件",
+   "number_label": "議第45号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 11
   },
   {
-   "id": "kawabe-r8-june-12",
+   "id": "hichiso-r8-june-12",
    "session_id": "r8-june",
-   "number_label": "同意第9号",
-   "kind": "同意",
-   "title": "川辺町農業委員会委員の任命につき同意を求める件",
+   "number_label": "議第46号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 12
   },
   {
-   "id": "kawabe-r8-june-13",
+   "id": "hichiso-r8-june-13",
    "session_id": "r8-june",
-   "number_label": "同意第10号",
-   "kind": "同意",
-   "title": "川辺町農業委員会委員の任命につき同意を求める件",
+   "number_label": "議第47号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 13
   },
   {
-   "id": "kawabe-r8-june-14",
+   "id": "hichiso-r8-june-14",
    "session_id": "r8-june",
-   "number_label": "同意第11号",
-   "kind": "同意",
-   "title": "川辺町農業委員会委員の任命につき同意を求める件",
+   "number_label": "議第48号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 14
   },
   {
-   "id": "kawabe-r8-june-15",
+   "id": "hichiso-r8-june-15",
    "session_id": "r8-june",
-   "number_label": "同意第12号",
-   "kind": "同意",
-   "title": "川辺町農業委員会委員の任命につき同意を求める件",
+   "number_label": "議第49号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 15
   },
   {
-   "id": "kawabe-r8-june-16",
+   "id": "hichiso-r8-june-16",
    "session_id": "r8-june",
-   "number_label": "同意第13号",
-   "kind": "同意",
-   "title": "川辺町農業委員会委員の任命につき同意を求める件",
+   "number_label": "議第50号",
+   "kind": "議案",
+   "title": "七宗町農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 16
   },
   {
-   "id": "kawabe-r8-june-17",
+   "id": "hichiso-r8-june-17",
    "session_id": "r8-june",
-   "number_label": "同意第14号",
-   "kind": "同意",
-   "title": "川辺町農業委員会委員の任命につき同意を求める件",
-   "result": "同意",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "number_label": "議第51号",
+   "kind": "議案",
+   "title": "ひちそうまちづくり寄附金条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 17
   },
   {
-   "id": "kawabe-r8-june-18",
+   "id": "hichiso-r8-june-18",
    "session_id": "r8-june",
-   "number_label": "議案第22号",
+   "number_label": "議第52号",
    "kind": "議案",
-   "title": "川辺町議会議員及び川辺町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "title": "七宗町介護保険条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 18
   },
   {
-   "id": "kawabe-r8-june-19",
+   "id": "hichiso-r8-june-19",
    "session_id": "r8-june",
-   "number_label": "議案第23号",
+   "number_label": "議第53号",
    "kind": "議案",
-   "title": "川辺町附属機関設置条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "title": "七宗町消防団員等公務災害補償条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 19
   },
   {
-   "id": "kawabe-r8-june-20",
+   "id": "hichiso-r8-june-20",
    "session_id": "r8-june",
-   "number_label": "議案第24号",
+   "number_label": "議第54号",
    "kind": "議案",
-   "title": "川辺町消防団員等公務災害補償条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "title": "令和8年度七宗町一般会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 20
   },
   {
-   "id": "kawabe-r8-june-21",
+   "id": "hichiso-r8-june-21",
    "session_id": "r8-june",
-   "number_label": "議案第25号",
+   "number_label": "議第55号",
    "kind": "議案",
-   "title": "川辺町第6次総合計画基本構想を定めることについて",
-   "result": "可決",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "title": "令和8年度七宗町国民健康保険事業特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 21
   },
   {
-   "id": "kawabe-r8-june-22",
+   "id": "hichiso-r8-june-22",
    "session_id": "r8-june",
-   "number_label": "議案第26号",
+   "number_label": "議第56号",
    "kind": "議案",
-   "title": "令和8年度川辺町一般会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "title": "上麻生小学校解体工事請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 22
   },
   {
-   "id": "kawabe-r8-june-23",
+   "id": "hichiso-r8-june-23",
    "session_id": "r8-june",
-   "number_label": "議案第27号",
+   "number_label": "議第57号",
    "kind": "議案",
-   "title": "令和8年度川辺町介護保険特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "title": "旧神渕小学校及び付属施設の指定管理者の指定について",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 23
   },
   {
-   "id": "kawabe-r8-june-24",
+   "id": "hichiso-r8-june-24",
    "session_id": "r8-june",
-   "number_label": "議案第28号",
-   "kind": "議案",
-   "title": "令和8年度川辺町水道事業会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "number_label": "報告第2号",
+   "kind": "報告",
+   "title": "例月出納検査結果報告書について",
+   "result": "報告済み",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 24
   },
   {
-   "id": "kawabe-r8-june-25",
+   "id": "hichiso-r8-june-25",
    "session_id": "r8-june",
-   "number_label": "議案第29号",
-   "kind": "議案",
-   "title": "令和8年度川辺町下水道事業会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "number_label": "報告第3号",
+   "kind": "報告",
+   "title": "令和7年度七宗町一般会計繰越明許費繰越計算書について",
+   "result": "報告済み",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 25
   },
   {
-   "id": "kawabe-r8-june-26",
+   "id": "hichiso-r8-june-26",
    "session_id": "r8-june",
-   "number_label": "議案第30号",
-   "kind": "議案",
-   "title": "令和8年度川辺町介護保険特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "令和7年度七宗町簡易水道事業会計予算繰越計算書について",
+   "result": "報告済み",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 26
   },
   {
-   "id": "kawabe-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "報告第3号",
-   "kind": "報告",
-   "title": "令和7年度決算に係る健全化判断比率について",
-   "result": "報告のみ",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "id": "hichiso-r8-july-extra-01",
+   "session_id": "r8-july-extra",
+   "number_label": "議第58号",
+   "kind": "議案",
+   "title": "七宗町職員の分限に関する手続及び効果に関する条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "kawabe-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "報告第4号",
-   "kind": "報告",
-   "title": "令和7年度決算に係る資金不足比率について",
-   "result": "報告のみ",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "id": "hichiso-r8-july-extra-02",
+   "session_id": "r8-july-extra",
+   "number_label": "議第59号",
+   "kind": "議案",
+   "title": "令和8年度七宗町一般会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "kawabe-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "報告第5号",
-   "kind": "報告",
-   "title": "放棄した債権について（水道料金）",
-   "result": "報告のみ",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "id": "hichiso-r8-july-extra-03",
+   "session_id": "r8-july-extra",
+   "number_label": "議第60号",
+   "kind": "議案",
+   "title": "令和8年度七宗町介護保険事業特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "kawabe-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "放棄した債権について（学校給食費）",
-   "result": "報告のみ",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "id": "hichiso-r8-july-extra-04",
+   "session_id": "r8-july-extra",
+   "number_label": "議第61号",
+   "kind": "議案",
+   "title": "町道落合葛屋線災害防除工事請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf",
    "source_is_pdf": true,
    "sort_order": 4
   },
   {
-   "id": "kawabe-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "同意第15号",
-   "kind": "同意",
-   "title": "川辺町監査委員の選任につき同意を求める件",
-   "result": "同意（賛成4・反対3）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "id": "hichiso-r8-july-extra-05",
+   "session_id": "r8-july-extra",
+   "number_label": "議第62号",
+   "kind": "議案",
+   "title": "町道路線の変更について",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf",
    "source_is_pdf": true,
    "sort_order": 5
   },
   {
-   "id": "kawabe-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "同意第16号",
-   "kind": "同意",
-   "title": "川辺町教育委員会委員の任命につき同意を求める件",
-   "result": "同意（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "id": "hichiso-r8-july-extra-06",
+   "session_id": "r8-july-extra",
+   "number_label": "報告第5号",
+   "kind": "報告",
+   "title": "法人の経営状況について",
+   "result": "報告済み",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf",
    "source_is_pdf": true,
    "sort_order": 6
   },
   {
-   "id": "kawabe-r8-september-07",
+   "id": "hichiso-r8-september-01",
    "session_id": "r8-september",
-   "number_label": "諮問第2号",
-   "kind": "諮問",
-   "title": "人権擁護委員の候補者の推薦について",
-   "result": "適任として答申（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "number_label": "議第63号",
+   "kind": "議案",
+   "title": "七宗町町民運動場及び附属施設並びに屋外夜間照明施設の設置及び管理に関する条例を廃止する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "hichiso-r8-september-02",
+   "session_id": "r8-september",
+   "number_label": "議第64号",
+   "kind": "議案",
+   "title": "七宗町職員の給与に関する条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "hichiso-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "議第65号",
+   "kind": "議案",
+   "title": "令和8年度七宗町一般会計補正予算（第3号）",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "hichiso-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "議第66号",
+   "kind": "議案",
+   "title": "令和8年度七宗町国民健康保険事業特別会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "hichiso-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "議第67号",
+   "kind": "議案",
+   "title": "令和8年度七宗町介護保険事業特別会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "hichiso-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "議第68号",
+   "kind": "議案",
+   "title": "令和8年度七宗町後期高齢者医療事業特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "hichiso-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "議第69号",
+   "kind": "議案",
+   "title": "令和8年度七宗町神渕財産区特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 7
   },
   {
-   "id": "kawabe-r8-september-08",
+   "id": "hichiso-r8-september-08",
    "session_id": "r8-september",
-   "number_label": "議案第31号",
+   "number_label": "議第70号",
    "kind": "議案",
-   "title": "町道の路線廃止及び認定について",
-   "result": "可決（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "title": "令和8年度七宗町中麻生財産区特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 8
   },
   {
-   "id": "kawabe-r8-september-09",
+   "id": "hichiso-r8-september-09",
    "session_id": "r8-september",
-   "number_label": "議案第32号",
+   "number_label": "議第71号",
    "kind": "議案",
-   "title": "川辺町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例",
-   "result": "可決（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "title": "令和8年度七宗町簡易水道事業会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 9
   },
   {
-   "id": "kawabe-r8-september-10",
+   "id": "hichiso-r8-september-10",
    "session_id": "r8-september",
-   "number_label": "議案第33号",
+   "number_label": "議第72号",
    "kind": "議案",
-   "title": "商工観光課新設に伴う関係条例の整理に関する条例",
-   "result": "可決（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "title": "令和8年度七宗町下水道事業会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 10
   },
   {
-   "id": "kawabe-r8-september-11",
+   "id": "hichiso-r8-september-11",
    "session_id": "r8-september",
-   "number_label": "議案第34号",
+   "number_label": "議第73号",
    "kind": "議案",
-   "title": "令和8年度川辺町一般会計補正予算（第2号）",
-   "result": "可決（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "title": "七宗町教育委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 11
   },
   {
-   "id": "kawabe-r8-september-12",
+   "id": "hichiso-r8-september-12",
    "session_id": "r8-september",
-   "number_label": "議案第35号",
-   "kind": "議案",
-   "title": "令和8年度川辺町国民健康保険特別会計補正予算（第1号）",
-   "result": "可決（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "number_label": "認定第1号",
+   "kind": "認定",
+   "title": "令和7年度七宗町一般会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 12
   },
   {
-   "id": "kawabe-r8-september-13",
+   "id": "hichiso-r8-september-13",
    "session_id": "r8-september",
-   "number_label": "議案第36号",
-   "kind": "議案",
-   "title": "令和8年度川辺町後期高齢者医療特別会計補正予算（第1号）",
-   "result": "可決（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "number_label": "認定第2号",
+   "kind": "認定",
+   "title": "令和7年度七宗町国民健康保険事業特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 13
   },
   {
-   "id": "kawabe-r8-september-14",
+   "id": "hichiso-r8-september-14",
    "session_id": "r8-september",
-   "number_label": "議案第37号",
-   "kind": "議案",
-   "title": "令和8年度川辺町介護保険特別会計補正予算（第3号）",
-   "result": "可決（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "number_label": "認定第3号",
+   "kind": "認定",
+   "title": "令和7年度七宗町介護保険事業特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 14
   },
   {
-   "id": "kawabe-r8-september-15",
+   "id": "hichiso-r8-september-15",
    "session_id": "r8-september",
-   "number_label": "議案第38号",
-   "kind": "議案",
-   "title": "令和8年度川辺町下水道事業会計補正予算（第2号）",
-   "result": "可決（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "number_label": "認定第4号",
+   "kind": "認定",
+   "title": "令和7年度七宗町後期高齢者医療事業特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 15
   },
   {
-   "id": "kawabe-r8-september-16",
+   "id": "hichiso-r8-september-16",
    "session_id": "r8-september",
-   "number_label": "認定第1号",
+   "number_label": "認定第5号",
    "kind": "認定",
-   "title": "令和7年度川辺町一般会計歳入歳出決算認定について",
-   "result": "認定（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "title": "令和7年度七宗町神渕財産区特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 16
   },
   {
-   "id": "kawabe-r8-september-17",
+   "id": "hichiso-r8-september-17",
    "session_id": "r8-september",
-   "number_label": "認定第2号",
+   "number_label": "認定第6号",
    "kind": "認定",
-   "title": "令和7年度川辺町国民健康保険事業特別会計歳入歳出決算認定について",
-   "result": "認定（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "title": "令和7年度七宗町上麻生財産区特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 17
   },
   {
-   "id": "kawabe-r8-september-18",
+   "id": "hichiso-r8-september-18",
    "session_id": "r8-september",
-   "number_label": "認定第3号",
+   "number_label": "認定第7号",
    "kind": "認定",
-   "title": "令和7年度川辺町後期高齢者医療特別会計歳入歳出決算認定について",
-   "result": "認定（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "title": "令和7年度七宗町中麻生財産区特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 18
   },
   {
-   "id": "kawabe-r8-september-19",
+   "id": "hichiso-r8-september-19",
    "session_id": "r8-september",
-   "number_label": "認定第4号",
+   "number_label": "認定第8号",
    "kind": "認定",
-   "title": "令和7年度川辺町介護保険特別会計歳入歳出決算認定について",
-   "result": "認定（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "title": "令和7年度七宗町簡易水道事業会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 19
   },
   {
-   "id": "kawabe-r8-september-20",
+   "id": "hichiso-r8-september-20",
    "session_id": "r8-september",
-   "number_label": "認定第5号",
+   "number_label": "認定第9号",
    "kind": "認定",
-   "title": "令和7年度川辺町水道事業会計決算認定について",
-   "result": "認定（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "title": "令和7年度七宗町下水道事業会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 20
   },
   {
-   "id": "kawabe-r8-september-21",
+   "id": "hichiso-r8-september-21",
    "session_id": "r8-september",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "令和7年度川辺町下水道事業会計決算認定について",
-   "result": "認定（賛成8・反対0）",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "number_label": "発議第2号",
+   "kind": "発議",
+   "title": "議員定数及び議会のあり方に関する特別委員会の設置及び付託について",
+   "result": "原案可決",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "source_is_pdf": true,
    "sort_order": 21
+  },
+  {
+   "id": "hichiso-r8-september-22",
+   "session_id": "r8-september",
+   "number_label": "報告第6号",
+   "kind": "報告",
+   "title": "例月出納検査結果報告書について",
+   "result": "報告済み",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "hichiso-r8-september-23",
+   "session_id": "r8-september",
+   "number_label": "報告第7号",
+   "kind": "報告",
+   "title": "教育に関する事務の管理及び執行の状況の点検及び評価の報告について",
+   "result": "報告済み",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "hichiso-r8-september-24",
+   "session_id": "r8-september",
+   "number_label": "報告第8号",
+   "kind": "報告",
+   "title": "令和7年度健全化判断比率及び資金不足比率の審査意見の報告について",
+   "result": "報告済み",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
   }
  ],
  "bill_contents": [
   {
-   "bill_id": "kawabe-r8-june-01",
+   "bill_id": "hichiso-r8-june-01",
    "level": "normal",
-   "summary": "「令和7年度川辺町一般会計及び川辺町介護保険特別会計繰越明許費繰越計算書」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に報告第1号として掲載されています。結果は「報告のみ」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「令和7年度川辺町一般会計及び川辺町介護保険特別会計繰越明許費繰越計算書」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に報告第1号として掲載されています。結果は「報告のみ」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「専決処分の承認を求めることについて（七宗町税条例の一部を改正する条例について）」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に承認第5号として掲載されています。結果は「原案承認」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「専決処分の承認を求めることについて（七宗町税条例の一部を改正する条例について）」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に承認第5号として掲載されています。結果は「原案承認」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-02",
+   "bill_id": "hichiso-r8-june-02",
    "level": "normal",
-   "summary": "「令和7年度川辺町下水道事業会計予算繰越計算書」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に報告第2号として掲載されています。結果は「報告のみ」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「令和7年度川辺町下水道事業会計予算繰越計算書」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に報告第2号として掲載されています。結果は「報告のみ」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「専決処分の承認を求めることについて（七宗町国民健康保険税条例の一部を改正する条例について）」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に承認第6号として掲載されています。結果は「原案承認」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「専決処分の承認を求めることについて（七宗町国民健康保険税条例の一部を改正する条例について）」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に承認第6号として掲載されています。結果は「原案承認」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-03",
+   "bill_id": "hichiso-r8-june-03",
    "level": "normal",
-   "summary": "「専決処分について承認を求める件《川辺町税条例の一部を改正する条例》」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に承認第4号として掲載されています。結果は「承認」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「専決処分について承認を求める件《川辺町税条例の一部を改正する条例》」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に承認第4号として掲載されています。結果は「承認」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第37号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第37号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-04",
+   "bill_id": "hichiso-r8-june-04",
    "level": "normal",
-   "summary": "「専決処分について承認を求める件《川辺町国民健康保険税条例の一部を改正する条例》」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に承認第5号として掲載されています。結果は「承認」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「専決処分について承認を求める件《川辺町国民健康保険税条例の一部を改正する条例》」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に承認第5号として掲載されています。結果は「承認」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第38号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第38号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-05",
+   "bill_id": "hichiso-r8-june-05",
    "level": "normal",
-   "summary": "「川辺町固定資産評価審査委員会委員の選任につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第2号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町固定資産評価審査委員会委員の選任につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第2号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第39号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第39号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-06",
+   "bill_id": "hichiso-r8-june-06",
    "level": "normal",
-   "summary": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第3号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第3号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第40号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第40号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-07",
+   "bill_id": "hichiso-r8-june-07",
    "level": "normal",
-   "summary": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第4号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第4号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第41号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第41号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-08",
+   "bill_id": "hichiso-r8-june-08",
    "level": "normal",
-   "summary": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第5号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第5号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第42号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第42号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-09",
+   "bill_id": "hichiso-r8-june-09",
    "level": "normal",
-   "summary": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第6号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第6号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第43号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第43号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-10",
+   "bill_id": "hichiso-r8-june-10",
    "level": "normal",
-   "summary": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第7号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第7号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第44号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第44号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-11",
+   "bill_id": "hichiso-r8-june-11",
    "level": "normal",
-   "summary": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第8号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第8号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第45号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第45号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-12",
+   "bill_id": "hichiso-r8-june-12",
    "level": "normal",
-   "summary": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第9号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第9号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第46号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第46号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-13",
+   "bill_id": "hichiso-r8-june-13",
    "level": "normal",
-   "summary": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第10号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第10号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第47号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第47号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-14",
+   "bill_id": "hichiso-r8-june-14",
    "level": "normal",
-   "summary": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第11号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第11号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第48号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第48号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-15",
+   "bill_id": "hichiso-r8-june-15",
    "level": "normal",
-   "summary": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第12号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第12号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第49号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第49号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-16",
+   "bill_id": "hichiso-r8-june-16",
    "level": "normal",
-   "summary": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第13号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第13号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第50号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町農業委員会委員の任命について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第50号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-17",
+   "bill_id": "hichiso-r8-june-17",
    "level": "normal",
-   "summary": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第14号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町農業委員会委員の任命につき同意を求める件」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に同意第14号として掲載されています。結果は「同意」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「ひちそうまちづくり寄附金条例の一部を改正する条例について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第51号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「ひちそうまちづくり寄附金条例の一部を改正する条例について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第51号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-18",
+   "bill_id": "hichiso-r8-june-18",
    "level": "normal",
-   "summary": "「川辺町議会議員及び川辺町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第22号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町議会議員及び川辺町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第22号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町介護保険条例の一部を改正する条例について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第52号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町介護保険条例の一部を改正する条例について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第52号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-19",
+   "bill_id": "hichiso-r8-june-19",
    "level": "normal",
-   "summary": "「川辺町附属機関設置条例の一部を改正する条例」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第23号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町附属機関設置条例の一部を改正する条例」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第23号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「七宗町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第53号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第53号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-20",
+   "bill_id": "hichiso-r8-june-20",
    "level": "normal",
-   "summary": "「川辺町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第24号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第24号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「令和8年度七宗町一般会計補正予算（第1号）」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第54号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和8年度七宗町一般会計補正予算（第1号）」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第54号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-21",
+   "bill_id": "hichiso-r8-june-21",
    "level": "normal",
-   "summary": "「川辺町第6次総合計画基本構想を定めることについて」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第25号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「川辺町第6次総合計画基本構想を定めることについて」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第25号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「令和8年度七宗町国民健康保険事業特別会計補正予算（第1号）」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第55号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和8年度七宗町国民健康保険事業特別会計補正予算（第1号）」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第55号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-22",
+   "bill_id": "hichiso-r8-june-22",
    "level": "normal",
-   "summary": "「令和8年度川辺町一般会計補正予算（第1号）」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第26号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「令和8年度川辺町一般会計補正予算（第1号）」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第26号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「上麻生小学校解体工事請負契約の締結について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第56号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「上麻生小学校解体工事請負契約の締結について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第56号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-23",
+   "bill_id": "hichiso-r8-june-23",
    "level": "normal",
-   "summary": "「令和8年度川辺町介護保険特別会計補正予算（第1号）」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第27号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「令和8年度川辺町介護保険特別会計補正予算（第1号）」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第27号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「旧神渕小学校及び付属施設の指定管理者の指定について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第57号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「旧神渕小学校及び付属施設の指定管理者の指定について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に議第57号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-24",
+   "bill_id": "hichiso-r8-june-24",
    "level": "normal",
-   "summary": "「令和8年度川辺町水道事業会計補正予算（第1号）」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第28号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「令和8年度川辺町水道事業会計補正予算（第1号）」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第28号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「例月出納検査結果報告書について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に報告第2号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「例月出納検査結果報告書について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に報告第2号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-25",
+   "bill_id": "hichiso-r8-june-25",
    "level": "normal",
-   "summary": "「令和8年度川辺町下水道事業会計補正予算（第1号）」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第29号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「令和8年度川辺町下水道事業会計補正予算（第1号）」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第29号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「令和7年度七宗町一般会計繰越明許費繰越計算書について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に報告第3号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和7年度七宗町一般会計繰越明許費繰越計算書について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に報告第3号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-june-26",
+   "bill_id": "hichiso-r8-june-26",
    "level": "normal",
-   "summary": "「令和8年度川辺町介護保険特別会計補正予算（第2号）」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第30号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "body": "「令和8年度川辺町介護保険特別会計補正予算（第2号）」は、令和8年第2回川辺町議会定例会（6月定例会）の公式会議録に議案第30号として掲載されています。結果は「可決」です。公式資料（川辺町公式ホームページの会議録）に基づきます。議員別賛否は公式会議録では公表されておらず、賛否が分かれた案件については『かわべ議会だより』に議員別賛否表が掲載される形式です。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf"
+   "summary": "「令和7年度七宗町簡易水道事業会計予算繰越計算書について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に報告第4号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和7年度七宗町簡易水道事業会計予算繰越計算書について」は、令和8年七宗町議会第2回定例会（6月定例会）の公式会議録に報告第4号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-01",
+   "bill_id": "hichiso-r8-july-extra-01",
    "level": "normal",
-   "summary": "「令和7年度決算に係る健全化判断比率について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に報告第3号として掲載されています。結果は「報告のみ」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「令和7年度決算に係る健全化判断比率について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に報告第3号として掲載されています。結果は「報告のみ」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「七宗町職員の分限に関する手続及び効果に関する条例の一部を改正する条例について」は、令和8年七宗町議会第1回臨時会（7月臨時会）の公式会議録に議第58号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町職員の分限に関する手続及び効果に関する条例の一部を改正する条例について」は、令和8年七宗町議会第1回臨時会（7月臨時会）の公式会議録に議第58号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-02",
+   "bill_id": "hichiso-r8-july-extra-02",
    "level": "normal",
-   "summary": "「令和7年度決算に係る資金不足比率について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に報告第4号として掲載されています。結果は「報告のみ」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「令和7年度決算に係る資金不足比率について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に報告第4号として掲載されています。結果は「報告のみ」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和8年度七宗町一般会計補正予算（第2号）」は、令和8年七宗町議会第1回臨時会（7月臨時会）の公式会議録に議第59号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和8年度七宗町一般会計補正予算（第2号）」は、令和8年七宗町議会第1回臨時会（7月臨時会）の公式会議録に議第59号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-03",
+   "bill_id": "hichiso-r8-july-extra-03",
    "level": "normal",
-   "summary": "「放棄した債権について（水道料金）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に報告第5号として掲載されています。結果は「報告のみ」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「放棄した債権について（水道料金）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に報告第5号として掲載されています。結果は「報告のみ」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和8年度七宗町介護保険事業特別会計補正予算（第1号）」は、令和8年七宗町議会第1回臨時会（7月臨時会）の公式会議録に議第60号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和8年度七宗町介護保険事業特別会計補正予算（第1号）」は、令和8年七宗町議会第1回臨時会（7月臨時会）の公式会議録に議第60号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-04",
+   "bill_id": "hichiso-r8-july-extra-04",
    "level": "normal",
-   "summary": "「放棄した債権について（学校給食費）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に報告第6号として掲載されています。結果は「報告のみ」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「放棄した債権について（学校給食費）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に報告第6号として掲載されています。結果は「報告のみ」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「町道落合葛屋線災害防除工事請負契約の締結について」は、令和8年七宗町議会第1回臨時会（7月臨時会）の公式会議録に議第61号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「町道落合葛屋線災害防除工事請負契約の締結について」は、令和8年七宗町議会第1回臨時会（7月臨時会）の公式会議録に議第61号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-05",
+   "bill_id": "hichiso-r8-july-extra-05",
    "level": "normal",
-   "summary": "「川辺町監査委員の選任につき同意を求める件」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に同意第15号として掲載されています。結果は「同意（賛成4・反対3）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「川辺町監査委員の選任につき同意を求める件」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に同意第15号として掲載されています。結果は「同意（賛成4・反対3）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「町道路線の変更について」は、令和8年七宗町議会第1回臨時会（7月臨時会）の公式会議録に議第62号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「町道路線の変更について」は、令和8年七宗町議会第1回臨時会（7月臨時会）の公式会議録に議第62号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-06",
+   "bill_id": "hichiso-r8-july-extra-06",
    "level": "normal",
-   "summary": "「川辺町教育委員会委員の任命につき同意を求める件」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に同意第16号として掲載されています。結果は「同意（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「川辺町教育委員会委員の任命につき同意を求める件」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に同意第16号として掲載されています。結果は「同意（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「法人の経営状況について」は、令和8年七宗町議会第1回臨時会（7月臨時会）の公式会議録に報告第5号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「法人の経営状況について」は、令和8年七宗町議会第1回臨時会（7月臨時会）の公式会議録に報告第5号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-07",
+   "bill_id": "hichiso-r8-september-01",
    "level": "normal",
-   "summary": "「人権擁護委員の候補者の推薦について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に諮問第2号として掲載されています。結果は「適任として答申（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「人権擁護委員の候補者の推薦について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に諮問第2号として掲載されています。結果は「適任として答申（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「七宗町町民運動場及び附属施設並びに屋外夜間照明施設の設置及び管理に関する条例を廃止する条例について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第63号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町町民運動場及び附属施設並びに屋外夜間照明施設の設置及び管理に関する条例を廃止する条例について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第63号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-08",
+   "bill_id": "hichiso-r8-september-02",
    "level": "normal",
-   "summary": "「町道の路線廃止及び認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第31号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「町道の路線廃止及び認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第31号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「七宗町職員の給与に関する条例の一部を改正する条例について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第64号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町職員の給与に関する条例の一部を改正する条例について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第64号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-09",
+   "bill_id": "hichiso-r8-september-03",
    "level": "normal",
-   "summary": "「川辺町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第32号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「川辺町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第32号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和8年度七宗町一般会計補正予算（第3号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第65号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和8年度七宗町一般会計補正予算（第3号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第65号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-10",
+   "bill_id": "hichiso-r8-september-04",
    "level": "normal",
-   "summary": "「商工観光課新設に伴う関係条例の整理に関する条例」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第33号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「商工観光課新設に伴う関係条例の整理に関する条例」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第33号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和8年度七宗町国民健康保険事業特別会計補正予算（第2号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第66号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和8年度七宗町国民健康保険事業特別会計補正予算（第2号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第66号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-11",
+   "bill_id": "hichiso-r8-september-05",
    "level": "normal",
-   "summary": "「令和8年度川辺町一般会計補正予算（第2号）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第34号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「令和8年度川辺町一般会計補正予算（第2号）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第34号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和8年度七宗町介護保険事業特別会計補正予算（第2号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第67号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和8年度七宗町介護保険事業特別会計補正予算（第2号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第67号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-12",
+   "bill_id": "hichiso-r8-september-06",
    "level": "normal",
-   "summary": "「令和8年度川辺町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第35号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「令和8年度川辺町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第35号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和8年度七宗町後期高齢者医療事業特別会計補正予算（第1号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第68号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和8年度七宗町後期高齢者医療事業特別会計補正予算（第1号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第68号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-13",
+   "bill_id": "hichiso-r8-september-07",
    "level": "normal",
-   "summary": "「令和8年度川辺町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第36号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「令和8年度川辺町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第36号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和8年度七宗町神渕財産区特別会計補正予算（第1号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第69号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和8年度七宗町神渕財産区特別会計補正予算（第1号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第69号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-14",
+   "bill_id": "hichiso-r8-september-08",
    "level": "normal",
-   "summary": "「令和8年度川辺町介護保険特別会計補正予算（第3号）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第37号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「令和8年度川辺町介護保険特別会計補正予算（第3号）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第37号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和8年度七宗町中麻生財産区特別会計補正予算（第1号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第70号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和8年度七宗町中麻生財産区特別会計補正予算（第1号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第70号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-15",
+   "bill_id": "hichiso-r8-september-09",
    "level": "normal",
-   "summary": "「令和8年度川辺町下水道事業会計補正予算（第2号）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第38号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「令和8年度川辺町下水道事業会計補正予算（第2号）」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に議案第38号として掲載されています。結果は「可決（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和8年度七宗町簡易水道事業会計補正予算（第1号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第71号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和8年度七宗町簡易水道事業会計補正予算（第1号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第71号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-16",
+   "bill_id": "hichiso-r8-september-10",
    "level": "normal",
-   "summary": "「令和7年度川辺町一般会計歳入歳出決算認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に認定第1号として掲載されています。結果は「認定（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「令和7年度川辺町一般会計歳入歳出決算認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に認定第1号として掲載されています。結果は「認定（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和8年度七宗町下水道事業会計補正予算（第1号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第72号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和8年度七宗町下水道事業会計補正予算（第1号）」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第72号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-17",
+   "bill_id": "hichiso-r8-september-11",
    "level": "normal",
-   "summary": "「令和7年度川辺町国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に認定第2号として掲載されています。結果は「認定（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「令和7年度川辺町国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に認定第2号として掲載されています。結果は「認定（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「七宗町教育委員会委員の任命について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第73号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「七宗町教育委員会委員の任命について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に議第73号として掲載されています。結果は「同意」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-18",
+   "bill_id": "hichiso-r8-september-12",
    "level": "normal",
-   "summary": "「令和7年度川辺町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に認定第3号として掲載されています。結果は「認定（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「令和7年度川辺町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に認定第3号として掲載されています。結果は「認定（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和7年度七宗町一般会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第1号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和7年度七宗町一般会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第1号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-19",
+   "bill_id": "hichiso-r8-september-13",
    "level": "normal",
-   "summary": "「令和7年度川辺町介護保険特別会計歳入歳出決算認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に認定第4号として掲載されています。結果は「認定（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「令和7年度川辺町介護保険特別会計歳入歳出決算認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に認定第4号として掲載されています。結果は「認定（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和7年度七宗町国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第2号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和7年度七宗町国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第2号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-20",
+   "bill_id": "hichiso-r8-september-14",
    "level": "normal",
-   "summary": "「令和7年度川辺町水道事業会計決算認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に認定第5号として掲載されています。結果は「認定（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「令和7年度川辺町水道事業会計決算認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に認定第5号として掲載されています。結果は「認定（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和7年度七宗町介護保険事業特別会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第3号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和7年度七宗町介護保険事業特別会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第3号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
-   "bill_id": "kawabe-r8-september-21",
+   "bill_id": "hichiso-r8-september-15",
    "level": "normal",
-   "summary": "「令和7年度川辺町下水道事業会計決算認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に認定第6号として掲載されています。結果は「認定（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "body": "「令和7年度川辺町下水道事業会計決算認定について」は、令和8年第3回川辺町議会定例会（9月定例会）の公式会議録に認定第6号として掲載されています。結果は「認定（賛成8・反対0）」です。公式資料（川辺町公式ホームページの会議録）に基づきます。採決状況（賛成・反対）は『かわべ議会だより』No.189の議案一覧表に公表されており、賛否が分かれた同意第15号については議員別賛否表も掲載されています。",
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf"
+   "summary": "「令和7年度七宗町後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第4号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和7年度七宗町後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第4号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
+  },
+  {
+   "bill_id": "hichiso-r8-september-16",
+   "level": "normal",
+   "summary": "「令和7年度七宗町神渕財産区特別会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第5号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和7年度七宗町神渕財産区特別会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第5号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
+  },
+  {
+   "bill_id": "hichiso-r8-september-17",
+   "level": "normal",
+   "summary": "「令和7年度七宗町上麻生財産区特別会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第6号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和7年度七宗町上麻生財産区特別会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第6号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
+  },
+  {
+   "bill_id": "hichiso-r8-september-18",
+   "level": "normal",
+   "summary": "「令和7年度七宗町中麻生財産区特別会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第7号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和7年度七宗町中麻生財産区特別会計歳入歳出決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第7号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
+  },
+  {
+   "bill_id": "hichiso-r8-september-19",
+   "level": "normal",
+   "summary": "「令和7年度七宗町簡易水道事業会計決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第8号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和7年度七宗町簡易水道事業会計決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第8号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
+  },
+  {
+   "bill_id": "hichiso-r8-september-20",
+   "level": "normal",
+   "summary": "「令和7年度七宗町下水道事業会計決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第9号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和7年度七宗町下水道事業会計決算認定について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に認定第9号として掲載されています。結果は「認定」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
+  },
+  {
+   "bill_id": "hichiso-r8-september-21",
+   "level": "normal",
+   "summary": "「議員定数及び議会のあり方に関する特別委員会の設置及び付託について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に発議第2号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「議員定数及び議会のあり方に関する特別委員会の設置及び付託について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に発議第2号として掲載されています。結果は「原案可決」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
+  },
+  {
+   "bill_id": "hichiso-r8-september-22",
+   "level": "normal",
+   "summary": "「例月出納検査結果報告書について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に報告第6号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「例月出納検査結果報告書について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に報告第6号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
+  },
+  {
+   "bill_id": "hichiso-r8-september-23",
+   "level": "normal",
+   "summary": "「教育に関する事務の管理及び執行の状況の点検及び評価の報告について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に報告第7号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「教育に関する事務の管理及び執行の状況の点検及び評価の報告について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に報告第7号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
+  },
+  {
+   "bill_id": "hichiso-r8-september-24",
+   "level": "normal",
+   "summary": "「令和7年度健全化判断比率及び資金不足比率の審査意見の報告について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に報告第8号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和7年度健全化判断比率及び資金不足比率の審査意見の報告について」は、令和8年七宗町議会第3回定例会（9月定例会）の公式会議録に報告第8号として掲載されています。結果は「報告済み」です。公式資料（七宗町公式ウエブサイトの会議録）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   }
  ],
  "general_questions": [
   {
    "session_id": "r8-june",
-   "member_name": "奥田哲也",
+   "member_name": "加納竜也",
    "faction": null,
    "topics": [
-    "川辺西小学校の防犯・安全警備体制について"
+    "Gクレジットの活用について"
    ],
-   "answer_summary": "町長は、西小学校と隣接する第1こども園・体育館周辺、プール周辺で敷地境界の隔離が不十分であること、防犯カメラの死角と台数不足を防犯上の脆弱性として確認し、子どもの安全は最優先で早急な対応を検討すると答えました。東・北小学校と中学校も含め、緊急性の高い防犯カメラの増設と画角調整を早急に実施し、境界部分への暫定的な侵入防止策や見守り、避難訓練などハード・ソフト両面の対策を学校・地域と相談しながら検討するとしました（公式会議録）。",
+   "answer_summary": "産業建設課長は、Gクレジットは森林整備の財源確保や脱炭素への貢献として有効な選択肢の一つと認識する一方、対象森林の選定や吸収量算定、認定手続、継続的な管理体制や林業関係者との調整が必要なため、本町に適した方法を探っていくと答弁しました。",
    "notice_only": false,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "sort_order": 1
   },
   {
    "session_id": "r8-june",
-   "member_name": "桜井真茂",
+   "member_name": "和田真一郎",
    "faction": null,
    "topics": [
-    "ナフサ不足に伴うごみ袋の供給と値上げについて",
-    "夏の児童の下校時におけるバスの運行について",
-    "スポーツ少年団活動及び地域クラブ活動の送迎の現状について"
+    "主要地方道可児金山線の道路整備事業について"
    ],
-   "answer_summary": "ごみ袋は5月末時点で今年度末まで対応可能な在庫があり、値上げは行わない方針と答えました。夏の下校支援バスは、対象を距離2.5キロ以上から2キロ以上へ、学年を低学年から全学年へ試行的に拡大すると町長が答えました。スポーツ少年団等の送迎は現地集合・解散や保護者の相乗りが原則で、実費精算の徹底や任意保険・スポーツ安全保険加入の指導など、安全対策に万全を期すと答えました（公式会議録）。",
+   "answer_summary": "町長は、昨年度に2号橋梁の地質調査・予備設計が行われ、今年度は路線全体の道路詳細設計と1号橋梁の詳細設計が行われる予定と伺っているとし、国・県へ早期完成を強く伝えていくと答弁しました。",
    "notice_only": false,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "sort_order": 2
   },
   {
    "session_id": "r8-june",
-   "member_name": "井戸三兼",
+   "member_name": "古田好文",
    "faction": null,
    "topics": [
-    "川辺町における商業活性化対策について",
-    "福祉バスの停留所について"
+    "道の駅周辺イベントによる集客増加について",
+    "農業体験を生かしたロックタウンプラザ野彩ひろばの活性化について"
    ],
-   "answer_summary": "町長は、空き店舗の実態把握や所有者の意向調査、登録制度の創設検討、既存の小規模企業者等整備補助金の活用促進、固定資産税等の支援の研究を進め、イベントの集客を商店街への回遊につなげる取り組みや、令和9年度からの商工・観光一体の組織体制構築を進めると答えました。福祉バス役場前停留所の公民館入口への移設は、安全面・運用面・公平性の課題から見送り、屋根の設置も現時点では見送ると答えました（公式会議録）。",
+   "answer_summary": "総務課長は、ふるさと開発と連携し町民も参加できるイベントづくりに取り組むと答弁。産業建設課長は、野菜作り勉強会から出荷までの一体的な流れは有効だが、行政主導だけでは課題も多く、農業者や関係団体の主体的な関わりと生産者団体の組織化への支援が重要と答弁しました。",
    "notice_only": false,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "sort_order": 3
   },
   {
    "session_id": "r8-june",
-   "member_name": "市原敬夫",
+   "member_name": "上野和義",
    "faction": null,
    "topics": [
-    "高齢化時代における福祉政策について",
-    "高齢者の社会参加とシルバー人材センターへの支援について",
-    "高齢者の健康管理について",
-    "補聴器購入費用の一部補助について"
+    "上麻生駅を中心とした地域環境づくりについて",
+    "旧神渕小学校の今後の利活用方針について"
    ],
-   "answer_summary": "町長は「健康長寿」を柱に、高齢者が活躍できるまちづくり、元気になる場の創出、公園の利活用を重視すると答えました。後期高齢者健診の項目拡充は慎重に判断し、人間ドック助成は総合的に勘案して研究するとしました。シルバー人材センターとは連携を図り無理なく活躍できる環境づくりを進め、補聴器購入助成は対象・所得要件・助成額・財政負担を整理し前向きに検討すると答えました（公式会議録）。",
+   "answer_summary": "総務課長は、上麻生駅前については住民の意見を生かしたまちづくりを進めると答弁。旧神渕小学校は地域住民の交流の場や団体活動の拠点、体験イベント、学校教育との連携の場として、児童の安全に配慮しながら有効活用を検討すると答弁しました。",
    "notice_only": false,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "sort_order": 4
   },
   {
    "session_id": "r8-june",
-   "member_name": "櫻井芳男",
+   "member_name": "福井德一",
    "faction": null,
    "topics": [
-    "自治会組織の継続と加入促進、負担軽減・資金援助、執行部と議会の共同の取り組みについて"
+    "高齢者の見守りと対象外の方の見守りについて"
    ],
-   "answer_summary": "加入促進チラシの配布や相談支援、区長アンケートによる課題把握を進め、文書配布の回覧化や区長会長職の廃止、公民館修繕補助の見直しなど負担軽減・資金支援を行ってきたと答えました。自治会の在り方について執行部と議会が共同で現状把握や課題整理を行うことは前向きに受け止め、枠組みづくりを調整していくとし、町長も自治会を共助の核となる自立した組織として、協働するパートナーとして向き合うと答えました（公式会議録）。",
+   "answer_summary": "健康福祉課長は、安否確認基準の明確化、面会拒否時の複数機関による対応、警察連携基準の整備、記録・情報共有の徹底の4対策を講じ、郵便局等との見守り協定機関とも連携して再発防止を図ると答弁しました。",
    "notice_only": false,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8-1.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第2回定例会.pdf",
    "sort_order": 5
   },
   {
    "session_id": "r8-september",
-   "member_name": "市原敬夫",
+   "member_name": "加納竜也",
    "faction": null,
    "topics": [
-    "「小さな親切運動」の拡充について"
+    "森林環境譲与税の今後の活用について"
    ],
-   "answer_summary": "教育長は、他者を思いやる心を育てることは教育の重要な基盤であり、学校・家庭・地域が一体となることが不可欠と答えました。教育委員会は自発的な善意や取り組みを支援し、各校の校長と情報を共有して子どもの思いやりの芽を育てるほか、家庭教育学級や青少年育成町民会議の場を通じて思いやりの大切さを話題にするよう働きかけ、温かみと思いやりのある地域社会の実現に取り組むとしました（公式会議録・議会だよりNo.189）。",
+   "answer_summary": "産業建設課長は、令和元年度から令和7年度までに1億1,950万4,000円の譲与を受け意向調査や林道・竹林整備等に活用し、令和7年度末に2,234万円を基金に積み立てたと説明。今後も森林整備やバッファーゾーン整備などに計画的・有効に活用すると答弁しました。",
    "notice_only": false,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%889.8-18%EF%BC%89HP%E7%94%A8.pdf",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
    "sort_order": 1
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "上野和義",
+   "faction": null,
+   "topics": [
+    "地区防災計画の策定と防災士の活用について"
+   ],
+   "answer_summary": "町長は、地区から相談があればハザード情報の提供や作成手順の助言など必要な支援を行い、防災士や自主防災組織等との連携を進め、防災士養成も国・県制度等を参考に検討すると答弁しました。",
+   "notice_only": false,
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "和田真一郎",
+   "faction": null,
+   "topics": [
+    "七宗町の人口減少について"
+   ],
+   "answer_summary": "町長は、国勢調査で県内最も高い減少率となった結果を重く受け止め、人口の数だけでなく住みたい・住み続けたいと思える町の魅力を高めることが重要とし、休日七宗高校、子育て・移住定住支援、企業誘致、空き家活用等を総合的に進めると答弁しました。",
+   "notice_only": false,
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "福井德一",
+   "faction": null,
+   "topics": [
+    "落合橋付近における町道栢野線の新設について"
+   ],
+   "answer_summary": "町長は、落合橋は上麻生地区と神渕地区を結ぶ重要な橋であり、今年度に概略設計を実施して最適なルートを決定し、県の技術的助言や国・県の交付金・補助制度の活用で早期着工につなげると答弁しました。",
+   "notice_only": false,
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "sort_order": 4
   }
  ],
  "councilors": [
   {
    "seat_number": 1,
-   "name": "井戸三兼",
+   "name": "加納竜也",
    "role": null,
    "faction": null,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/05/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF%EF%BC%88R7.4.28%EF%BC%89.pdf"
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
    "seat_number": 2,
-   "name": "平岡正男",
-   "role": null,
+   "name": "和田真一郎",
+   "role": "副議長",
    "faction": null,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/05/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF%EF%BC%88R7.4.28%EF%BC%89.pdf"
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf"
   },
   {
    "seat_number": 3,
-   "name": "奥田哲也",
+   "name": "上野和義",
    "role": null,
    "faction": null,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/05/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF%EF%BC%88R7.4.28%EF%BC%89.pdf"
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
    "seat_number": 4,
-   "name": "桜井真茂",
+   "name": "古田好文",
    "role": null,
    "faction": null,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/05/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF%EF%BC%88R7.4.28%EF%BC%89.pdf"
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
    "seat_number": 5,
-   "name": "佐伯雄幸",
-   "role": "副議長",
+   "name": "松山成美",
+   "role": "議長",
    "faction": null,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/05/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF%EF%BC%88R7.4.28%EF%BC%89.pdf"
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第1回臨時会.pdf"
   },
   {
    "seat_number": 6,
-   "name": "巖敬一郎",
+   "name": "中島寛直",
    "role": null,
    "faction": null,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/05/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF%EF%BC%88R7.4.28%EF%BC%89.pdf"
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   },
   {
    "seat_number": 7,
-   "name": "市原敬夫",
+   "name": "福井德一",
    "role": null,
    "faction": null,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/05/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF%EF%BC%88R7.4.28%EF%BC%89.pdf"
-  },
-  {
-   "seat_number": 8,
-   "name": "石原利春",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/05/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF%EF%BC%88R7.4.28%EF%BC%89.pdf"
-  },
-  {
-   "seat_number": 9,
-   "name": "櫻井芳男",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/05/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF%EF%BC%88R7.4.28%EF%BC%89.pdf"
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf"
   }
  ]
 }
