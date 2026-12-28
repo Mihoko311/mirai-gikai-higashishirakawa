@@ -1,1811 +1,1185 @@
 {
- "sessions": [
-  {
-   "id": "r8-june",
-   "name": "令和8年第2回垂井町議会定例会（6月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-06-03",
-   "ends_on": "2026-06-12",
-   "status": "held",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "sort_order": 1,
-   "summary": "令和8年度の流れ：6月定例会（第2回）、9月定例会（第3回、令和7年度決算認定・議員定数条例改正）、12月定例会（第4回）と続き、令和9年3月定例会が開催予定です。6月定例会は6月3日から12日まで開かれ、6月10日に一般質問が行われました。報告5件・議案30件・議員派遣の件1件の計36件を収録し、報告・承認・原案可決・同意・決定となりました。一般質問は7人が行いました。答弁要旨は議会だよりNo.221（令和8年8月号）と6月10日の会議録に公表されていますが、seedへの転記は待ちです。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r8-september",
-   "name": "令和8年第3回垂井町議会定例会（9月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-09-02",
-   "ends_on": "2026-09-18",
-   "status": "held",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "sort_order": 2,
-   "summary": "令和8年度の流れ：6月定例会（第2回）、9月定例会（第3回、令和7年度決算認定・議員定数条例改正）、12月定例会（第4回）と続き、令和9年3月定例会が開催予定です。9月定例会は9月2日から18日まで開かれ、9月16日に一般質問が行われました。報告1件・議案13件・議会議案1件（議員定数を13人から11人に改める条例改正）・議員派遣の件1件の計16件を収録し、令和7年度決算は認定されました。一般質問は7人が行いました。答弁要旨は議会だよりNo.222（令和8年11月号）と9月16日の会議録に公表されていますが、seedへの転記は待ちです。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r8-december",
-   "name": "令和8年第4回垂井町議会定例会（12月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-12-02",
-   "ends_on": "2026-12-11",
-   "status": "held",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "sort_order": 3,
-   "summary": "令和8年度の流れ：6月定例会（第2回）、9月定例会（第3回、令和7年度決算認定・議員定数条例改正）、12月定例会（第4回）と続き、令和9年3月定例会が開催予定です。12月定例会は12月2日から11日まで開かれ、12月9日に一般質問が行われました。議案20件・請願1件（採択）・議会議案2件・広域連合議会議員の選挙・特別委員会調査結果報告・議員派遣の件の計26件を収録しました。一般質問は8人が行い、答弁要旨（議会だより次号・会議録）は未公表のため通告段階として収録しています。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r9-march",
-   "name": "令和9年3月定例会",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/4336.html",
-   "sort_order": 4,
-   "summary": "開催予定です。公式サイトの会期日程・議案・会議結果ページには令和8年第4回定例会までが掲載されており、令和9年3月定例会の日程・議案・質問者は未公表です。"
-  }
- ],
- "bills": [
-  {
-   "id": "tarui-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "報告第2号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "報告",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "tarui-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "報告第3号",
-   "kind": "報告",
-   "title": "垂井町一般会計繰越明許費の報告について",
-   "result": "報告",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "tarui-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "報告第4号",
-   "kind": "報告",
-   "title": "垂井町水道事業会計予算の繰越報告について",
-   "result": "報告",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "tarui-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "報告第5号",
-   "kind": "報告",
-   "title": "垂井町下水道事業会計予算の繰越報告について",
-   "result": "報告",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "tarui-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "垂井町土地開発公社の経営状況を説明する書類の提出について",
-   "result": "報告",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "tarui-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "議第28号",
-   "kind": "議案",
-   "title": "専決処分の承認について",
-   "result": "承認",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "tarui-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議第29号",
-   "kind": "議案",
-   "title": "専決処分の承認について",
-   "result": "承認",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "tarui-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "議第30号",
-   "kind": "議案",
-   "title": "専決処分の承認について",
-   "result": "承認",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "tarui-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "議第31号",
-   "kind": "議案",
-   "title": "垂井町監査委員条例及び垂井町水道事業及び下水道事業の設置等に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "tarui-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "議第32号",
-   "kind": "議案",
-   "title": "垂井町印鑑登録に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "tarui-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "議第33号",
-   "kind": "議案",
-   "title": "垂井町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "tarui-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "議第34号",
-   "kind": "議案",
-   "title": "垂井町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "tarui-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "議第35号",
-   "kind": "議案",
-   "title": "垂井町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "tarui-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "議第36号",
-   "kind": "議案",
-   "title": "垂井町移動等の円滑化のために必要な町道の構造に関する基準を定める条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "tarui-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "議第37号",
-   "kind": "議案",
-   "title": "垂井町消防団員等公務災害補償条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "tarui-r8-june-16",
-   "session_id": "r8-june",
-   "number_label": "議第38号",
-   "kind": "議案",
-   "title": "消防ポンプ自動車の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "tarui-r8-june-17",
-   "session_id": "r8-june",
-   "number_label": "議第39号",
-   "kind": "議案",
-   "title": "土地の処分について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "tarui-r8-june-18",
-   "session_id": "r8-june",
-   "number_label": "議第40号",
-   "kind": "議案",
-   "title": "敷原線外道路改良工事（第1工区）請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "tarui-r8-june-19",
-   "session_id": "r8-june",
-   "number_label": "議第41号",
-   "kind": "議案",
-   "title": "敷原線外道路改良工事（第2工区）請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "tarui-r8-june-20",
-   "session_id": "r8-june",
-   "number_label": "議第42号",
-   "kind": "議案",
-   "title": "令和8年度垂井町一般会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "tarui-r8-june-21",
-   "session_id": "r8-june",
-   "number_label": "議第43号",
-   "kind": "議案",
-   "title": "令和8年度垂井町介護保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "tarui-r8-june-22",
-   "session_id": "r8-june",
-   "number_label": "議第44号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "tarui-r8-june-23",
-   "session_id": "r8-june",
-   "number_label": "議第45号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "tarui-r8-june-24",
-   "session_id": "r8-june",
-   "number_label": "議第46号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "tarui-r8-june-25",
-   "session_id": "r8-june",
-   "number_label": "議第47号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "tarui-r8-june-26",
-   "session_id": "r8-june",
-   "number_label": "議第48号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "tarui-r8-june-27",
-   "session_id": "r8-june",
-   "number_label": "議第49号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "tarui-r8-june-28",
-   "session_id": "r8-june",
-   "number_label": "議第50号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "tarui-r8-june-29",
-   "session_id": "r8-june",
-   "number_label": "議第51号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "tarui-r8-june-30",
-   "session_id": "r8-june",
-   "number_label": "議第52号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "tarui-r8-june-31",
-   "session_id": "r8-june",
-   "number_label": "議第53号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "tarui-r8-june-32",
-   "session_id": "r8-june",
-   "number_label": "議第54号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "tarui-r8-june-33",
-   "session_id": "r8-june",
-   "number_label": "議第55号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 33
-  },
-  {
-   "id": "tarui-r8-june-34",
-   "session_id": "r8-june",
-   "number_label": "議第56号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 34
-  },
-  {
-   "id": "tarui-r8-june-35",
-   "session_id": "r8-june",
-   "number_label": "議第57号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 35
-  },
-  {
-   "id": "tarui-r8-june-36",
-   "session_id": "r8-june",
-   "number_label": "－",
-   "kind": "その他",
-   "title": "議員派遣の件",
-   "result": "決定",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf",
-   "source_is_pdf": true,
-   "sort_order": 36
-  },
-  {
-   "id": "tarui-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "報告第7号",
-   "kind": "報告",
-   "title": "令和7年度垂井町健全化判断比率及び資金不足比率の報告について",
-   "result": "報告",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "tarui-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "議第58号",
-   "kind": "議案",
-   "title": "専決処分の承認について",
-   "result": "承認",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "tarui-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "議第59号",
-   "kind": "議案",
-   "title": "専決処分の承認について",
-   "result": "承認",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "tarui-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "議第60号",
-   "kind": "議案",
-   "title": "令和7年度垂井町一般会計及び特別会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "tarui-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "議第61号",
-   "kind": "議案",
-   "title": "令和7年度垂井町水道事業会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "tarui-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議第62号",
-   "kind": "議案",
-   "title": "令和7年度垂井町下水道事業会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "tarui-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議第63号",
-   "kind": "議案",
-   "title": "垂井町認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "tarui-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議第64号",
-   "kind": "議案",
-   "title": "垂井町老人福祉センターの設置及び管理に関する条例の廃止について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "tarui-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議第65号",
-   "kind": "議案",
-   "title": "府中地区まちづくりセンター移転改修事業備品（什器関係）の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "tarui-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "議第66号",
-   "kind": "議案",
-   "title": "令和8年度垂井町一般会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "tarui-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "議第67号",
-   "kind": "議案",
-   "title": "令和8年度垂井町国民健康保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "tarui-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "議第68号",
-   "kind": "議案",
-   "title": "令和8年度垂井町介護保険特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "tarui-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "議第69号",
-   "kind": "議案",
-   "title": "令和8年度垂井町後期高齢者医療特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "tarui-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "議第70号",
-   "kind": "議案",
-   "title": "人権擁護委員の候補者の推薦について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "tarui-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "議会議案第1号",
-   "kind": "議会議案",
-   "title": "垂井町議会議員定数条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "tarui-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "－",
-   "kind": "その他",
-   "title": "議員派遣の件",
-   "result": "決定",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "tarui-r8-december-01",
-   "session_id": "r8-december",
-   "number_label": "議第71号",
-   "kind": "議案",
-   "title": "専決処分の承認について",
-   "result": "承認",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "tarui-r8-december-02",
-   "session_id": "r8-december",
-   "number_label": "議第72号",
-   "kind": "議案",
-   "title": "専決処分の承認について",
-   "result": "承認",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "tarui-r8-december-03",
-   "session_id": "r8-december",
-   "number_label": "議第73号",
-   "kind": "議案",
-   "title": "垂井町ホテルの誘致に関する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "tarui-r8-december-04",
-   "session_id": "r8-december",
-   "number_label": "議第74号",
-   "kind": "議案",
-   "title": "垂井町小中学校再編整備審議会の設置に関する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "tarui-r8-december-05",
-   "session_id": "r8-december",
-   "number_label": "議第75号",
-   "kind": "議案",
-   "title": "垂井町地区まちづくりセンターの設置及び管理等に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "tarui-r8-december-06",
-   "session_id": "r8-december",
-   "number_label": "議第76号",
-   "kind": "議案",
-   "title": "垂井町議会議員の議員報酬、費用弁償等に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "tarui-r8-december-07",
-   "session_id": "r8-december",
-   "number_label": "議第77号",
-   "kind": "議案",
-   "title": "垂井町常勤の特別職職員の給与に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "tarui-r8-december-08",
-   "session_id": "r8-december",
-   "number_label": "議第78号",
-   "kind": "議案",
-   "title": "垂井町職員の給与に関する条例及び垂井町一般職の任期付職員の採用等に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "tarui-r8-december-09",
-   "session_id": "r8-december",
-   "number_label": "議第79号",
-   "kind": "議案",
-   "title": "垂井町税賦課徴収条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "tarui-r8-december-10",
-   "session_id": "r8-december",
-   "number_label": "議第80号",
-   "kind": "議案",
-   "title": "垂井町福祉医療費助成に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "tarui-r8-december-11",
-   "session_id": "r8-december",
-   "number_label": "議第81号",
-   "kind": "議案",
-   "title": "垂井町下水道条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "tarui-r8-december-12",
-   "session_id": "r8-december",
-   "number_label": "議第82号",
-   "kind": "議案",
-   "title": "敷原線外道路改良工事（第3工区）請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "tarui-r8-december-13",
-   "session_id": "r8-december",
-   "number_label": "議第83号",
-   "kind": "議案",
-   "title": "敷原線外道路改良工事（第4工区）請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "tarui-r8-december-14",
-   "session_id": "r8-december",
-   "number_label": "議第84号",
-   "kind": "議案",
-   "title": "令和8年度垂井町一般会計補正予算（第7号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "tarui-r8-december-15",
-   "session_id": "r8-december",
-   "number_label": "議第85号",
-   "kind": "議案",
-   "title": "令和8年度垂井町介護保険特別会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "tarui-r8-december-16",
-   "session_id": "r8-december",
-   "number_label": "議第86号",
-   "kind": "議案",
-   "title": "令和8年度垂井町水道事業会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "tarui-r8-december-17",
-   "session_id": "r8-december",
-   "number_label": "議第87号",
-   "kind": "議案",
-   "title": "土地の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "tarui-r8-december-18",
-   "session_id": "r8-december",
-   "number_label": "議第88号",
-   "kind": "議案",
-   "title": "教育委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "tarui-r8-december-19",
-   "session_id": "r8-december",
-   "number_label": "議第89号",
-   "kind": "議案",
-   "title": "監査委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "tarui-r8-december-20",
-   "session_id": "r8-december",
-   "number_label": "議第90号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "tarui-r8-december-21",
-   "session_id": "r8-december",
-   "number_label": "請願第1号",
-   "kind": "請願",
-   "title": "土地改良施設の管理運営に係る支援を求める請願",
-   "result": "採択",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "tarui-r8-december-22",
-   "session_id": "r8-december",
-   "number_label": "議会議案第2号",
-   "kind": "議会議案",
-   "title": "垂井町議会の個人情報の保護に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "tarui-r8-december-23",
-   "session_id": "r8-december",
-   "number_label": "議会議案第3号",
-   "kind": "議会議案",
-   "title": "垂井町議会委員会条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "tarui-r8-december-24",
-   "session_id": "r8-december",
-   "number_label": "－",
-   "kind": "その他",
-   "title": "岐阜県後期高齢者医療広域連合議会議員の選挙",
-   "result": "当選人：早野博文",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "tarui-r8-december-25",
-   "session_id": "r8-december",
-   "number_label": "－",
-   "kind": "その他",
-   "title": "水道事業等に関する調査特別委員会調査結果報告の件",
-   "result": "報告",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "tarui-r8-december-26",
-   "session_id": "r8-december",
-   "number_label": "－",
-   "kind": "その他",
-   "title": "議員派遣の件",
-   "result": "決定",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "tarui-r8-june-01",
-   "level": "normal",
-   "summary": "「専決処分の報告について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に報告第2号として掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分の報告について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に報告第2号として掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-02",
-   "level": "normal",
-   "summary": "「垂井町一般会計繰越明許費の報告について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に報告第3号として掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町一般会計繰越明許費の報告について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に報告第3号として掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-03",
-   "level": "normal",
-   "summary": "「垂井町水道事業会計予算の繰越報告について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に報告第4号として掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町水道事業会計予算の繰越報告について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に報告第4号として掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-04",
-   "level": "normal",
-   "summary": "「垂井町下水道事業会計予算の繰越報告について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に報告第5号として掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町下水道事業会計予算の繰越報告について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に報告第5号として掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-05",
-   "level": "normal",
-   "summary": "「垂井町土地開発公社の経営状況を説明する書類の提出について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に報告第6号として掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町土地開発公社の経営状況を説明する書類の提出について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に報告第6号として掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-06",
-   "level": "normal",
-   "summary": "「専決処分の承認について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第28号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分の承認について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第28号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-07",
-   "level": "normal",
-   "summary": "「専決処分の承認について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第29号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分の承認について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第29号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-08",
-   "level": "normal",
-   "summary": "「専決処分の承認について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第30号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分の承認について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第30号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-09",
-   "level": "normal",
-   "summary": "「垂井町監査委員条例及び垂井町水道事業及び下水道事業の設置等に関する条例の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第31号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町監査委員条例及び垂井町水道事業及び下水道事業の設置等に関する条例の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第31号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-10",
-   "level": "normal",
-   "summary": "「垂井町印鑑登録に関する条例の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第32号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町印鑑登録に関する条例の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第32号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-11",
-   "level": "normal",
-   "summary": "「垂井町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第33号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第33号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-12",
-   "level": "normal",
-   "summary": "「垂井町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第34号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第34号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-13",
-   "level": "normal",
-   "summary": "「垂井町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第35号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第35号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-14",
-   "level": "normal",
-   "summary": "「垂井町移動等の円滑化のために必要な町道の構造に関する基準を定める条例の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第36号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町移動等の円滑化のために必要な町道の構造に関する基準を定める条例の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第36号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-15",
-   "level": "normal",
-   "summary": "「垂井町消防団員等公務災害補償条例の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第37号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町消防団員等公務災害補償条例の一部改正について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第37号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-16",
-   "level": "normal",
-   "summary": "「消防ポンプ自動車の取得について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第38号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「消防ポンプ自動車の取得について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第38号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-17",
-   "level": "normal",
-   "summary": "「土地の処分について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第39号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「土地の処分について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第39号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-18",
-   "level": "normal",
-   "summary": "「敷原線外道路改良工事（第1工区）請負契約の締結について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第40号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「敷原線外道路改良工事（第1工区）請負契約の締結について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第40号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-19",
-   "level": "normal",
-   "summary": "「敷原線外道路改良工事（第2工区）請負契約の締結について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第41号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「敷原線外道路改良工事（第2工区）請負契約の締結について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第41号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-20",
-   "level": "normal",
-   "summary": "「令和8年度垂井町一般会計補正予算（第2号）」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第42号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度垂井町一般会計補正予算（第2号）」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第42号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-21",
-   "level": "normal",
-   "summary": "「令和8年度垂井町介護保険特別会計補正予算（第1号）」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第43号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度垂井町介護保険特別会計補正予算（第1号）」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第43号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-22",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第44号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第44号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-23",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第45号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第45号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-24",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第46号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第46号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-25",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第47号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第47号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-26",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第48号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第48号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-27",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第49号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第49号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-28",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第50号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第50号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-29",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第51号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第51号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-30",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第52号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第52号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-31",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第53号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第53号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-32",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第54号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第54号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-33",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第55号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第55号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-34",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第56号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第56号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-35",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第57号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に議第57号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-june-36",
-   "level": "normal",
-   "summary": "「議員派遣の件」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に番号なしとして掲載されています。結果は「決定」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「議員派遣の件」は、令和8年第2回垂井町議会定例会（6月定例会）の公式資料（会議結果）に番号なしとして掲載されています。結果は「決定」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/13831.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-01",
-   "level": "normal",
-   "summary": "「令和7年度垂井町健全化判断比率及び資金不足比率の報告について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に報告第7号として掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度垂井町健全化判断比率及び資金不足比率の報告について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に報告第7号として掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-02",
-   "level": "normal",
-   "summary": "「専決処分の承認について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第58号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分の承認について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第58号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-03",
-   "level": "normal",
-   "summary": "「専決処分の承認について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第59号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分の承認について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第59号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-04",
-   "level": "normal",
-   "summary": "「令和7年度垂井町一般会計及び特別会計決算認定について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第60号として掲載されています。結果は「認定」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度垂井町一般会計及び特別会計決算認定について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第60号として掲載されています。結果は「認定」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-05",
-   "level": "normal",
-   "summary": "「令和7年度垂井町水道事業会計決算認定について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第61号として掲載されています。結果は「認定」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度垂井町水道事業会計決算認定について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第61号として掲載されています。結果は「認定」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-06",
-   "level": "normal",
-   "summary": "「令和7年度垂井町下水道事業会計決算認定について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第62号として掲載されています。結果は「認定」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度垂井町下水道事業会計決算認定について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第62号として掲載されています。結果は「認定」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-07",
-   "level": "normal",
-   "summary": "「垂井町認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第63号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第63号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-08",
-   "level": "normal",
-   "summary": "「垂井町老人福祉センターの設置及び管理に関する条例の廃止について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第64号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町老人福祉センターの設置及び管理に関する条例の廃止について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第64号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-09",
-   "level": "normal",
-   "summary": "「府中地区まちづくりセンター移転改修事業備品（什器関係）の取得について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第65号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「府中地区まちづくりセンター移転改修事業備品（什器関係）の取得について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第65号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-10",
-   "level": "normal",
-   "summary": "「令和8年度垂井町一般会計補正予算（第4号）」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第66号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度垂井町一般会計補正予算（第4号）」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第66号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-11",
-   "level": "normal",
-   "summary": "「令和8年度垂井町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第67号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度垂井町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第67号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-12",
-   "level": "normal",
-   "summary": "「令和8年度垂井町介護保険特別会計補正予算（第2号）」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第68号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度垂井町介護保険特別会計補正予算（第2号）」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第68号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-13",
-   "level": "normal",
-   "summary": "「令和8年度垂井町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第69号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度垂井町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第69号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-14",
-   "level": "normal",
-   "summary": "「人権擁護委員の候補者の推薦について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第70号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「人権擁護委員の候補者の推薦について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議第70号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-15",
-   "level": "normal",
-   "summary": "「垂井町議会議員定数条例の一部改正について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議会議案第1号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町議会議員定数条例の一部改正について」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に議会議案第1号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-september-16",
-   "level": "normal",
-   "summary": "「議員派遣の件」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に番号なしとして掲載されています。結果は「決定」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「議員派遣の件」は、令和8年第3回垂井町議会定例会（9月定例会）の公式資料（会議結果）に番号なしとして掲載されています。結果は「決定」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14612.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-01",
-   "level": "normal",
-   "summary": "「専決処分の承認について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第71号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分の承認について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第71号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-02",
-   "level": "normal",
-   "summary": "「専決処分の承認について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第72号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分の承認について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第72号として掲載されています。結果は「承認」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-03",
-   "level": "normal",
-   "summary": "「垂井町ホテルの誘致に関する条例の制定について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第73号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町ホテルの誘致に関する条例の制定について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第73号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-04",
-   "level": "normal",
-   "summary": "「垂井町小中学校再編整備審議会の設置に関する条例の制定について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第74号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町小中学校再編整備審議会の設置に関する条例の制定について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第74号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-05",
-   "level": "normal",
-   "summary": "「垂井町地区まちづくりセンターの設置及び管理等に関する条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第75号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町地区まちづくりセンターの設置及び管理等に関する条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第75号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-06",
-   "level": "normal",
-   "summary": "「垂井町議会議員の議員報酬、費用弁償等に関する条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第76号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町議会議員の議員報酬、費用弁償等に関する条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第76号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-07",
-   "level": "normal",
-   "summary": "「垂井町常勤の特別職職員の給与に関する条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第77号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町常勤の特別職職員の給与に関する条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第77号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-08",
-   "level": "normal",
-   "summary": "「垂井町職員の給与に関する条例及び垂井町一般職の任期付職員の採用等に関する条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第78号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町職員の給与に関する条例及び垂井町一般職の任期付職員の採用等に関する条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第78号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-09",
-   "level": "normal",
-   "summary": "「垂井町税賦課徴収条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第79号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町税賦課徴収条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第79号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-10",
-   "level": "normal",
-   "summary": "「垂井町福祉医療費助成に関する条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第80号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町福祉医療費助成に関する条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第80号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-11",
-   "level": "normal",
-   "summary": "「垂井町下水道条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第81号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町下水道条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第81号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-12",
-   "level": "normal",
-   "summary": "「敷原線外道路改良工事（第3工区）請負契約の締結について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第82号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「敷原線外道路改良工事（第3工区）請負契約の締結について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第82号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-13",
-   "level": "normal",
-   "summary": "「敷原線外道路改良工事（第4工区）請負契約の締結について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第83号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「敷原線外道路改良工事（第4工区）請負契約の締結について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第83号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-14",
-   "level": "normal",
-   "summary": "「令和8年度垂井町一般会計補正予算（第7号）」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第84号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度垂井町一般会計補正予算（第7号）」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第84号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-15",
-   "level": "normal",
-   "summary": "「令和8年度垂井町介護保険特別会計補正予算（第3号）」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第85号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度垂井町介護保険特別会計補正予算（第3号）」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第85号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-16",
-   "level": "normal",
-   "summary": "「令和8年度垂井町水道事業会計補正予算（第2号）」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第86号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度垂井町水道事業会計補正予算（第2号）」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第86号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-17",
-   "level": "normal",
-   "summary": "「土地の取得について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第87号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「土地の取得について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第87号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-18",
-   "level": "normal",
-   "summary": "「教育委員会委員の任命について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第88号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「教育委員会委員の任命について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第88号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-19",
-   "level": "normal",
-   "summary": "「監査委員の選任について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第89号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「監査委員の選任について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第89号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-20",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第90号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「農業委員会委員の任命について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議第90号として掲載されています。結果は「同意」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-21",
-   "level": "normal",
-   "summary": "「土地改良施設の管理運営に係る支援を求める請願」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に請願第1号として掲載されています。結果は「採択」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「土地改良施設の管理運営に係る支援を求める請願」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に請願第1号として掲載されています。結果は「採択」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-22",
-   "level": "normal",
-   "summary": "「垂井町議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議会議案第2号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議会議案第2号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-23",
-   "level": "normal",
-   "summary": "「垂井町議会委員会条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議会議案第3号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「垂井町議会委員会条例の一部改正について」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に議会議案第3号として掲載されています。結果は「原案可決」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-24",
-   "level": "normal",
-   "summary": "「岐阜県後期高齢者医療広域連合議会議員の選挙」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に番号なしとして掲載されています。結果は「当選人：早野博文」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「岐阜県後期高齢者医療広域連合議会議員の選挙」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に番号なしとして掲載されています。結果は「当選人：早野博文」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-25",
-   "level": "normal",
-   "summary": "「水道事業等に関する調査特別委員会調査結果報告の件」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に番号なしとして掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「水道事業等に関する調査特別委員会調査結果報告の件」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に番号なしとして掲載されています。結果は「報告」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  },
-  {
-   "bill_id": "tarui-r8-december-26",
-   "level": "normal",
-   "summary": "「議員派遣の件」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に番号なしとして掲載されています。結果は「決定」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「議員派遣の件」は、令和8年第4回垂井町議会定例会（12月定例会）の公式資料（会議結果）に番号なしとして掲載されています。結果は「決定」です。公式資料（垂井町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/15134.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "乾豊",
-   "faction": null,
-   "topics": [
-    "垂井町の教育方針について",
-    "養護老人ホームの措置制度について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/17472.html",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "水野忠宗",
-   "faction": null,
-   "topics": [
-    "市街化調整区域での地域コミュニティ維持のために"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/17472.html",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "小宅宏",
-   "faction": null,
-   "topics": [
-    "高すぎる国民健康保険料（税）を引きさげるために！"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/17472.html",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "中村ひとみ",
-   "faction": null,
-   "topics": [
-    "熊本地震10年／「関連死ゼロ」へつなぐ命の教訓",
-    "自転車の青切符制度導入に向けた垂井町としての取り組みと課題"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/17472.html",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "藤墳理",
-   "faction": null,
-   "topics": [
-    "医療福祉連携とワンストップサービスについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/17472.html",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "江上裕子",
-   "faction": null,
-   "topics": [
-    "生命の摂理を踏まえた人生設計支援と町の役割について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/17472.html",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "富田栄次",
-   "faction": null,
-   "topics": [
-    "大型商業施設（コメリ、トライアル）の出店に伴う交通問題と排水問題とホタルの里について",
-    "小中学校の学級定数を30人以下とする少人数学級の実現を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/17472.html",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "藤墳理",
-   "faction": null,
-   "topics": [
-    "老人福祉センター閉館に伴う老人福祉について",
-    "少子化に伴う特色ある学校教育について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/18803.html",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "江上裕子",
-   "faction": null,
-   "topics": [
-    "本当に必要な方に確実に届く福祉支援のあり方について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/18803.html",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "中川泰一",
-   "faction": null,
-   "topics": [
-    "岩手こども園の閉園について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/18803.html",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "小宅宏",
-   "faction": null,
-   "topics": [
-    "防災を最優先に！とりわけ小中学校の体育館の空調設置は喫緊の課題"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/18803.html",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "富田栄次",
-   "faction": null,
-   "topics": [
-    "AI時代を生きる子どもたちの情報活用能力をどう育てるか",
-    "高齢者・障がいのある方・交通弱者にAIオンデマンド交通を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/18803.html",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "中村ひとみ",
-   "faction": null,
-   "topics": [
-    "災害時における応援職員の受入れ体制について",
-    "元気な今だからこそ伝える「たるい これからノート」の導入を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/18803.html",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "若山隆史",
-   "faction": null,
-   "topics": [
-    "垂井町の南北幹線道路車紀行による「現在の景観」と「将来の景観」創りについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/18803.html",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "中川泰一",
-   "faction": null,
-   "topics": [
-    "太陽光発電の設置について",
-    "市街化調整区域における土地利用の規制緩和について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/19770.html",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "小宅宏",
-   "faction": null,
-   "topics": [
-    "ごみ収集の改善を！「プラスチック製容器包装」は最低、週1回に。資源物、ペットボトル（月1回）の回収日が祝日の時は、振替収集を！",
-    "若者を戦場に送る自衛官募集の自治体の個人情報提供は、違憲・違法"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/19770.html",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "藤墳理",
-   "faction": null,
-   "topics": [
-    "垂井町の学校教育について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/19770.html",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "若山隆史",
-   "faction": null,
-   "topics": [
-    "常在的特別職報酬等審議会の設置について",
-    "巡回バスの更なるサービス向上への取組について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/19770.html",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "中村ひとみ",
-   "faction": null,
-   "topics": [
-    "老人福祉センター浴場廃止後の高齢者の入浴機会の確保について",
-    "子供たちが将来の暮らしを守るための「社会保障教育」の充実について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/19770.html",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "江上裕子",
-   "faction": null,
-   "topics": [
-    "田園風景と食の安全を支える、持続可能な農業の推進について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/19770.html",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "水野忠宗",
-   "faction": null,
-   "topics": [
-    "小中学生の情報社会への対応について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/19770.html",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "富田栄次",
-   "faction": null,
-   "topics": [
-    "「ワイワイプラザ垂井」周辺における高齢者の日常的な居場所『（仮称）高齢者憩いの家』の整備を"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/19770.html",
-   "sort_order": 8
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "江上裕子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
-  },
-  {
-   "seat_number": 2,
-   "name": "中川泰一",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
-  },
-  {
-   "seat_number": 3,
-   "name": "水野忠宗",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
-  },
-  {
-   "seat_number": 4,
-   "name": "渡辺保彦",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
-  },
-  {
-   "seat_number": 5,
-   "name": "小宅宏",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "広瀬隆博",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
-  },
-  {
-   "seat_number": 9,
-   "name": "乾豊",
-   "role": "副議長",
-   "faction": null,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
-  },
-  {
-   "seat_number": 10,
-   "name": "若山隆史",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "藤墳理",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
-  },
-  {
-   "seat_number": 12,
-   "name": "中村ひとみ",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
-  },
-  {
-   "seat_number": 13,
-   "name": "富田栄次",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-april",
+      "name": "令和8年第2回神戸町議会臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-04-21",
+      "ends_on": "2026-04-21",
+      "status": "held",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "sort_order": 1,
+      "summary": "令和8年度の流れ：4月21日の第2回臨時会（議長・副議長選挙）、6月15日〜25日の第3回定例会、9月7日〜17日の第4回定例会（令和7年度決算認定）、12月7日〜17日の第5回定例会と続き、令和9年3月定例会が開催予定です。第2回臨時会は4月21日の1日間で、専決処分の承認3件、議長・副議長の選挙、委員会委員の選任、安八郡広域連合議会議員の選挙、監査委員の選任同意の計10件を審議しました。議長選挙は投票総数10票・有効6票・無効4票で宮嶋健太郎議員が、副議長選挙も有効6票・無効4票で飯沼満議員が当選しました。一般質問はありません。議員別賛否は公式サイトで公表されていません。"
+    },
+    {
+      "id": "r8-june",
+      "name": "令和8年第3回神戸町議会定例会（6月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-06-15",
+      "ends_on": "2026-06-25",
+      "status": "held",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "sort_order": 2,
+      "summary": "令和8年度の流れ：4月21日の第2回臨時会（議長・副議長選挙）、6月15日〜25日の第3回定例会、9月7日〜17日の第4回定例会（令和7年度決算認定）、12月7日〜17日の第5回定例会と続き、令和9年3月定例会が開催予定です。第3回定例会は6月15日から25日までの11日間で、工事請負契約、条例改正、一般会計補正予算（第1号）、繰越計算書等の報告4件、農業委員会委員の任命同意14件、町民体育館特別委員会の設置など計27件を収録し、いずれも原案どおり可決・同意・報告済みとなりました。一般質問は6月24日に小川榮一議員と鈴木愛子議員の2人が行いました。答弁要旨は公式会議録に基づきます。議員別賛否は公式サイトで公表されていません。"
+    },
+    {
+      "id": "r8-sept",
+      "name": "令和8年第4回神戸町議会定例会（9月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-09-07",
+      "ends_on": "2026-09-17",
+      "status": "held",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "sort_order": 3,
+      "summary": "令和8年度の流れ：4月21日の第2回臨時会（議長・副議長選挙）、6月15日〜25日の第3回定例会、9月7日〜17日の第4回定例会（令和7年度決算認定）、12月7日〜17日の第5回定例会と続き、令和9年3月定例会が開催予定です。第4回定例会は9月7日から17日までの11日間で、令和7年度各会計決算7件を全会一致で認定し、一般会計補正予算（第2号）など、議会だよりNo.198（令和8年11月1日号）で確認できた17件を収録しています（会議録は公式サイトで未公表のため、議案番号と最終日追加案件の一部は未確認で、件数は収録できた範囲です）。一般質問は飯沼満議員、小川榮一議員、大場光晴議員、鈴木愛子議員の4人が行い、質問項目は議会だよりNo.198に基づきますが、答弁要旨は縦組みPDFのため目視転記待ちです。議員別賛否は公式サイトで公表されていません。"
+    },
+    {
+      "id": "r8-dec",
+      "name": "令和8年第5回神戸町議会定例会（12月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-12-07",
+      "ends_on": "2026-12-17",
+      "status": "held",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "sort_order": 4,
+      "summary": "令和8年度の流れ：4月21日の第2回臨時会（議長・副議長選挙）、6月15日〜25日の第3回定例会、9月7日〜17日の第4回定例会（令和7年度決算認定）、12月7日〜17日の第5回定例会と続き、令和9年3月定例会が開催予定です。第5回定例会は、議会だよりNo.198のお知らせでは12月7日開会・12月16日一般質問・12月17日議案審議の日程でした。会議録と議会だより次号が公式サイトで未公表のため、議案・一般質問者は未収録です。議員別賛否は公式サイトで公表されていません。"
+    },
+    {
+      "id": "r9-march",
+      "name": "令和9年3月定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.town.godo.gifu.jp/",
+      "sort_order": 5,
+      "summary": "令和8年度の流れ：4月21日の第2回臨時会（議長・副議長選挙）、6月15日〜25日の第3回定例会、9月7日〜17日の第4回定例会（令和7年度決算認定）、12月7日〜17日の第5回定例会と続き、令和9年3月定例会が開催予定です。令和9年3月定例会は開催予定としてのみ掲載します。日程・議案・質問者は公式サイトで未公表です。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "godo-r8-april-01",
+      "session_id": "r8-april",
+      "number_label": "報第3号",
+      "kind": "報告（専決処分）",
+      "title": "令和7年度神戸町一般会計補正予算（専決第2号）の専決処分の承認について",
+      "result": "原案承認",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "godo-r8-april-02",
+      "session_id": "r8-april",
+      "number_label": "報第4号",
+      "kind": "報告（専決処分）",
+      "title": "神戸町税条例の一部を改正する条例の専決処分の承認について",
+      "result": "原案承認",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "godo-r8-april-03",
+      "session_id": "r8-april",
+      "number_label": "報第5号",
+      "kind": "報告（専決処分）",
+      "title": "神戸町国民健康保険税条例の一部を改正する条例の専決処分の承認について",
+      "result": "原案承認",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "godo-r8-april-04",
+      "session_id": "r8-april",
+      "number_label": "選第1号",
+      "kind": "選挙・選任",
+      "title": "議長の選挙について",
+      "result": "宮嶋健太郎議員が当選（有効6票・無効4票）",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "godo-r8-april-05",
+      "session_id": "r8-april",
+      "number_label": "選第2号",
+      "kind": "選挙・選任",
+      "title": "副議長の選挙について",
+      "result": "飯沼満議員が当選（有効6票・無効4票）",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "godo-r8-april-06",
+      "session_id": "r8-april",
+      "number_label": "選第3号",
+      "kind": "選挙・選任",
+      "title": "議会運営委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "godo-r8-april-07",
+      "session_id": "r8-april",
+      "number_label": "選第4号",
+      "kind": "選挙・選任",
+      "title": "広報編集特別委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "godo-r8-april-08",
+      "session_id": "r8-april",
+      "number_label": "選第5号",
+      "kind": "選挙・選任",
+      "title": "議会改革特別委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "godo-r8-april-09",
+      "session_id": "r8-april",
+      "number_label": "選第6号",
+      "kind": "選挙・選任",
+      "title": "安八郡広域連合議会議員の選挙について",
+      "result": "林利雄議員・小川榮一議員・宮嶋健太郎議員が当選",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "godo-r8-april-10",
+      "session_id": "r8-april",
+      "number_label": "議第28号",
+      "kind": "議案",
+      "title": "監査委員の選任について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "godo-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議第29号",
+      "kind": "議案",
+      "title": "中央公民館大規模改修工事の請負変更契約について",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "godo-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議第30号",
+      "kind": "議案",
+      "title": "南平野小学校屋内運動場空調機器設置工事の請負契約について",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "godo-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議第31号",
+      "kind": "議案",
+      "title": "下水管布設（R8補・面整備）第2工区工事の請負契約について",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "godo-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議第32号",
+      "kind": "議案",
+      "title": "神戸町印鑑条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "godo-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議第33号",
+      "kind": "議案",
+      "title": "神戸町税条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "godo-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議第34号",
+      "kind": "議案",
+      "title": "令和8年度神戸町一般会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "godo-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "報第6号",
+      "kind": "報告",
+      "title": "令和7年度神戸町一般会計繰越明許費に係る繰越計算書について",
+      "result": "報告済み",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "godo-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "報第7号",
+      "kind": "報告",
+      "title": "令和7年度神戸町一般会計継続費繰越計算書について",
+      "result": "報告済み",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "godo-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "報第8号",
+      "kind": "報告",
+      "title": "令和7年度神戸町水道事業会計予算繰越計算書について",
+      "result": "報告済み",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "godo-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "報第9号",
+      "kind": "報告",
+      "title": "令和7年度神戸町土地開発公社事業経営状況について",
+      "result": "報告済み",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "godo-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議第35号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "godo-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議第36号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "godo-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議第37号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "godo-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議第38号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "godo-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "議第39号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "godo-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "議第40号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "godo-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "議第41号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "godo-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "議第42号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "godo-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "議第43号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "godo-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "議第44号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "godo-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "議第45号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "godo-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "議第46号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "godo-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "議第47号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "godo-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "議第48号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "godo-r8-june-25",
+      "session_id": "r8-june",
+      "number_label": "選第7号",
+      "kind": "選挙・選任",
+      "title": "岐阜県後期高齢者医療広域連合議会議員の選挙について",
+      "result": "藤井弘之町長が当選",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "godo-r8-june-26",
+      "session_id": "r8-june",
+      "number_label": "町議第1号",
+      "kind": "議員提出議案",
+      "title": "町民体育館特別委員会の設置について",
+      "result": "設置決定",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "godo-r8-june-27",
+      "session_id": "r8-june",
+      "number_label": "選第8号",
+      "kind": "選挙・選任",
+      "title": "町民体育館特別委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "godo-r8-sept-01",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "報告（専決処分）",
+      "title": "専決処分の承認について（件名は議会だよりNo.198で確認できず、会議録公表待ち）",
+      "result": "原案承認",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "godo-r8-sept-02",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和8年度神戸町一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "godo-r8-sept-03",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和8年度神戸町国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "godo-r8-sept-04",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "godo-r8-sept-05",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "godo-r8-sept-06",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "godo-r8-sept-07",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "godo-r8-sept-08",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和7年度神戸町水道事業会計未処分利益剰余金の処分について",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "godo-r8-sept-09",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和7年度神戸町一般会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "godo-r8-sept-10",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和7年度神戸町国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "godo-r8-sept-11",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和7年度神戸町後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "godo-r8-sept-12",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和7年度神戸町障がい福祉サービス事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "godo-r8-sept-13",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和7年度神戸町学校給食事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "godo-r8-sept-14",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和7年度神戸町水道事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "godo-r8-sept-15",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和7年度神戸町下水道事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "godo-r8-sept-16",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "教育委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "godo-r8-sept-17",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "派遣",
+      "title": "議員派遣について",
+      "result": "原案可決",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "godo-r8-april-01",
+      "level": "normal",
+      "summary": "「令和7年度神戸町一般会計補正予算（専決第2号）の専決処分の承認について」は、令和8年第2回神戸町議会臨時会の公式資料に報第3号として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度神戸町一般会計補正予算（専決第2号）の専決処分の承認について」は、令和8年第2回神戸町議会臨時会の公式資料に報第3号として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "bill_id": "godo-r8-april-02",
+      "level": "normal",
+      "summary": "「神戸町税条例の一部を改正する条例の専決処分の承認について」は、令和8年第2回神戸町議会臨時会の公式資料に報第4号として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「神戸町税条例の一部を改正する条例の専決処分の承認について」は、令和8年第2回神戸町議会臨時会の公式資料に報第4号として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "bill_id": "godo-r8-april-03",
+      "level": "normal",
+      "summary": "「神戸町国民健康保険税条例の一部を改正する条例の専決処分の承認について」は、令和8年第2回神戸町議会臨時会の公式資料に報第5号として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「神戸町国民健康保険税条例の一部を改正する条例の専決処分の承認について」は、令和8年第2回神戸町議会臨時会の公式資料に報第5号として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "bill_id": "godo-r8-april-04",
+      "level": "normal",
+      "summary": "「議長の選挙について」は、令和8年第2回神戸町議会臨時会の公式資料に選第1号として掲載されています。結果は「宮嶋健太郎議員が当選（有効6票・無効4票）」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「議長の選挙について」は、令和8年第2回神戸町議会臨時会の公式資料に選第1号として掲載されています。結果は「宮嶋健太郎議員が当選（有効6票・無効4票）」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "bill_id": "godo-r8-april-05",
+      "level": "normal",
+      "summary": "「副議長の選挙について」は、令和8年第2回神戸町議会臨時会の公式資料に選第2号として掲載されています。結果は「飯沼満議員が当選（有効6票・無効4票）」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「副議長の選挙について」は、令和8年第2回神戸町議会臨時会の公式資料に選第2号として掲載されています。結果は「飯沼満議員が当選（有効6票・無効4票）」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "bill_id": "godo-r8-april-06",
+      "level": "normal",
+      "summary": "「議会運営委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に選第3号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「議会運営委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に選第3号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "bill_id": "godo-r8-april-07",
+      "level": "normal",
+      "summary": "「広報編集特別委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に選第4号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「広報編集特別委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に選第4号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "bill_id": "godo-r8-april-08",
+      "level": "normal",
+      "summary": "「議会改革特別委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に選第5号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「議会改革特別委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に選第5号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "bill_id": "godo-r8-april-09",
+      "level": "normal",
+      "summary": "「安八郡広域連合議会議員の選挙について」は、令和8年第2回神戸町議会臨時会の公式資料に選第6号として掲載されています。結果は「林利雄議員・小川榮一議員・宮嶋健太郎議員が当選」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「安八郡広域連合議会議員の選挙について」は、令和8年第2回神戸町議会臨時会の公式資料に選第6号として掲載されています。結果は「林利雄議員・小川榮一議員・宮嶋健太郎議員が当選」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "bill_id": "godo-r8-april-10",
+      "level": "normal",
+      "summary": "「監査委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に議第28号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「監査委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に議第28号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-01",
+      "level": "normal",
+      "summary": "「中央公民館大規模改修工事の請負変更契約について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第29号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「中央公民館大規模改修工事の請負変更契約について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第29号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-02",
+      "level": "normal",
+      "summary": "「南平野小学校屋内運動場空調機器設置工事の請負契約について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第30号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「南平野小学校屋内運動場空調機器設置工事の請負契約について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第30号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-03",
+      "level": "normal",
+      "summary": "「下水管布設（R8補・面整備）第2工区工事の請負契約について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第31号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「下水管布設（R8補・面整備）第2工区工事の請負契約について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第31号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-04",
+      "level": "normal",
+      "summary": "「神戸町印鑑条例の一部を改正する条例について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第32号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「神戸町印鑑条例の一部を改正する条例について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第32号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-05",
+      "level": "normal",
+      "summary": "「神戸町税条例の一部を改正する条例について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第33号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「神戸町税条例の一部を改正する条例について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第33号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-06",
+      "level": "normal",
+      "summary": "「令和8年度神戸町一般会計補正予算（第1号）」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第34号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度神戸町一般会計補正予算（第1号）」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第34号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-07",
+      "level": "normal",
+      "summary": "「令和7年度神戸町一般会計繰越明許費に係る繰越計算書について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第6号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度神戸町一般会計繰越明許費に係る繰越計算書について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第6号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-08",
+      "level": "normal",
+      "summary": "「令和7年度神戸町一般会計継続費繰越計算書について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第7号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度神戸町一般会計継続費繰越計算書について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第7号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-09",
+      "level": "normal",
+      "summary": "「令和7年度神戸町水道事業会計予算繰越計算書について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第8号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度神戸町水道事業会計予算繰越計算書について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第8号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-10",
+      "level": "normal",
+      "summary": "「令和7年度神戸町土地開発公社事業経営状況について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第9号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度神戸町土地開発公社事業経営状況について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第9号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-11",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第35号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第35号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-12",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第36号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第36号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-13",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第37号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第37号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-14",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第38号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第38号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-15",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第39号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第39号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-16",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第40号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第40号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-17",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第41号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第41号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-18",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第42号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第42号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-19",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第43号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第43号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-20",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第44号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第44号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-21",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第45号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第45号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-22",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第46号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第46号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-23",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第47号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第47号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-24",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第48号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第48号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-25",
+      "level": "normal",
+      "summary": "「岐阜県後期高齢者医療広域連合議会議員の選挙について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に選第7号として掲載されています。結果は「藤井弘之町長が当選」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「岐阜県後期高齢者医療広域連合議会議員の選挙について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に選第7号として掲載されています。結果は「藤井弘之町長が当選」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-26",
+      "level": "normal",
+      "summary": "「町民体育館特別委員会の設置について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に町議第1号として掲載されています。結果は「設置決定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「町民体育館特別委員会の設置について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に町議第1号として掲載されています。結果は「設置決定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-june-27",
+      "level": "normal",
+      "summary": "「町民体育館特別委員の選任について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に選第8号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「町民体育館特別委員の選任について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に選第8号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-01",
+      "level": "normal",
+      "summary": "「専決処分の承認について（件名は議会だよりNo.198で確認できず、会議録公表待ち）」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分の承認について（件名は議会だよりNo.198で確認できず、会議録公表待ち）」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-02",
+      "level": "normal",
+      "summary": "「令和8年度神戸町一般会計補正予算（第2号）」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度神戸町一般会計補正予算（第2号）」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-03",
+      "level": "normal",
+      "summary": "「令和8年度神戸町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度神戸町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-04",
+      "level": "normal",
+      "summary": "「認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-05",
+      "level": "normal",
+      "summary": "「家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-06",
+      "level": "normal",
+      "summary": "「特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-07",
+      "level": "normal",
+      "summary": "「乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-08",
+      "level": "normal",
+      "summary": "「令和7年度神戸町水道事業会計未処分利益剰余金の処分について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度神戸町水道事業会計未処分利益剰余金の処分について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-09",
+      "level": "normal",
+      "summary": "「令和7年度神戸町一般会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度神戸町一般会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-10",
+      "level": "normal",
+      "summary": "「令和7年度神戸町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度神戸町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-11",
+      "level": "normal",
+      "summary": "「令和7年度神戸町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度神戸町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-12",
+      "level": "normal",
+      "summary": "「令和7年度神戸町障がい福祉サービス事業特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度神戸町障がい福祉サービス事業特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-13",
+      "level": "normal",
+      "summary": "「令和7年度神戸町学校給食事業特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度神戸町学校給食事業特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-14",
+      "level": "normal",
+      "summary": "「令和7年度神戸町水道事業会計決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度神戸町水道事業会計決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-15",
+      "level": "normal",
+      "summary": "「令和7年度神戸町下水道事業会計決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度神戸町下水道事業会計決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-16",
+      "level": "normal",
+      "summary": "「教育委員会委員の任命について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「教育委員会委員の任命について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    },
+    {
+      "bill_id": "godo-r8-sept-17",
+      "level": "normal",
+      "summary": "「議員派遣について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「議員派遣について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "小川榮一",
+      "faction": null,
+      "topics": [
+        "リサイクル拠点施設エコプラザごうどを活用したごみ減量化事業について"
+      ],
+      "answer_summary": "新しいエコプラザごうどは開館日・時間の拡大で利便性が向上し好評で、1日平均約700人が利用していると答えました。分別場所の分かりにくさや粗大ごみの想定以上の持ち込みには、声かけや搬出回数の増加、ボランティア団体との連絡調整会議で対応し、環境学習施設として小学校の見学や段ボールコンポスト講習会も行っているとしました。旧エコプラザの利活用は協議・検討中と答えました（公式会議録）。",
+      "notice_only": false,
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "鈴木愛子",
+      "faction": null,
+      "topics": [
+        "2027年問題（家電・照明の省エネ基準引上げ）への現状と対策について",
+        "住民の命に関わる熊対策について"
+      ],
+      "answer_summary": "公共施設の照明は約6割がLED化済みで、今年度12施設、幼児園は神戸幼児園、小・中学校は令和9年度夏休みから校舎内のLED化を進めると答えました。地域公民館や一般家庭への補助は国の動向や他市町の状況を踏まえた研究課題としました。熊対策は令和8年5月に緊急銃猟対策マニュアルを作成済みで、県・近隣市町と情報を共有し、発見時は対策本部を設置して警察等と連携すると答えました（公式会議録）。",
+      "notice_only": false,
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-sept",
+      "member_name": "飯沼満",
+      "faction": null,
+      "topics": [
+        "「これからの学校のあり方についての研究」をどのように具体化するか"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-sept",
+      "member_name": "小川榮一",
+      "faction": null,
+      "topics": [
+        "「複合災害」から得られた教訓は何か",
+        "学校プール指導の現状と今後について",
+        "主権者教育の取り組みについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-sept",
+      "member_name": "大場光晴",
+      "faction": null,
+      "topics": [
+        "道路照明灯・防犯灯の設置と維持管理について",
+        "狭あい道路の解消について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-sept",
+      "member_name": "鈴木愛子",
+      "faction": null,
+      "topics": [
+        "小中学校の教材の備品化と保護者の負担軽減について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "sort_order": 4
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "深貝仁則",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "seat_number": 2,
+      "name": "大場光晴",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "seat_number": 3,
+      "name": "宮嶋健太郎",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "seat_number": 4,
+      "name": "小川榮一",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "seat_number": 5,
+      "name": "西脇博文",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "seat_number": 6,
+      "name": "林利雄",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "seat_number": 7,
+      "name": "宮嶋三郎",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "seat_number": 8,
+      "name": "飯沼満",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "seat_number": 9,
+      "name": "宮川一美",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    },
+    {
+      "seat_number": 10,
+      "name": "鈴木愛子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+    }
+  ]
 }
