@@ -1,897 +1,1188 @@
 {
   "sessions": [
     {
-      "id": "r8-june",
-      "name": "令和8年第2回北方町議会定例会（6月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-06-08",
-      "ends_on": "2026-06-18",
+      "id": "r8-may-extra",
+      "name": "令和8年第1回坂祝町議会臨時会（5月臨時会）",
+      "kind": "臨時会",
+      "starts_on": "2026-05-13",
+      "ends_on": "2026-05-13",
       "status": "held",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/g195/19501.pdf",
       "sort_order": 1,
-      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。6月定例会は6月8日から18日まで開催され、6月15日に一般質問が行われました。同意1件・専決処分承認3件・議案8件の計12件を収録し、議会だよりVol.203（令和8年8月1日号）によれば全ての提出議案が全会一致で同意・承認・可決されました。一般質問は5人が行い、答弁要旨は議会だよりVol.203に基づきます。議員別賛否は公式サイトで公表されていません。"
+      "summary": "令和8年度の流れ：5月臨時会、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。5月13日の臨時会では承認2件・予算1件・その他1件・同意1件の計5件を審議し、いずれも承認・可決・同意となりました。正副議長の選出と委員会構成も新たに決まり、議長は竹内浩一議員、副議長は佐藤猛議員です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。"
     },
     {
-      "id": "r8-august-extra",
-      "name": "令和8年第3回北方町議会臨時会（8月臨時会）",
-      "kind": "臨時会",
-      "starts_on": "2026-08-18",
-      "ends_on": "2026-08-18",
+      "id": "r8-june",
+      "name": "令和8年第2回坂祝町議会定例会（6月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-06-02",
+      "ends_on": "2026-06-12",
       "status": "held",
-      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/1/3713.html",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "sort_order": 2,
-      "summary": "8月18日に開会・閉会しました。公式の会期日程に開催は掲載されていますが、会議録ページ（令和8年12月22日更新）にこの臨時会の全議案と議決結果・会議録は掲載されておらず、付議案件の件名と結果は公式サイトで未公表のため、議案は収録できていません（収録済み分のみ）。議員別賛否は公式サイトで公表されていません。"
+      "summary": "6月2日から12日まで開催。公式お知らせでは報告2件・条例4件・予算2件・同意14件の計22件が上程されました。一般質問は6月3日に7人が行い、答弁要旨は『広報さかほぎ』2026年8月号の議会だより第197号に基づきます。議案名・議決結果の全件は同号の議案一覧ページが画像中心でテキスト抽出できず、転記待ちのため、確認できた題名以外は未確認として収録しています。なお公式お知らせは一般会計補正予算を「第1号」と記しますが、5月臨時会で第1号が可決済みであり、議会だよりでは第2号とされるため第2号として収録しました。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第4回北方町議会定例会（9月定例会）",
+      "name": "令和8年第3回坂祝町議会定例会（9月定例会）",
       "kind": "定例会",
-      "starts_on": "2026-08-31",
-      "ends_on": "2026-09-11",
+      "starts_on": "2026-09-03",
+      "ends_on": "2026-09-15",
       "status": "held",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
       "sort_order": 3,
-      "summary": "8月31日から9月11日まで開催され、9月7日に一般質問、9月9日に決算審査特別委員会が行われました。同意1件・諮問1件・専決処分承認1件・議案10件・決算認定5件・発議1件の計19件を収録しました。令和7年度決算5件は原案認定、発議第2号「核廃絶を求める意見書について」は原案否決となりました。一般質問の質問者・項目・答弁要旨は、会議録と議会だより（最新はVol.203、令和8年8月号＝6月定例会分）が未公表のため収録できていません。議員別賛否は公式サイトで公表されていません。"
+      "summary": "9月3日から15日まで開催。公式お知らせでは条例7件・予算5件・決算認定6件・その他（同意を含む）3件の計21件が上程されました。一般質問は9月4日に8人が行いました。議案名・議決結果の全件と答弁要旨は、掲載号の特定と転記が済んでいないため、確認できた題名以外は未確認、一般質問は通告のみとして収録しています。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第5回北方町議会定例会（12月定例会）",
+      "name": "令和8年第4回坂祝町議会定例会（12月定例会）",
       "kind": "定例会",
-      "starts_on": "2026-11-30",
-      "ends_on": "2026-12-11",
+      "starts_on": null,
+      "ends_on": null,
       "status": "held",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
+      "source_url": "https://www.town.sakahogi.gifu.jp/",
       "sort_order": 4,
-      "summary": "11月30日から12月11日まで開催され、12月7日に一般質問が行われました。議案8件を収録し、全て原案可決となりました。一般質問の質問者・項目・答弁要旨は、会議録と議会だよりが未公表のため収録できていません。議員別賛否は公式サイトで公表されていません。"
+      "summary": "12月定例会は開催されましたが、公式サイトで会期日程・上程議案・一般質問の通告を確認できていないため、議案と一般質問は未収録です。議会だより掲載号（令和9年2月号見込み）で議案と審議結果、答弁要旨が公表される見込みです。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年3月定例会",
+      "name": "令和9年坂祝町議会定例会（3月定例会）",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/index.html",
+      "source_url": "https://www.town.sakahogi.gifu.jp/",
       "sort_order": 5,
-      "summary": "開催予定です。公式サイトの会期日程は令和8年第5回（12月）定例会までが掲載されており、令和9年3月定例会の日程・議案・質問者は未公表です。"
+      "summary": "定例会は年4回（3月・6月・9月・12月）開催されるため、次回は令和9年3月定例会の開催予定です。会期日程・議案・一般質問は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "kitagata-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "同意1号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命同意について",
-      "result": "原案同意",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
+      "id": "sakahogi-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第5号",
+      "kind": "専決処分",
+      "title": "専決処分の承認を求めることについて（坂祝町税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kitagata-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "承認2号",
+      "id": "sakahogi-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第6号",
       "kind": "専決処分",
-      "title": "専決処分の承認を求めることについて（北方町税条例の一部を改正する条例）",
-      "result": "原案承認",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
+      "title": "専決処分の承認を求めることについて（坂祝町国民健康保険税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "kitagata-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "承認3号",
-      "kind": "専決処分",
-      "title": "専決処分の承認を求めることについて（北方町国民健康保険税条例の一部を改正する条例）",
-      "result": "原案承認",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kitagata-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "承認4号",
-      "kind": "専決処分",
-      "title": "専決処分の承認を求めることについて（令和８年度北方町一般会計補正予算（第１号））",
-      "result": "原案承認",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kitagata-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議案第14号",
-      "kind": "議案",
-      "title": "北方町印鑑条例の一部を改正する条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kitagata-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第15号",
-      "kind": "議案",
-      "title": "北方町国民健康保険税条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "kitagata-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議案第16号",
-      "kind": "議案",
-      "title": "北方町消防団員等公務災害補償条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "kitagata-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議案第17号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "kitagata-r8-june-09",
-      "session_id": "r8-june",
+      "id": "sakahogi-r8-may-extra-03",
+      "session_id": "r8-may-extra",
       "number_label": "議案第18号",
-      "kind": "議案",
-      "title": "令和８年度北方町一般会計補正予算（第２号）を定めるについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "kitagata-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "議案第19号",
-      "kind": "議案",
-      "title": "令和８年度北方町国民健康保険特別会計補正予算（第１号）を定めるについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "kitagata-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議案第20号",
-      "kind": "議案",
-      "title": "令和８年度北方町下水道事業会計補正予算（第１号）を定めるについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "kitagata-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "議案第21号",
-      "kind": "議案",
-      "title": "和解及び損害賠償の額を定めることについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "kitagata-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "同意第2号",
-      "kind": "同意",
-      "title": "教育委員会委員の任命同意について",
-      "result": "原案同意",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kitagata-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "諮問第１号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "原案適任",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kitagata-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "承認第５号",
-      "kind": "専決処分",
-      "title": "専決処分の承認を求めることについて（令和８年度北方町下水道事業会計補正予算（第２号））",
-      "result": "原案承認",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "kind": "予算",
+      "title": "令和8年度坂祝町一般会計補正予算（第1号）について",
+      "result": "可決",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "kitagata-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "議案第24号",
-      "kind": "議案",
-      "title": "北方町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第19号",
+      "kind": "その他",
+      "title": "財産の取得について（坂祝小中学校GIGAスクール端末（iPad）整備、取得価格45,429,450円）",
+      "result": "可決",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "kitagata-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "議案第25号",
-      "kind": "議案",
-      "title": "北方町職員等の旅費に関する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-may-extra-05",
+      "session_id": "r8-may-extra",
+      "number_label": "同意第3号",
+      "kind": "同意",
+      "title": "坂祝町固定資産評価審査委員会の委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "kitagata-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "議案第26号",
-      "kind": "議案",
-      "title": "北方町立学校施設使用条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（報告案件）",
+      "kind": "報告",
+      "title": "令和7年度坂祝町一般会計繰越明許費繰越計算書の報告について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "sakahogi-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（報告案件）",
+      "kind": "報告",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "sakahogi-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（条例案件）",
+      "kind": "条例",
+      "title": "坂祝町職員の給与に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "sakahogi-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（条例案件）",
+      "kind": "条例",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "sakahogi-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（条例案件）",
+      "kind": "条例",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "sakahogi-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（条例案件）",
+      "kind": "条例",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "kitagata-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議案第27号",
-      "kind": "議案",
-      "title": "北方町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（予算案件）",
+      "kind": "予算",
+      "title": "令和8年度坂祝町一般会計補正予算（第2号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "kitagata-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議案第28号",
-      "kind": "議案",
-      "title": "北方町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（予算案件）",
+      "kind": "予算",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "kitagata-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "令和８年度北方町一般会計補正予算（第４号）を定めるについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "坂祝町農業委員会委員の任命につき同意を求めることについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "kitagata-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "令和８年度北方町国民健康保険特別会計補正予算（第２号）を定めるについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "kitagata-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "令和８年度北方町後期高齢者医療特別会計補正予算（第１号）を定めるについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "kitagata-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "令和８年度北方町下水道事業会計補正予算（第３号）を定めるについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "kitagata-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "令和８年度北方町下水道事業会計補正予算（第４号）を定めるについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "kitagata-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "認定第１号",
-      "kind": "決算認定",
-      "title": "令和７年度北方町一般会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "kitagata-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "認定第２号",
-      "kind": "決算認定",
-      "title": "令和７年度北方町国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "kitagata-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "認定第３号",
-      "kind": "決算認定",
-      "title": "令和７年度北方町後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "kitagata-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "認定第４号",
-      "kind": "決算認定",
-      "title": "令和７年度北方町上水道事業会計利益の処分及び決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "kitagata-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "認定第５号",
-      "kind": "決算認定",
-      "title": "令和７年度北方町下水道事業会計利益の処分及び決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "kitagata-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "発議第２号",
-      "kind": "発議",
-      "title": "核廃絶を求める意見書について",
-      "result": "原案否決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf",
+      "id": "sakahogi-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "kitagata-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "北方町議会議員の議員報酬、費用弁償及び期末手当に関する条例等の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
+      "id": "sakahogi-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "sakahogi-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "sakahogi-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "番号未確認（同意案件）",
+      "kind": "同意",
+      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "sakahogi-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（条例案件）",
+      "kind": "条例",
+      "title": "書面掲示規制の見直しに伴う関係条例の整備に関する条例の制定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kitagata-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "北方町保育所の設置及び管理に関する条例を廃止する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
+      "id": "sakahogi-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（条例案件）",
+      "kind": "条例",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "kitagata-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "北方町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
+      "id": "sakahogi-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（条例案件）",
+      "kind": "条例",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "kitagata-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "北方町福祉医療費助成に関する条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
+      "id": "sakahogi-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（条例案件）",
+      "kind": "条例",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "kitagata-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "令和８年度北方町一般会計補正予算（第５号）を定めるについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
+      "id": "sakahogi-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（条例案件）",
+      "kind": "条例",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "kitagata-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "令和８年度北方町国民健康保険特別会計補正予算（第３号）を定めるについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
+      "id": "sakahogi-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（条例案件）",
+      "kind": "条例",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "kitagata-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "令和８年度北方町上水道事業会計補正予算（第１号）を定めるについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
+      "id": "sakahogi-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（条例案件）",
+      "kind": "条例",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "kitagata-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "令和８年度北方町下水道事業会計補正予算（第５号）を定めるについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf",
+      "id": "sakahogi-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（予算案件）",
+      "kind": "予算",
+      "title": "令和8年度坂祝町一般会計補正予算（第3号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/04_00.pdf",
       "source_is_pdf": true,
       "sort_order": 8
+    },
+    {
+      "id": "sakahogi-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（予算案件）",
+      "kind": "予算",
+      "title": "令和8年度坂祝町国民健康保険特別会計補正予算（第1号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/04_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "sakahogi-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（予算案件）",
+      "kind": "予算",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "sakahogi-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（予算案件）",
+      "kind": "予算",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "sakahogi-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（予算案件）",
+      "kind": "予算",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "sakahogi-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（決算認定）",
+      "kind": "決算認定",
+      "title": "令和7年度坂祝町一般会計歳入歳出決算の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "sakahogi-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（決算認定案件）",
+      "kind": "決算認定",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "sakahogi-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（決算認定案件）",
+      "kind": "決算認定",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "sakahogi-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（決算認定案件）",
+      "kind": "決算認定",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "sakahogi-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（決算認定案件）",
+      "kind": "決算認定",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "sakahogi-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（決算認定案件）",
+      "kind": "決算認定",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "sakahogi-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（その他案件）",
+      "kind": "その他",
+      "title": "町道の路線の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "sakahogi-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（その他案件）",
+      "kind": "その他",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "sakahogi-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "番号未確認（その他案件）",
+      "kind": "その他",
+      "title": "（題名未確認：議案名・番号の転記待ち）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "kitagata-r8-june-01",
+      "bill_id": "sakahogi-r8-may-extra-01",
       "level": "normal",
-      "summary": "「農業委員会委員の任命同意について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に同意1号として掲載されています。結果は「原案同意」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命同意について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に同意1号として掲載されています。結果は「原案同意」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
+      "summary": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された承認第5号「専決処分の承認を求めることについて（坂祝町税条例の一部を改正する条例）」です。議決結果は「承認」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された承認第5号「専決処分の承認を求めることについて（坂祝町税条例の一部を改正する条例）」です。議決結果は「承認」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf"
     },
     {
-      "bill_id": "kitagata-r8-june-02",
+      "bill_id": "sakahogi-r8-may-extra-02",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（北方町税条例の一部を改正する条例）」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に承認2号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「専決処分の承認を求めることについて（北方町税条例の一部を改正する条例）」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に承認2号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
+      "summary": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された承認第6号「専決処分の承認を求めることについて（坂祝町国民健康保険税条例の一部を改正する条例）」です。議決結果は「承認」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された承認第6号「専決処分の承認を求めることについて（坂祝町国民健康保険税条例の一部を改正する条例）」です。議決結果は「承認」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf"
     },
     {
-      "bill_id": "kitagata-r8-june-03",
+      "bill_id": "sakahogi-r8-may-extra-03",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（北方町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に承認3号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「専決処分の承認を求めることについて（北方町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に承認3号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
+      "summary": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された議案第18号「令和8年度坂祝町一般会計補正予算（第1号）について」です。議決結果は「可決」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された議案第18号「令和8年度坂祝町一般会計補正予算（第1号）について」です。議決結果は「可決」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf"
     },
     {
-      "bill_id": "kitagata-r8-june-04",
+      "bill_id": "sakahogi-r8-may-extra-04",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（令和８年度北方町一般会計補正予算（第１号））」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に承認4号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「専決処分の承認を求めることについて（令和８年度北方町一般会計補正予算（第１号））」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に承認4号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
+      "summary": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された議案第19号「財産の取得について（坂祝小中学校GIGAスクール端末（iPad）整備、取得価格45,429,450円）」です。議決結果は「可決」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された議案第19号「財産の取得について（坂祝小中学校GIGAスクール端末（iPad）整備、取得価格45,429,450円）」です。議決結果は「可決」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf"
     },
     {
-      "bill_id": "kitagata-r8-june-05",
+      "bill_id": "sakahogi-r8-may-extra-05",
       "level": "normal",
-      "summary": "「北方町印鑑条例の一部を改正する条例の一部を改正する条例制定について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第14号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「北方町印鑑条例の一部を改正する条例の一部を改正する条例制定について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第14号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
+      "summary": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された同意第3号「坂祝町固定資産評価審査委員会の委員の選任につき同意を求めることについて」です。議決結果は「同意」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された同意第3号「坂祝町固定資産評価審査委員会の委員の選任につき同意を求めることについて」です。議決結果は「同意」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf"
     },
     {
-      "bill_id": "kitagata-r8-june-06",
+      "bill_id": "sakahogi-r8-june-01",
       "level": "normal",
-      "summary": "「北方町国民健康保険税条例の一部を改正する条例制定について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第15号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「北方町国民健康保険税条例の一部を改正する条例制定について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第15号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（報告案件）「令和7年度坂祝町一般会計繰越明許費繰越計算書の報告について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（報告案件）「令和7年度坂祝町一般会計繰越明許費繰越計算書の報告について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-june-07",
+      "bill_id": "sakahogi-r8-june-02",
       "level": "normal",
-      "summary": "「北方町消防団員等公務災害補償条例の一部を改正する条例制定について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第16号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「北方町消防団員等公務災害補償条例の一部を改正する条例制定について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第16号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（報告案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（報告案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-june-08",
+      "bill_id": "sakahogi-r8-june-03",
       "level": "normal",
-      "summary": "「工事請負契約の締結について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第17号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「工事請負契約の締結について」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第17号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「坂祝町職員の給与に関する条例の一部を改正する条例について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「坂祝町職員の給与に関する条例の一部を改正する条例について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-june-09",
+      "bill_id": "sakahogi-r8-june-04",
       "level": "normal",
-      "summary": "「令和８年度北方町一般会計補正予算（第２号）を定めるについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第18号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和８年度北方町一般会計補正予算（第２号）を定めるについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第18号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-june-10",
+      "bill_id": "sakahogi-r8-june-05",
       "level": "normal",
-      "summary": "「令和８年度北方町国民健康保険特別会計補正予算（第１号）を定めるについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第19号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和８年度北方町国民健康保険特別会計補正予算（第１号）を定めるについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第19号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-june-11",
+      "bill_id": "sakahogi-r8-june-06",
       "level": "normal",
-      "summary": "「令和８年度北方町下水道事業会計補正予算（第１号）を定めるについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第20号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和８年度北方町下水道事業会計補正予算（第１号）を定めるについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第20号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-june-12",
+      "bill_id": "sakahogi-r8-june-07",
       "level": "normal",
-      "summary": "「和解及び損害賠償の額を定めることについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第21号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「和解及び損害賠償の額を定めることについて」は、令和8年第2回北方町議会定例会（6月定例会）の公式資料に議案第21号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0806zengian2.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（予算案件）「令和8年度坂祝町一般会計補正予算（第2号）について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（予算案件）「令和8年度坂祝町一般会計補正予算（第2号）について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-01",
+      "bill_id": "sakahogi-r8-june-08",
       "level": "normal",
-      "summary": "「教育委員会委員の任命同意について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に同意第2号として掲載されています。結果は「原案同意」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「教育委員会委員の任命同意について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に同意第2号として掲載されています。結果は「原案同意」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-02",
+      "bill_id": "sakahogi-r8-june-09",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に諮問第１号として掲載されています。結果は「原案適任」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に諮問第１号として掲載されています。結果は「原案適任」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「坂祝町農業委員会委員の任命につき同意を求めることについて」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「坂祝町農業委員会委員の任命につき同意を求めることについて」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-03",
+      "bill_id": "sakahogi-r8-june-10",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（令和８年度北方町下水道事業会計補正予算（第２号））」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に承認第５号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「専決処分の承認を求めることについて（令和８年度北方町下水道事業会計補正予算（第２号））」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に承認第５号として掲載されています。結果は「原案承認」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-04",
+      "bill_id": "sakahogi-r8-june-11",
       "level": "normal",
-      "summary": "「北方町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第24号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「北方町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第24号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-05",
+      "bill_id": "sakahogi-r8-june-12",
       "level": "normal",
-      "summary": "「北方町職員等の旅費に関する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第25号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「北方町職員等の旅費に関する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第25号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-06",
+      "bill_id": "sakahogi-r8-june-13",
       "level": "normal",
-      "summary": "「北方町立学校施設使用条例の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第26号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「北方町立学校施設使用条例の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第26号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-07",
+      "bill_id": "sakahogi-r8-june-14",
       "level": "normal",
-      "summary": "「北方町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第27号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「北方町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第27号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-08",
+      "bill_id": "sakahogi-r8-june-15",
       "level": "normal",
-      "summary": "「北方町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第28号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「北方町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第28号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-09",
+      "bill_id": "sakahogi-r8-june-16",
       "level": "normal",
-      "summary": "「令和８年度北方町一般会計補正予算（第４号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第29号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和８年度北方町一般会計補正予算（第４号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第29号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-10",
+      "bill_id": "sakahogi-r8-june-17",
       "level": "normal",
-      "summary": "「令和８年度北方町国民健康保険特別会計補正予算（第２号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第30号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和８年度北方町国民健康保険特別会計補正予算（第２号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第30号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-11",
+      "bill_id": "sakahogi-r8-june-18",
       "level": "normal",
-      "summary": "「令和８年度北方町後期高齢者医療特別会計補正予算（第１号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第31号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和８年度北方町後期高齢者医療特別会計補正予算（第１号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第31号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-12",
+      "bill_id": "sakahogi-r8-june-19",
       "level": "normal",
-      "summary": "「令和８年度北方町下水道事業会計補正予算（第３号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第32号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和８年度北方町下水道事業会計補正予算（第３号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第32号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-13",
+      "bill_id": "sakahogi-r8-june-20",
       "level": "normal",
-      "summary": "「令和８年度北方町下水道事業会計補正予算（第４号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第33号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和８年度北方町下水道事業会計補正予算（第４号）を定めるについて」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に議案第33号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-14",
+      "bill_id": "sakahogi-r8-june-21",
       "level": "normal",
-      "summary": "「令和７年度北方町一般会計歳入歳出決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第１号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和７年度北方町一般会計歳入歳出決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第１号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-15",
+      "bill_id": "sakahogi-r8-june-22",
       "level": "normal",
-      "summary": "「令和７年度北方町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第２号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和７年度北方町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第２号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-16",
+      "bill_id": "sakahogi-r8-september-01",
       "level": "normal",
-      "summary": "「令和７年度北方町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第３号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和７年度北方町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第３号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「書面掲示規制の見直しに伴う関係条例の整備に関する条例の制定について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「書面掲示規制の見直しに伴う関係条例の整備に関する条例の制定について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-17",
+      "bill_id": "sakahogi-r8-september-02",
       "level": "normal",
-      "summary": "「令和７年度北方町上水道事業会計利益の処分及び決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第４号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和７年度北方町上水道事業会計利益の処分及び決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第４号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-18",
+      "bill_id": "sakahogi-r8-september-03",
       "level": "normal",
-      "summary": "「令和７年度北方町下水道事業会計利益の処分及び決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第５号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和７年度北方町下水道事業会計利益の処分及び決算の認定について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に認定第５号として掲載されています。結果は「原案認定」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-september-19",
+      "bill_id": "sakahogi-r8-september-04",
       "level": "normal",
-      "summary": "「核廃絶を求める意見書について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に発議第２号として掲載されています。結果は「原案否決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「核廃絶を求める意見書について」は、令和8年第4回北方町議会定例会（9月定例会）の公式資料に発議第２号として掲載されています。結果は「原案否決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0809zengian.pdf"
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-december-01",
+      "bill_id": "sakahogi-r8-september-05",
       "level": "normal",
-      "summary": "「北方町議会議員の議員報酬、費用弁償及び期末手当に関する条例等の一部を改正する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第34号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「北方町議会議員の議員報酬、費用弁償及び期末手当に関する条例等の一部を改正する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第34号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-december-02",
+      "bill_id": "sakahogi-r8-september-06",
       "level": "normal",
-      "summary": "「北方町保育所の設置及び管理に関する条例を廃止する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第35号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「北方町保育所の設置及び管理に関する条例を廃止する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第35号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-december-03",
+      "bill_id": "sakahogi-r8-september-07",
       "level": "normal",
-      "summary": "「北方町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第36号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「北方町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第36号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-december-04",
+      "bill_id": "sakahogi-r8-september-08",
       "level": "normal",
-      "summary": "「北方町福祉医療費助成に関する条例の一部を改正する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第37号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「北方町福祉医療費助成に関する条例の一部を改正する条例制定について」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第37号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「令和8年度坂祝町一般会計補正予算（第3号）について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「令和8年度坂祝町一般会計補正予算（第3号）について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/04_00.pdf"
     },
     {
-      "bill_id": "kitagata-r8-december-05",
+      "bill_id": "sakahogi-r8-september-09",
       "level": "normal",
-      "summary": "「令和８年度北方町一般会計補正予算（第５号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第38号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和８年度北方町一般会計補正予算（第５号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第38号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「令和8年度坂祝町国民健康保険特別会計補正予算（第1号）について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「令和8年度坂祝町国民健康保険特別会計補正予算（第1号）について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/04_01.pdf"
     },
     {
-      "bill_id": "kitagata-r8-december-06",
+      "bill_id": "sakahogi-r8-september-10",
       "level": "normal",
-      "summary": "「令和８年度北方町国民健康保険特別会計補正予算（第３号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第39号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和８年度北方町国民健康保険特別会計補正予算（第３号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第39号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-december-07",
+      "bill_id": "sakahogi-r8-september-11",
       "level": "normal",
-      "summary": "「令和８年度北方町上水道事業会計補正予算（第１号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第40号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和８年度北方町上水道事業会計補正予算（第１号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第40号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
     },
     {
-      "bill_id": "kitagata-r8-december-08",
+      "bill_id": "sakahogi-r8-september-12",
       "level": "normal",
-      "summary": "「令和８年度北方町下水道事業会計補正予算（第５号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第41号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和８年度北方町下水道事業会計補正予算（第５号）を定めるについて」は、令和8年第5回北方町議会定例会（12月定例会）の公式資料に議案第41号として掲載されています。結果は「原案可決」です。公式資料（北方町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/r0812zengian.pdf"
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
+    },
+    {
+      "bill_id": "sakahogi-r8-september-13",
+      "level": "normal",
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定）「令和7年度坂祝町一般会計歳入歳出決算の認定について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定）「令和7年度坂祝町一般会計歳入歳出決算の認定について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
+    },
+    {
+      "bill_id": "sakahogi-r8-september-14",
+      "level": "normal",
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
+    },
+    {
+      "bill_id": "sakahogi-r8-september-15",
+      "level": "normal",
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
+    },
+    {
+      "bill_id": "sakahogi-r8-september-16",
+      "level": "normal",
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
+    },
+    {
+      "bill_id": "sakahogi-r8-september-17",
+      "level": "normal",
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
+    },
+    {
+      "bill_id": "sakahogi-r8-september-18",
+      "level": "normal",
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
+    },
+    {
+      "bill_id": "sakahogi-r8-september-19",
+      "level": "normal",
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（その他案件）「町道の路線の認定について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（その他案件）「町道の路線の認定について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
+    },
+    {
+      "bill_id": "sakahogi-r8-september-20",
+      "level": "normal",
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（その他案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（その他案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
+    },
+    {
+      "bill_id": "sakahogi-r8-september-21",
+      "level": "normal",
+      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（その他案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（その他案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "安藤浩孝",
+      "member_name": "林俊太",
       "faction": null,
       "topics": [
-        "「地域再生計画」南東部まちづくり構想について"
+        "生活圏における野生動物対策と、自然環境・地域安全の両立について"
       ],
-      "answer_summary": "イオンタウン全面オープンを受けた南東部開発事業について、企業誘致エリアへの大洋電機・プレミアムウォーターの進出は新たな雇用創出と安定的な税収により持続可能なまちづくりの土台の一つになっているとし、開店は遅れたが「終わりよければ全てよし」と答えました。広域交流拠点の決算額は合計約27億7,120万円、今後の税収見込みは合計約4,000万円としました。イオンタウンへの事業用定期借地権は2026年3月24日開始・2050年度までで、年額地代は約1,307円／㎡です。アグリ新産業エリアは法規制やインフラ整備の壁で思うように進展しておらず、農業者等の意向確認の中で方向性を見直していくと答えました（議会だよりVol.203）。",
+      "answer_summary": "防護柵や緩衝帯の整備には地域の協力と環境意識が不可欠と答弁。学校周辺の目撃情報は「すぐーる」で共有し、学校・警察・猟友会と連携する。野生動物対策は地域全体の課題として、関係機関の連携、環境整備、啓発を強めるとした。",
       "notice_only": false,
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/202608Kita_Gikai-2.pdf",
+      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "古野裕美子",
+      "member_name": "佐藤猛",
       "faction": null,
       "topics": [
-        "住民主体のまちづくりと地域コミュニティの活性化について",
-        "小児科・産婦人科のオンライン相談事業について"
+        "町道などの愛称命名について",
+        "サイクリングロードについて"
       ],
-      "answer_summary": "女性神輿をはじめとする住民主体の活動は地域コミュニティを活性化させ人と人とのつながりを深める大変意義のある活動とし、今後も行政として後押しできる範囲で協力を惜しまないと答えました。助成申請は令和6年度5件・採択5件、令和7年度5件・採択4件、令和8年度3件・採択3件で、プレゼン形式は審査会でのプレッシャーも考慮し慎重に検討、募集は当初申請が少なかった場合に2次募集を行うなど検討するとしました。オンライン相談は、近隣に医療機関が多く子ども医療電話相談なども充実しているため現時点で民間のオンライン相談サービスを導入する予定はないが、研究と既存体制の充実に努めると答えました（議会だよりVol.203）。",
+      "answer_summary": "道路の愛称は地域への愛着や観光振興につながり、住民・児童生徒の参加が望ましいとして、先進自治体を調べ主要路線での実施を検討すると答弁。木曽川サイクリングロードの協議会に参加しており、日本ラインロマンチック街道を含む路線の案内・安全対策を進め、川や岩屋観音、森林の資源を生かして交流人口を増やすとした。",
       "notice_only": false,
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/202608Kita_Gikai-2.pdf",
+      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "井野勝已",
+      "member_name": "松田賢治",
       "faction": null,
       "topics": [
-        "旧本巣消防事務組合施設について",
-        "旧西小学校跡地問題について",
-        "紫外線・猛暑対策について"
+        "保育士等の待遇改善と「こども未来戦略方針」について",
+        "「子どもの権利」の周知・啓発の継続的な取組について",
+        "「坂祝町こどもの権利に関する条例」の具体化と子どもの権利宣言について"
       ],
-      "answer_summary": "旧本巣消防施設は本巣市との協議を継続中で売却の方針を確認しており、共有持分は土地・建物とも本巣市69.3％・北方町30.7％で、跡地処分時は持分割合で精算する予定と答えました。旧西小学校跡地は出店意向のある大手スーパーと協議中で、中東情勢の悪化による資材価格高騰で出店者が慎重になり最後の詰めの協議が長引いているとしました。紫外線対策は帽子や日傘の使用などを指導し、サングラスは禁止していないが学校として推進はしておらず、学校医の意見を基に取扱いを検討すると答えました（議会だよりVol.203）。",
+      "answer_summary": "保育園・こども園の職員配置は運営法人の中で適正に行われており、町として状況を確認し質の高い保育を支援すると答弁。子どもの権利の啓発は継続が必要で、提案のあった特別な日の設定など効果的な取組を検討する。町独自の宣言は作らず、予定する「ゆるトーク」や先進自治体の対話の仕組みを生かして、子どもが意見を表明できる機会を制度化するとした。",
       "notice_only": false,
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/202608Kita_Gikai-2.pdf",
+      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "河村正通",
+      "member_name": "宮内聰樹",
       "faction": null,
       "topics": [
-        "北方まつりについて"
+        "ボランティア募集方法について",
+        "みのかも定住自立圏第4次共生ビジョンについて"
       ],
-      "answer_summary": "担ぎ手不足などで練り歩きの神輿が減少していることに危機感を持っているとし、今後は町が事前に各自治会ごとのニーズ調査を行い、その情報を自治会別に整理して広報・ホームページなどで周知することで、神輿を担ぎたい人が直接各自治会とコンタクトできる仕組みを構築したいと答えました。各自治会・実行委員会との調整や担ぎ手募集の条件・安全管理の検討が必要だが前向きに進めていくとしました（議会だよりVol.203）。",
+      "answer_summary": "「ゆるトーク」や町公式LINEの若者向け情報、コミュニティ・スクールや社会福祉協議会との連携で、若者が企画・運営に関わる機会を広げ、長期的なつながりやUターンにつなげると答弁。定住自立圏の連携は行政の効率化、圏域を越えた交流、自治体間の調整に効果があったとし、今後5年は限られた職員数でサービスを維持・向上させ、資源を有効に使うとした。",
       "notice_only": false,
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/202608Kita_Gikai-2.pdf",
+      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "石井伸弘",
+      "member_name": "兼松雄司",
       "faction": null,
       "topics": [
-        "消防水利用井戸・防災用井戸の管理状況について",
-        "公共施設利用のキャッシュレス化について",
-        "北方学園における闇バイト加担防止教育の取り組みについて"
+        "不登校支援について"
       ],
-      "answer_summary": "消防水利用井戸は特殊井戸74箇所・掘り抜き井戸36箇所の合計110箇所で利用不可能なものはなく、月1回の点検や消防団の井戸替えで維持管理していると答えました。防災用井戸は合計9箇所のうち中央公園の1箇所が使用できず、部品供給がないため廃止を含めて検討しているとしました。公共施設のキャッシュレス化は、公共施設予約システムの再構築の中で使用料支払いのキャッシュレス化も含め全庁的に協議しており、最小経費・最大効果を念頭に慎重に検討すると答えました。闇バイト防止教育は、ポスターや動画を活用して見破るポイントや応募の危険性を説明し、長期休業前には「くらしの約束」に記述して保護者とも共有しているとしました（議会だよりVol.203）。",
+      "answer_summary": "不登校の割合は全国より低く、担任だけでなく複数の職員で生徒指導に当たっていると答弁。中学校の複数担任制は検討できるが十分な準備が必要とした。中学校の教育支援センターは利用者が複数いて登校や進路で成果がある一方、長期・固定化が課題。小学校に新設した支援センターは専任相談員を置き生徒指導担当と連携しており、情報共有と行事参加への支援を進めるとした。",
       "notice_only": false,
-      "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/202608Kita_Gikai-2.pdf",
+      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
       "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "林重光",
+      "faction": null,
+      "topics": [
+        "令和8年4月道路交通法（自転車の交通反則通告制度導入）に伴う町民生活への影響と坂祝町の対応について"
+      ],
+      "answer_summary": "令和8年1月に町民へメールで周知し、県の対象である中学3年生を坂祝中学校の全学年と保護者に広げ、「すぐーる」などで3回通知したと答弁した。",
+      "notice_only": false,
+      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "三品美紀",
+      "faction": null,
+      "topics": [
+        "マンホールポンプ場におけるトラブルについて",
+        "空き家対策について"
+      ],
+      "answer_summary": "令和7年度のマンホールポンプの警報は104件で、繊維類や紙おむつなどが原因と答弁。粉砕型ポンプ（スマッシュポンプ）を認識しており、更新時に費用対効果を比べるとした。空き家バンクの登録は現在0件で、活用が地域活性化や移住につながるため、周知と所有者への働きかけを優先して登録を増やすとした。",
+      "notice_only": false,
+      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "佐藤猛",
+      "faction": null,
+      "topics": [
+        "坂祝町指定文化財の保存・管理と活用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "宮内聰樹",
+      "faction": null,
+      "topics": [
+        "ごみの分別収集の進展について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "三品幸範",
+      "faction": null,
+      "topics": [
+        "まちの道路や水道をこれからどう守っていくかについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "兼松雄司",
+      "faction": null,
+      "topics": [
+        "パブリックコメント制度の実効性向上について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "林重光",
+      "faction": null,
+      "topics": [
+        "災害時における人的受援計画の実行性と必要人員の事前把握について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "松田賢治",
+      "faction": null,
+      "topics": [
+        "身寄りのない高齢者の包括支援体制の強化と、介護人材の確保・育成及び制度の運営について",
+        "改正農地法の施行に伴う農地管理の徹底、遊休農地対策及び農業インフラの将来計画について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "三品美紀",
+      "faction": null,
+      "topics": [
+        "犯罪の起きにくい町をつくるにはについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "林俊太",
+      "faction": null,
+      "topics": [
+        "豪雨時におけるアンダーパスの冠水事故防止対策について",
+        "「夏休みこどもマップ」の検証と今後のこどもの居場所づくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "sort_order": 8
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "古野裕美子",
-      "role": null,
+      "name": "三品美紀",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
     },
     {
       "seat_number": 2,
-      "name": "朝日智哉",
-      "role": null,
+      "name": "林俊太",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
     },
     {
       "seat_number": 3,
-      "name": "河村正通",
-      "role": null,
+      "name": "佐藤猛",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
     },
     {
       "seat_number": 4,
-      "name": "石井伸弘",
-      "role": null,
+      "name": "宮内聰樹",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
+    },
+    {
+      "seat_number": 5,
+      "name": "三品幸範",
+      "role": "議員",
+      "faction": null,
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
     },
     {
       "seat_number": 6,
-      "name": "杉本真由美",
-      "role": "議長",
+      "name": "兼松雄司",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
     },
     {
       "seat_number": 7,
-      "name": "安藤哲雄",
-      "role": "副議長",
+      "name": "林重光",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
     },
     {
       "seat_number": 8,
-      "name": "鈴木浩之",
-      "role": null,
+      "name": "松田和樹",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
     },
     {
       "seat_number": 9,
-      "name": "安藤浩孝",
-      "role": null,
+      "name": "竹内浩一",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
     },
     {
       "seat_number": 10,
-      "name": "井野勝已",
-      "role": null,
+      "name": "松田賢治",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2635.html"
+      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
     }
   ]
 }
