@@ -1,1920 +1,759 @@
 {
- "sessions": [
-  {
-   "id": "r8-june",
-   "name": "令和8年第3回八百津町議会定例会（6月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-06-08",
-   "ends_on": "2026-06-18",
-   "status": "held",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf",
-   "sort_order": 1,
-   "summary": "令和8年度の流れ：6月定例会（第3回）、7月臨時会（第4回）、9月定例会（第5回、令和7年度決算認定）、12月定例会（第6回）と続き、令和9年3月定例会が開催予定です。6月定例会は6月8日から18日までの11日間開催され、報告7件（報告第7号〜第13号）と議案29件（議案第31号〜第59号、最終日追加の専決処分承認を含む）の計36件を収録しました。農業委員会委員の任命同意14件を含め、全件が起立全員で原案承認・原案可決・原案同意となりました。一般質問は6人が行い、答弁要旨は公式会議録に基づきます。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r8-july",
-   "name": "令和8年第4回八百津町議会臨時会（7月臨時会）",
-   "kind": "臨時会",
-   "starts_on": "2026-07-16",
-   "ends_on": "2026-07-16",
-   "status": "held",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.7.16.pdf",
-   "sort_order": 2,
-   "summary": "7月16日に開催された臨時会です。公式議案書に基づき議案2件（議案第60号・第61号）を収録しました。議案第60号は小学校4校・中学校2校を統合し小中一貫型学校を設置するための条例改正（施行は令和14年4月1日）、議案第61号は令和8年度一般会計補正予算（第3号）です。臨時会の会議録は2026年12月28日時点で公式サイトで確認できておらず、採決結果と諸般の報告（報告第14号・第15号と推定される番号の件名）は未公表・未確認として扱っています。一般質問はありません。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r8-september",
-   "name": "令和8年第5回八百津町議会定例会（9月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-09-07",
-   "ends_on": "2026-09-17",
-   "status": "held",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "sort_order": 3,
-   "summary": "9月7日から17日までの11日間開催されました。報告11件（報告第16号〜第26号）、議案17件（議案第62号〜第78号）、諮問3件の計31件を収録しました。令和7年度決算6件は認定され、人事案件3件は原案同意、人権擁護委員の推薦3件は適任と答申され、その他も全件起立全員で原案承認・原案可決となりました。一般質問は6人が行い、答弁要旨は公式会議録に基づきます。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r8-december",
-   "name": "令和8年第6回八百津町議会定例会（12月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-12-09",
-   "ends_on": "2026-12-18",
-   "status": "held",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "sort_order": 4,
-   "summary": "12月9日に開会し、一般質問と採決は12月18日に行われる日程で、公式議案書（初日・第2日）に基づき議案18件（議案第79号〜第96号）を収録しました。電子投票条例の制定、給与・報酬関係条例の改正、補正予算などが含まれます。2026年12月28日時点で12月定例会の会議録は公式サイトで確認できておらず、採決結果、諸般の報告の件名、一般質問の答弁要旨は未公表です。一般質問は6人が通告しています。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r9-march",
-   "name": "令和9年3月定例会",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.town.yaotsu.lg.jp/4058.htm",
-   "sort_order": 5,
-   "summary": "開催予定です。公式サイトには令和8年12月定例会までの議案書・一般質問通告が掲載されており、令和9年3月定例会の日程・議案・質問者は未公表です。"
-  }
- ],
- "bills": [
-  {
-   "id": "yaotsu-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "報告第7号",
-   "kind": "報告",
-   "title": "令和8年2月分及び3月分並びに4月分の例月出納検査の結果報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "yaotsu-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "報告第8号",
-   "kind": "報告",
-   "title": "随時監査の結果報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "yaotsu-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "報告第9号",
-   "kind": "報告",
-   "title": "随時監査の結果報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "yaotsu-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "報告第10号",
-   "kind": "報告",
-   "title": "令和7年度繰越明許費繰越計算書について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "yaotsu-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "報告第11号",
-   "kind": "報告",
-   "title": "議員派遣について及び議員派遣結果報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "yaotsu-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "報告第12号",
-   "kind": "報告",
-   "title": "議員派遣について及び議員派遣結果報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "yaotsu-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "報告第13号",
-   "kind": "報告",
-   "title": "議員派遣について及び議員派遣結果報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "yaotsu-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "議案第31号",
-   "kind": "議案",
-   "title": "専決処分した事件の承認について（八百津町税条例の一部を改正する条例）",
-   "result": "原案承認",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "yaotsu-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "議案第32号",
-   "kind": "議案",
-   "title": "専決処分した事件の承認について（八百津町国民健康保険税条例の一部を改正する条例）",
-   "result": "原案承認",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "yaotsu-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "議案第33号",
-   "kind": "議案",
-   "title": "専決処分した事件の承認について（八百津町消防団員等公務災害補償条例の一部を改正する条例）",
-   "result": "原案承認",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "yaotsu-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "議案第34号",
-   "kind": "議案",
-   "title": "専決処分した事件の承認について（令和7年度八百津町一般会計補正予算（第14号））",
-   "result": "原案承認",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "yaotsu-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "議案第35号",
-   "kind": "議案",
-   "title": "八百津町情報発信施設条例及び杉原千畝記念館条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "yaotsu-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "議案第36号",
-   "kind": "議案",
-   "title": "八百津町乳児等通園支援事業の利用者負担金に関する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "yaotsu-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "議案第37号",
-   "kind": "議案",
-   "title": "八百津町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "yaotsu-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "議案第38号",
-   "kind": "議案",
-   "title": "八百津町介護保険条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "yaotsu-r8-june-16",
-   "session_id": "r8-june",
-   "number_label": "議案第39号",
-   "kind": "議案",
-   "title": "八百津町町営住宅管理条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "yaotsu-r8-june-17",
-   "session_id": "r8-june",
-   "number_label": "議案第40号",
-   "kind": "議案",
-   "title": "令和8年度八百津町一般会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "yaotsu-r8-june-18",
-   "session_id": "r8-june",
-   "number_label": "議案第41号",
-   "kind": "議案",
-   "title": "令和8年度八百津町国民健康保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "yaotsu-r8-june-19",
-   "session_id": "r8-june",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "令和8年度八百津町後期高齢者医療特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "yaotsu-r8-june-20",
-   "session_id": "r8-june",
-   "number_label": "議案第43号",
-   "kind": "議案",
-   "title": "財産の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "yaotsu-r8-june-21",
-   "session_id": "r8-june",
-   "number_label": "議案第44号",
-   "kind": "議案",
-   "title": "町道の路線変更について",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "yaotsu-r8-june-22",
-   "session_id": "r8-june",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "yaotsu-r8-june-23",
-   "session_id": "r8-june",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "yaotsu-r8-june-24",
-   "session_id": "r8-june",
-   "number_label": "議案第47号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "yaotsu-r8-june-25",
-   "session_id": "r8-june",
-   "number_label": "議案第48号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "yaotsu-r8-june-26",
-   "session_id": "r8-june",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "yaotsu-r8-june-27",
-   "session_id": "r8-june",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "yaotsu-r8-june-28",
-   "session_id": "r8-june",
-   "number_label": "議案第51号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "yaotsu-r8-june-29",
-   "session_id": "r8-june",
-   "number_label": "議案第52号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "yaotsu-r8-june-30",
-   "session_id": "r8-june",
-   "number_label": "議案第53号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "yaotsu-r8-june-31",
-   "session_id": "r8-june",
-   "number_label": "議案第54号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "yaotsu-r8-june-32",
-   "session_id": "r8-june",
-   "number_label": "議案第55号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "yaotsu-r8-june-33",
-   "session_id": "r8-june",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 33
-  },
-  {
-   "id": "yaotsu-r8-june-34",
-   "session_id": "r8-june",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 34
-  },
-  {
-   "id": "yaotsu-r8-june-35",
-   "session_id": "r8-june",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "八百津町農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 35
-  },
-  {
-   "id": "yaotsu-r8-june-36",
-   "session_id": "r8-june",
-   "number_label": "議案第59号",
-   "kind": "議案",
-   "title": "専決処分した事件の承認について（損害賠償の額の決定及び和解）",
-   "result": "原案承認",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "source_is_pdf": true,
-   "sort_order": 36
-  },
-  {
-   "id": "yaotsu-r8-july-01",
-   "session_id": "r8-july",
-   "number_label": "議案第60号",
-   "kind": "議案",
-   "title": "八百津町小学校及び中学校の設置等に関する条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.7.16.pdf",
-   "source_is_pdf": true,
-   "sort_order": 37
-  },
-  {
-   "id": "yaotsu-r8-july-02",
-   "session_id": "r8-july",
-   "number_label": "議案第61号",
-   "kind": "議案",
-   "title": "令和8年度八百津町一般会計補正予算（第3号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/R8.7.16yosansho.pdf",
-   "source_is_pdf": true,
-   "sort_order": 38
-  },
-  {
-   "id": "yaotsu-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "報告第16号",
-   "kind": "報告",
-   "title": "決算に関する附属書類の提出の報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 39
-  },
-  {
-   "id": "yaotsu-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "報告第17号",
-   "kind": "報告",
-   "title": "決算に関する附属書類の提出の報告について（公営企業会計分）",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 40
-  },
-  {
-   "id": "yaotsu-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "報告第18号",
-   "kind": "報告",
-   "title": "決算に基づく健全化判断比率の報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 41
-  },
-  {
-   "id": "yaotsu-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "報告第19号",
-   "kind": "報告",
-   "title": "決算に基づく資金不足比率の報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 42
-  },
-  {
-   "id": "yaotsu-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "報告第20号",
-   "kind": "報告",
-   "title": "令和8年6月分及び7月分の例月出納検査の結果報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 43
-  },
-  {
-   "id": "yaotsu-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "報告第21号",
-   "kind": "報告",
-   "title": "随時監査の結果報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 44
-  },
-  {
-   "id": "yaotsu-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "報告第22号",
-   "kind": "報告",
-   "title": "令和7年度八百津町水道事業会計継続費精算報告書の提出について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 45
-  },
-  {
-   "id": "yaotsu-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "報告第23号",
-   "kind": "報告",
-   "title": "教育に関する事務の管理及び執行の状況の点検及び評価に関する報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 46
-  },
-  {
-   "id": "yaotsu-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "報告第24号",
-   "kind": "報告",
-   "title": "議員派遣について及び議員派遣結果報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 47
-  },
-  {
-   "id": "yaotsu-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "報告第25号",
-   "kind": "報告",
-   "title": "議員派遣について及び議員派遣結果報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 48
-  },
-  {
-   "id": "yaotsu-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "報告第26号",
-   "kind": "報告",
-   "title": "議員派遣について及び議員派遣結果報告について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 49
-  },
-  {
-   "id": "yaotsu-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "議案第62号",
-   "kind": "議案",
-   "title": "専決処分した事件の承認について（令和8年度八百津町一般会計補正予算（第4号））",
-   "result": "原案承認",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 50
-  },
-  {
-   "id": "yaotsu-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "議案第63号",
-   "kind": "議案",
-   "title": "八百津町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 51
-  },
-  {
-   "id": "yaotsu-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "議案第64号",
-   "kind": "議案",
-   "title": "令和7年度八百津町一般会計歳入歳出決算認定について",
-   "result": "原案認定",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 52
-  },
-  {
-   "id": "yaotsu-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "議案第65号",
-   "kind": "議案",
-   "title": "令和7年度八百津町国民健康保険特別会計歳入歳出決算認定について",
-   "result": "原案認定",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 53
-  },
-  {
-   "id": "yaotsu-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "議案第66号",
-   "kind": "議案",
-   "title": "令和7年度八百津町後期高齢者医療特別会計歳入歳出決算認定について",
-   "result": "原案認定",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 54
-  },
-  {
-   "id": "yaotsu-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "議案第67号",
-   "kind": "議案",
-   "title": "令和7年度八百津町介護保険特別会計歳入歳出決算認定について",
-   "result": "原案認定",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 55
-  },
-  {
-   "id": "yaotsu-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "議案第68号",
-   "kind": "議案",
-   "title": "令和7年度八百津町水道事業会計決算認定について",
-   "result": "原案認定",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 56
-  },
-  {
-   "id": "yaotsu-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "議案第69号",
-   "kind": "議案",
-   "title": "令和7年度八百津町下水道事業会計剰余金の処分及び決算認定について",
-   "result": "原案可決し、決算は認定",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 57
-  },
-  {
-   "id": "yaotsu-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "議案第70号",
-   "kind": "議案",
-   "title": "令和8年度八百津町一般会計補正予算（第5号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 58
-  },
-  {
-   "id": "yaotsu-r8-september-21",
-   "session_id": "r8-september",
-   "number_label": "議案第71号",
-   "kind": "議案",
-   "title": "令和8年度八百津町国民健康保険特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 59
-  },
-  {
-   "id": "yaotsu-r8-september-22",
-   "session_id": "r8-september",
-   "number_label": "議案第72号",
-   "kind": "議案",
-   "title": "令和8年度八百津町介護保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 60
-  },
-  {
-   "id": "yaotsu-r8-september-23",
-   "session_id": "r8-september",
-   "number_label": "議案第73号",
-   "kind": "議案",
-   "title": "令和8年度八百津町水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 61
-  },
-  {
-   "id": "yaotsu-r8-september-24",
-   "session_id": "r8-september",
-   "number_label": "議案第74号",
-   "kind": "議案",
-   "title": "財産の処分について",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 62
-  },
-  {
-   "id": "yaotsu-r8-september-25",
-   "session_id": "r8-september",
-   "number_label": "議案第75号",
-   "kind": "議案",
-   "title": "八百津町辺地に係る公共的施設の総合整備計画の一部変更について",
-   "result": "原案可決",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "source_is_pdf": true,
-   "sort_order": 63
-  },
-  {
-   "id": "yaotsu-r8-september-26",
-   "session_id": "r8-september",
-   "number_label": "議案第76号",
-   "kind": "議案",
-   "title": "教育委員会教育長の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 64
-  },
-  {
-   "id": "yaotsu-r8-september-27",
-   "session_id": "r8-september",
-   "number_label": "議案第77号",
-   "kind": "議案",
-   "title": "教育委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 65
-  },
-  {
-   "id": "yaotsu-r8-september-28",
-   "session_id": "r8-september",
-   "number_label": "議案第78号",
-   "kind": "議案",
-   "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 66
-  },
-  {
-   "id": "yaotsu-r8-september-29",
-   "session_id": "r8-september",
-   "number_label": "諮問第1号",
-   "kind": "諮問",
-   "title": "人権擁護委員の推薦につき意見を求めることについて",
-   "result": "適任と答申",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 67
-  },
-  {
-   "id": "yaotsu-r8-september-30",
-   "session_id": "r8-september",
-   "number_label": "諮問第2号",
-   "kind": "諮問",
-   "title": "人権擁護委員の推薦につき意見を求めることについて",
-   "result": "適任と答申",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 68
-  },
-  {
-   "id": "yaotsu-r8-september-31",
-   "session_id": "r8-september",
-   "number_label": "諮問第3号",
-   "kind": "諮問",
-   "title": "人権擁護委員の推薦につき意見を求めることについて",
-   "result": "適任と答申",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 69
-  },
-  {
-   "id": "yaotsu-r8-december-01",
-   "session_id": "r8-december",
-   "number_label": "議案第79号",
-   "kind": "議案",
-   "title": "専決処分した事件の承認について（令和8年度八百津町一般会計補正予算（第6号））",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 70
-  },
-  {
-   "id": "yaotsu-r8-december-02",
-   "session_id": "r8-december",
-   "number_label": "議案第80号",
-   "kind": "議案",
-   "title": "八百津町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 71
-  },
-  {
-   "id": "yaotsu-r8-december-03",
-   "session_id": "r8-december",
-   "number_label": "議案第81号",
-   "kind": "議案",
-   "title": "八百津町非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 72
-  },
-  {
-   "id": "yaotsu-r8-december-04",
-   "session_id": "r8-december",
-   "number_label": "議案第82号",
-   "kind": "議案",
-   "title": "八百津町職員の給与に関する条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 73
-  },
-  {
-   "id": "yaotsu-r8-december-05",
-   "session_id": "r8-december",
-   "number_label": "議案第83号",
-   "kind": "議案",
-   "title": "八百津町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 74
-  },
-  {
-   "id": "yaotsu-r8-december-06",
-   "session_id": "r8-december",
-   "number_label": "議案第84号",
-   "kind": "議案",
-   "title": "八百津町長等の給与に関する条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 75
-  },
-  {
-   "id": "yaotsu-r8-december-07",
-   "session_id": "r8-december",
-   "number_label": "議案第85号",
-   "kind": "議案",
-   "title": "八百津町教育長の給与、勤務時間、休暇等に関する条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 76
-  },
-  {
-   "id": "yaotsu-r8-december-08",
-   "session_id": "r8-december",
-   "number_label": "議案第86号",
-   "kind": "議案",
-   "title": "八百津町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 77
-  },
-  {
-   "id": "yaotsu-r8-december-09",
-   "session_id": "r8-december",
-   "number_label": "議案第87号",
-   "kind": "議案",
-   "title": "八百津町「財政状況」の公表に関する条例及び八百津町水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 78
-  },
-  {
-   "id": "yaotsu-r8-december-10",
-   "session_id": "r8-december",
-   "number_label": "議案第88号",
-   "kind": "議案",
-   "title": "八百津町福祉医療費助成に関する条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 79
-  },
-  {
-   "id": "yaotsu-r8-december-11",
-   "session_id": "r8-december",
-   "number_label": "議案第89号",
-   "kind": "議案",
-   "title": "八百津町放課後児童健全育成事業の実施に関する条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 80
-  },
-  {
-   "id": "yaotsu-r8-december-12",
-   "session_id": "r8-december",
-   "number_label": "議案第90号",
-   "kind": "議案",
-   "title": "八百津町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 81
-  },
-  {
-   "id": "yaotsu-r8-december-13",
-   "session_id": "r8-december",
-   "number_label": "議案第91号",
-   "kind": "議案",
-   "title": "八百津町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 82
-  },
-  {
-   "id": "yaotsu-r8-december-14",
-   "session_id": "r8-december",
-   "number_label": "議案第92号",
-   "kind": "議案",
-   "title": "八百津町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 83
-  },
-  {
-   "id": "yaotsu-r8-december-15",
-   "session_id": "r8-december",
-   "number_label": "議案第93号",
-   "kind": "議案",
-   "title": "八百津町水道給水条例の一部を改正する条例について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 84
-  },
-  {
-   "id": "yaotsu-r8-december-16",
-   "session_id": "r8-december",
-   "number_label": "議案第94号",
-   "kind": "議案",
-   "title": "令和8年度八百津町一般会計補正予算（第7号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 85
-  },
-  {
-   "id": "yaotsu-r8-december-17",
-   "session_id": "r8-december",
-   "number_label": "議案第95号",
-   "kind": "議案",
-   "title": "令和8年度八百津町国民健康保険特別会計補正予算（第3号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 86
-  },
-  {
-   "id": "yaotsu-r8-december-18",
-   "session_id": "r8-december",
-   "number_label": "議案第96号",
-   "kind": "議案",
-   "title": "令和8年度八百津町介護保険特別会計補正予算（第2号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 87
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "yaotsu-r8-june-01",
-   "level": "normal",
-   "summary": "「令和8年2月分及び3月分並びに4月分の例月出納検査の結果報告について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第7号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年2月分及び3月分並びに4月分の例月出納検査の結果報告について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第7号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-02",
-   "level": "normal",
-   "summary": "「随時監査の結果報告について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第8号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「随時監査の結果報告について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第8号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-03",
-   "level": "normal",
-   "summary": "「随時監査の結果報告について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第9号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「随時監査の結果報告について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第9号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-04",
-   "level": "normal",
-   "summary": "「令和7年度繰越明許費繰越計算書について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第10号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度繰越明許費繰越計算書について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第10号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-05",
-   "level": "normal",
-   "summary": "「議員派遣について及び議員派遣結果報告について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第11号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「議員派遣について及び議員派遣結果報告について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第11号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-06",
-   "level": "normal",
-   "summary": "「議員派遣について及び議員派遣結果報告について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第12号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「議員派遣について及び議員派遣結果報告について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第12号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-07",
-   "level": "normal",
-   "summary": "「議員派遣について及び議員派遣結果報告について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第13号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「議員派遣について及び議員派遣結果報告について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に報告第13号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-08",
-   "level": "normal",
-   "summary": "「専決処分した事件の承認について（八百津町税条例の一部を改正する条例）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第31号として掲載されています。結果は「原案承認」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分した事件の承認について（八百津町税条例の一部を改正する条例）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第31号として掲載されています。結果は「原案承認」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-09",
-   "level": "normal",
-   "summary": "「専決処分した事件の承認について（八百津町国民健康保険税条例の一部を改正する条例）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第32号として掲載されています。結果は「原案承認」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分した事件の承認について（八百津町国民健康保険税条例の一部を改正する条例）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第32号として掲載されています。結果は「原案承認」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-10",
-   "level": "normal",
-   "summary": "「専決処分した事件の承認について（八百津町消防団員等公務災害補償条例の一部を改正する条例）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第33号として掲載されています。結果は「原案承認」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分した事件の承認について（八百津町消防団員等公務災害補償条例の一部を改正する条例）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第33号として掲載されています。結果は「原案承認」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-11",
-   "level": "normal",
-   "summary": "「専決処分した事件の承認について（令和7年度八百津町一般会計補正予算（第14号））」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第34号として掲載されています。結果は「原案承認」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分した事件の承認について（令和7年度八百津町一般会計補正予算（第14号））」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第34号として掲載されています。結果は「原案承認」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-12",
-   "level": "normal",
-   "summary": "「八百津町情報発信施設条例及び杉原千畝記念館条例の一部を改正する条例について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第35号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町情報発信施設条例及び杉原千畝記念館条例の一部を改正する条例について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第35号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-13",
-   "level": "normal",
-   "summary": "「八百津町乳児等通園支援事業の利用者負担金に関する条例の制定について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第36号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町乳児等通園支援事業の利用者負担金に関する条例の制定について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第36号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-14",
-   "level": "normal",
-   "summary": "「八百津町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第37号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第37号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-15",
-   "level": "normal",
-   "summary": "「八百津町介護保険条例の一部を改正する条例について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第38号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町介護保険条例の一部を改正する条例について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第38号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-16",
-   "level": "normal",
-   "summary": "「八百津町町営住宅管理条例の一部を改正する条例について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第39号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町町営住宅管理条例の一部を改正する条例について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第39号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-17",
-   "level": "normal",
-   "summary": "「令和8年度八百津町一般会計補正予算（第2号）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第40号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度八百津町一般会計補正予算（第2号）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第40号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-18",
-   "level": "normal",
-   "summary": "「令和8年度八百津町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第41号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度八百津町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第41号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-19",
-   "level": "normal",
-   "summary": "「令和8年度八百津町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第42号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度八百津町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第42号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-20",
-   "level": "normal",
-   "summary": "「財産の取得について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第43号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「財産の取得について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第43号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-21",
-   "level": "normal",
-   "summary": "「町道の路線変更について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第44号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「町道の路線変更について」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第44号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-22",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第45号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第45号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080608.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-23",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第46号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第46号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-24",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第47号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第47号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-25",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第48号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第48号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-26",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第49号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第49号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-27",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第50号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第50号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-28",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第51号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第51号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-29",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第52号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第52号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-30",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第53号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第53号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-31",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第54号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第54号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-32",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第55号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第55号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-33",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第56号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第56号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-34",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第57号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第57号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-35",
-   "level": "normal",
-   "summary": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第58号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町農業委員会委員の任命につき同意を求めることについて」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第58号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-june-36",
-   "level": "normal",
-   "summary": "「専決処分した事件の承認について（損害賠償の額の決定及び和解）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第59号として掲載されています。結果は「原案承認」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分した事件の承認について（損害賠償の額の決定及び和解）」は、令和8年第3回八百津町議会定例会（6月定例会）の公式資料に議案第59号として掲載されています。結果は「原案承認」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-july-01",
-   "level": "normal",
-   "summary": "「八百津町小学校及び中学校の設置等に関する条例の一部を改正する条例について」は、令和8年第4回八百津町議会臨時会（7月臨時会）の公式資料に議案第60号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町小学校及び中学校の設置等に関する条例の一部を改正する条例について」は、令和8年第4回八百津町議会臨時会（7月臨時会）の公式資料に議案第60号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.7.16.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-july-02",
-   "level": "normal",
-   "summary": "「令和8年度八百津町一般会計補正予算（第3号）」は、令和8年第4回八百津町議会臨時会（7月臨時会）の公式資料に議案第61号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度八百津町一般会計補正予算（第3号）」は、令和8年第4回八百津町議会臨時会（7月臨時会）の公式資料に議案第61号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/R8.7.16yosansho.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-01",
-   "level": "normal",
-   "summary": "「決算に関する附属書類の提出の報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第16号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「決算に関する附属書類の提出の報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第16号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-02",
-   "level": "normal",
-   "summary": "「決算に関する附属書類の提出の報告について（公営企業会計分）」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第17号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「決算に関する附属書類の提出の報告について（公営企業会計分）」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第17号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-03",
-   "level": "normal",
-   "summary": "「決算に基づく健全化判断比率の報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第18号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「決算に基づく健全化判断比率の報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第18号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-04",
-   "level": "normal",
-   "summary": "「決算に基づく資金不足比率の報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第19号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「決算に基づく資金不足比率の報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第19号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-05",
-   "level": "normal",
-   "summary": "「令和8年6月分及び7月分の例月出納検査の結果報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第20号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年6月分及び7月分の例月出納検査の結果報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第20号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-06",
-   "level": "normal",
-   "summary": "「随時監査の結果報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第21号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「随時監査の結果報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第21号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-07",
-   "level": "normal",
-   "summary": "「令和7年度八百津町水道事業会計継続費精算報告書の提出について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第22号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度八百津町水道事業会計継続費精算報告書の提出について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第22号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-08",
-   "level": "normal",
-   "summary": "「教育に関する事務の管理及び執行の状況の点検及び評価に関する報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第23号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「教育に関する事務の管理及び執行の状況の点検及び評価に関する報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第23号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-09",
-   "level": "normal",
-   "summary": "「議員派遣について及び議員派遣結果報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第24号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「議員派遣について及び議員派遣結果報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第24号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-10",
-   "level": "normal",
-   "summary": "「議員派遣について及び議員派遣結果報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第25号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「議員派遣について及び議員派遣結果報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第25号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-11",
-   "level": "normal",
-   "summary": "「議員派遣について及び議員派遣結果報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第26号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「議員派遣について及び議員派遣結果報告について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に報告第26号として掲載されています。結果は「報告のみ」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-12",
-   "level": "normal",
-   "summary": "「専決処分した事件の承認について（令和8年度八百津町一般会計補正予算（第4号））」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第62号として掲載されています。結果は「原案承認」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分した事件の承認について（令和8年度八百津町一般会計補正予算（第4号））」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第62号として掲載されています。結果は「原案承認」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-13",
-   "level": "normal",
-   "summary": "「八百津町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第63号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第63号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-14",
-   "level": "normal",
-   "summary": "「令和7年度八百津町一般会計歳入歳出決算認定について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第64号として掲載されています。結果は「原案認定」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度八百津町一般会計歳入歳出決算認定について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第64号として掲載されています。結果は「原案認定」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-15",
-   "level": "normal",
-   "summary": "「令和7年度八百津町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第65号として掲載されています。結果は「原案認定」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度八百津町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第65号として掲載されています。結果は「原案認定」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-16",
-   "level": "normal",
-   "summary": "「令和7年度八百津町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第66号として掲載されています。結果は「原案認定」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度八百津町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第66号として掲載されています。結果は「原案認定」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-17",
-   "level": "normal",
-   "summary": "「令和7年度八百津町介護保険特別会計歳入歳出決算認定について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第67号として掲載されています。結果は「原案認定」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度八百津町介護保険特別会計歳入歳出決算認定について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第67号として掲載されています。結果は「原案認定」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-18",
-   "level": "normal",
-   "summary": "「令和7年度八百津町水道事業会計決算認定について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第68号として掲載されています。結果は「原案認定」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度八百津町水道事業会計決算認定について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第68号として掲載されています。結果は「原案認定」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-19",
-   "level": "normal",
-   "summary": "「令和7年度八百津町下水道事業会計剰余金の処分及び決算認定について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第69号として掲載されています。結果は「原案可決し、決算は認定」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度八百津町下水道事業会計剰余金の処分及び決算認定について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第69号として掲載されています。結果は「原案可決し、決算は認定」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-20",
-   "level": "normal",
-   "summary": "「令和8年度八百津町一般会計補正予算（第5号）」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第70号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度八百津町一般会計補正予算（第5号）」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第70号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-21",
-   "level": "normal",
-   "summary": "「令和8年度八百津町国民健康保険特別会計補正予算（第2号）」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第71号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度八百津町国民健康保険特別会計補正予算（第2号）」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第71号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-22",
-   "level": "normal",
-   "summary": "「令和8年度八百津町介護保険特別会計補正予算（第1号）」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第72号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度八百津町介護保険特別会計補正予算（第1号）」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第72号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-23",
-   "level": "normal",
-   "summary": "「令和8年度八百津町水道事業会計補正予算（第1号）」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第73号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度八百津町水道事業会計補正予算（第1号）」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第73号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-24",
-   "level": "normal",
-   "summary": "「財産の処分について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第74号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「財産の処分について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第74号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-25",
-   "level": "normal",
-   "summary": "「八百津町辺地に係る公共的施設の総合整備計画の一部変更について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第75号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町辺地に係る公共的施設の総合整備計画の一部変更について」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第75号として掲載されています。結果は「原案可決」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-26",
-   "level": "normal",
-   "summary": "「教育委員会教育長の任命につき同意を求めることについて」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第76号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「教育委員会教育長の任命につき同意を求めることについて」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第76号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-27",
-   "level": "normal",
-   "summary": "「教育委員会委員の任命につき同意を求めることについて」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第77号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「教育委員会委員の任命につき同意を求めることについて」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第77号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-28",
-   "level": "normal",
-   "summary": "「固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第78号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に議案第78号として掲載されています。結果は「原案同意」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-29",
-   "level": "normal",
-   "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に諮問第1号として掲載されています。結果は「適任と答申」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に諮問第1号として掲載されています。結果は「適任と答申」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-30",
-   "level": "normal",
-   "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に諮問第2号として掲載されています。結果は「適任と答申」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に諮問第2号として掲載されています。結果は「適任と答申」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-september-31",
-   "level": "normal",
-   "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に諮問第3号として掲載されています。結果は「適任と答申」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第5回八百津町議会定例会（9月定例会）の公式資料に諮問第3号として掲載されています。結果は「適任と答申」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080907.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-01",
-   "level": "normal",
-   "summary": "「専決処分した事件の承認について（令和8年度八百津町一般会計補正予算（第6号））」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第79号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分した事件の承認について（令和8年度八百津町一般会計補正予算（第6号））」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第79号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-02",
-   "level": "normal",
-   "summary": "「八百津町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第80号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第80号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-03",
-   "level": "normal",
-   "summary": "「八百津町非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第81号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第81号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-04",
-   "level": "normal",
-   "summary": "「八百津町職員の給与に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第82号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町職員の給与に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第82号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-05",
-   "level": "normal",
-   "summary": "「八百津町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第83号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第83号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-06",
-   "level": "normal",
-   "summary": "「八百津町長等の給与に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第84号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町長等の給与に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第84号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-07",
-   "level": "normal",
-   "summary": "「八百津町教育長の給与、勤務時間、休暇等に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第85号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町教育長の給与、勤務時間、休暇等に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第85号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-08",
-   "level": "normal",
-   "summary": "「八百津町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第86号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第86号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-09",
-   "level": "normal",
-   "summary": "「八百津町「財政状況」の公表に関する条例及び八百津町水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第87号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町「財政状況」の公表に関する条例及び八百津町水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第87号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-10",
-   "level": "normal",
-   "summary": "「八百津町福祉医療費助成に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第88号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町福祉医療費助成に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第88号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-11",
-   "level": "normal",
-   "summary": "「八百津町放課後児童健全育成事業の実施に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第89号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町放課後児童健全育成事業の実施に関する条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第89号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-12",
-   "level": "normal",
-   "summary": "「八百津町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第90号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第90号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-13",
-   "level": "normal",
-   "summary": "「八百津町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第91号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第91号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-14",
-   "level": "normal",
-   "summary": "「八百津町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第92号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第92号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-15",
-   "level": "normal",
-   "summary": "「八百津町水道給水条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第93号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「八百津町水道給水条例の一部を改正する条例について」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第93号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-16",
-   "level": "normal",
-   "summary": "「令和8年度八百津町一般会計補正予算（第7号）」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第94号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度八百津町一般会計補正予算（第7号）」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第94号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-17",
-   "level": "normal",
-   "summary": "「令和8年度八百津町国民健康保険特別会計補正予算（第3号）」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第95号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度八百津町国民健康保険特別会計補正予算（第3号）」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第95号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  },
-  {
-   "bill_id": "yaotsu-r8-december-18",
-   "level": "normal",
-   "summary": "「令和8年度八百津町介護保険特別会計補正予算（第2号）」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第96号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度八百津町介護保険特別会計補正予算（第2号）」は、令和8年第6回八百津町議会定例会（12月定例会）の公式資料に議案第96号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（八百津町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/gianshoR8.12.9.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "安藤峰行",
-   "faction": null,
-   "topics": [
-    "防犯カメラ設置と補助金交付について"
-   ],
-   "answer_summary": "自治会・個人への防犯カメラ設置補助は、プライバシー保護や映像データ管理・流出時の責任などの課題があり、管内でも個人住宅への補助は例がないとして、ガイドラインや補助の是非を多角的に慎重に検討すると答えました。町施設は設置・運用要綱に基づき14施設に設置し、今年度は各小中学校にも設置するとしました（公式会議録）。",
-   "notice_only": false,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "平井俊英",
-   "faction": null,
-   "topics": [
-    "道路周辺地にある倒木の恐れがある樹木の処理について"
-   ],
-   "answer_summary": "民有地の樹木は土地所有者に管理責任があり、町は伐採・枝打ちの依頼と賠償責任の周知を行い、緊急時は道路法に基づき伐採する場合もあると答えました。避難経路の危険木除去への補助制度については、近隣市町村の事例を参考に調査・研究するとしました（公式会議録）。",
-   "notice_only": false,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "井戸正秀",
-   "faction": null,
-   "topics": [
-    "中山間地域の耕作放棄地の今後の活用法について"
-   ],
-   "answer_summary": "農地に戻せる耕作放棄地は令和7年度調査で498筆・32.3ヘクタールとし、中山間地域等直接支払（11組織）や多面的機能支払（2組織）、農地集積・機械導入補助、農地中間管理機構、地域計画などで発生防止に取り組むと答えました。集落支援員については地域活性化の人材確保策として活用を検討するとしました（公式会議録）。",
-   "notice_only": false,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "後藤香代里",
-   "faction": null,
-   "topics": [
-    "ハヤブサミュージアムにおける交流市町村等の物産展開について"
-   ],
-   "answer_summary": "杉原千畝記念館との共通券化やバンジー関連商品の開発を進め、交流市町村の物産販売は石川県穴水町と昨年度から検討し販売棚増設を予算化しており、南知多町・敦賀市・穴水町と協議しながら進めると答えました。物産展などのイベントも、マルシェやキッチンカーと合わせ人道の丘公園全体の活用として検討するとしました（公式会議録）。",
-   "notice_only": false,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "林俊宏",
-   "faction": null,
-   "topics": [
-    "防災対策用車両の活用について"
-   ],
-   "answer_summary": "防災対策用車両「マルモビ」はトヨタ・ハイエースワゴンベースの10人乗りで、脱着式シート・家具、ポータブルベッド・トイレ、個室ユニットなどを備え、納入期限は令和9年3月31日で早期納車を協議中と答えました。災害時はトイレカーや物資輸送、救護室、指揮車などに、平時は公用車や移動オフィス、イベント・啓発に活用し、全国の所有自治体との相互貸与協定も予定するとしました（公式会議録）。",
-   "notice_only": false,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "アディエ三恵",
-   "faction": null,
-   "topics": [
-    "八百津町小中学校統合について",
-    "女性がん健診の受診率向上について"
-   ],
-   "answer_summary": "学校統合については、新校舎建設前の統合では県教育委員会の教職員配置スケジュールとの調整が課題となり、統合前には児童・教職員の交流と準備期間が重要で、閉校施設の活用は教育環境の確保を優先したうえで検討すると答えました。女性がん検診は乳がん検診の受診率が全国平均を上回る一方、子宮頸がん検診は20〜39歳が低く、母子保健事業や二十歳の集いなどを通じた周知と、託児つき検診などの体制整備の検討を進めるとしました（公式会議録）。",
-   "notice_only": false,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "アディエ三恵",
-   "faction": null,
-   "topics": [
-    "町職員の兼業に関する許可基準の整備について"
-   ],
-   "answer_summary": "町独自の兼業許可基準はまだなく、職員服務規程と国・人事院の通知に沿ってケースごとに判断しており、今年度の許可は地域スポーツクラブ指導員2件と太陽光電気販売の自営1件の計3件と答えました。今後は国の基準を基本に、公務能率・公正・品位の3原則や健康確保を踏まえ、地域貢献活動などを対象とする分かりやすい基準の策定を検討するとしました（公式会議録）。",
-   "notice_only": false,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "安藤峰行",
-   "faction": null,
-   "topics": [
-    "路面表示の維持管理について"
-   ],
-   "answer_summary": "区画線は道路管理者、横断歩道などの道路標示は公安委員会が管理し、町は危険度や交通量で優先度を判断して限られた予算で順次対応すると答えました。今年度のグリーンベルトやセンターライン、横断歩道8か所の補修予定を示し、八百津中央線は水道工事後の令和10年度から舗装と路面標示の引き直しを行う予定としました（公式会議録）。",
-   "notice_only": false,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "林俊宏",
-   "faction": null,
-   "topics": [
-    "名鉄広見線（新可児駅～御嵩駅間）廃止後の公共交通について"
-   ],
-   "answer_summary": "名鉄広見線は2029年4月1日で廃止が決定し、地域公共交通計画の改定に向けて乗降データや住民アンケート、地域懇談会を基にバス路線再編やデマンド交通を検討すると答えました。YAOバスの明智駅から名鉄新可児駅への延伸は令和9年度中の実証実験を検討し、通学時間帯のJR可児駅・名鉄新可児駅への直行バスやAIデマンドバス、可児市・御嵩町との協議も進めるとしました（公式会議録）。",
-   "notice_only": false,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "赤塚孝博",
-   "faction": null,
-   "topics": [
-    "住宅建築物の耐震化の推進について"
-   ],
-   "answer_summary": "耐震シェルター設置補助は旧耐震木造住宅に高齢者等が居住する場合を対象に上限30万円で、平成29年度から実施しているが実績はなく、今後は県と連携し耐震ベッドの対象追加や周知方法の工夫を検討すると答えました。木造住宅除却工事費の補助制度については、県や近隣市町村の動向を注視し調査検討を進めるとしました（公式会議録）。",
-   "notice_only": false,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "平井俊英",
-   "faction": null,
-   "topics": [
-    "小学校、中学校における重複した内容の授業について"
-   ],
-   "answer_summary": "小中学校で同じ事象を扱っても学習の狙いや深さは異なり必要な重複である一方、小中一貫校では特例により指導内容の入替え・移行や簡略化が制度上可能で、9年間の教育計画を見直す機会になると答えました。分数の学び直しについては、教科書の振り返りやデジタルドリルを活用し、必要なタイミングで丁寧に学び直せるよう学校へ情報提供するとしました（公式会議録）。",
-   "notice_only": false,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "後藤香代里",
-   "faction": null,
-   "topics": [
-    "介護予防や健康教室に通うための移動手段について"
-   ],
-   "answer_summary": "介護予防教室は令和7年度に実人数224人が参加し、送迎があるのは「お元気サロン」のみで他の教室への送迎は困難な状況と答えました。より多くの人が参加できるよう、改定中の地域公共交通計画の中で協議していくとしました（公式会議録）。",
-   "notice_only": false,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080917.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "アディエ三恵",
-   "faction": null,
-   "topics": [
-    "学校統合に向けた今後の進め方について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/R8.12shitsumon.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "安藤峰行",
-   "faction": null,
-   "topics": [
-    "アスベスト含有建材が使用された建物の調査と対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/R8.12shitsumon.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "後藤香代里",
-   "faction": null,
-   "topics": [
-    "住民主体による避難所の開設・運営体制について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/R8.12shitsumon.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "井戸正秀",
-   "faction": null,
-   "topics": [
-    "日々深刻さを増す町内の鳥獣被害への対応について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/R8.12shitsumon.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "渡邊成章",
-   "faction": null,
-   "topics": [
-    "新型コロナワクチン接種後の健康被害の把握と情報提供について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/R8.12shitsumon.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "赤塚孝博",
-   "faction": null,
-   "topics": [
-    "防災士の活動及び支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12615/R8.12shitsumon.pdf",
-   "sort_order": 6
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "平井俊英",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "seat_number": 2,
-   "name": "井戸正秀",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "seat_number": 3,
-   "name": "アディエ三恵",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "seat_number": 4,
-   "name": "渡邊成章",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "seat_number": 5,
-   "name": "後藤一夫",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "seat_number": 6,
-   "name": "安藤峰行",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "seat_number": 7,
-   "name": "後藤香代里",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "seat_number": 8,
-   "name": "赤塚孝博",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "seat_number": 9,
-   "name": "加藤良治",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  },
-  {
-   "seat_number": 10,
-   "name": "林俊宏",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080618.pdf"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-june",
+      "name": "令和8年第2回白川町議会定例会（6月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-06-11",
+      "ends_on": "2026-06-12",
+      "status": "held",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "sort_order": 1,
+      "summary": "令和8年度の流れ：6月定例会（第2回）、第1回臨時会、9月定例会（第3回・令和7年度決算認定）、12月定例会（第4回）と続き、令和9年3月定例会が開催予定です。6月定例会は6月11日・12日に開催され、町長提出8件と議員発議3件の計11件を審議し、いずれも議員全員の賛成により原案のとおり可決・同意・承認されました。一般会計補正予算（第1号）は6,300万円増額し総額88億5,300万円となりました。一般質問は5人が行い、答弁要旨は『しらかわ議会だより』No.221（2026年8月1日号）に基づきます。議員別賛否は公式サイトで公表されていません。議案番号は議会だよりに掲載がなく、会議録公表待ちのため転記待ちです。"
+    },
+    {
+      "id": "r8-extra1",
+      "name": "令和8年第1回白川町議会臨時会",
+      "kind": "臨時会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "held",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "sort_order": 2,
+      "summary": "令和8年度の流れ：6月定例会（第2回）、第1回臨時会、9月定例会（第3回・令和7年度決算認定）、12月定例会（第4回）と続き、令和9年3月定例会が開催予定です。第1回臨時会は会期1日で開催され、財産の取得（公共交通バス1台）1件が全員の賛成により原案のとおり可決されました（『しらかわ議会だより』No.222）。開催日と議案番号は縦書き議会だよりの転記待ち・会議録公表待ちです。議員別賛否は公式サイトで公表されていません。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年第3回白川町議会定例会（9月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-09-04",
+      "ends_on": "2026-09-18",
+      "status": "held",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "sort_order": 3,
+      "summary": "令和8年度の流れ：6月定例会（第2回）、第1回臨時会、9月定例会（第3回・令和7年度決算認定）、12月定例会（第4回）と続き、令和9年3月定例会が開催予定です。9月定例会は9月4日から18日まで開催され、町長選挙後初めての定例会として佐伯町長が2期目の所信を表明しました。決算認定・条例制定改正・補正予算・人事案件など17件を審議し、いずれも全員の賛成により原案のとおり可決・認定・同意されました。令和7年度決算は一般会計・4特別会計・簡易水道事業会計とも認定され、実質公債費比率9.5％、将来負担比率5.3％でした。議長に三戸勝徳議員、副議長に杉山哉史議員が選出されました。一般質問は5人が行い、答弁要旨は『しらかわ議会だより』No.222（2026年11月1日号）に基づきます。議員別賛否は公式サイトで公表されていません。議案番号は転記待ちです。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年第4回白川町議会定例会（12月定例会）",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "held",
+      "source_url": "https://www.town.shirakawa.lg.jp/chousei/gikai/index.html",
+      "sort_order": 4,
+      "summary": "令和8年度の流れ：6月定例会（第2回）、第1回臨時会、9月定例会（第3回・令和7年度決算認定）、12月定例会（第4回）と続き、令和9年3月定例会が開催予定です。12月定例会については、2026年12月28日時点で公式サイトで議案一覧・審議結果・一般質問・議会だより（No.223相当）を確認できなかったため、会期・議案・質問者は未公表として収録していません。公表され次第、週次確認で追加します。"
+    },
+    {
+      "id": "r9-march",
+      "name": "令和9年第1回白川町議会定例会（3月定例会）",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.town.shirakawa.lg.jp/chousei/gikai/index.html",
+      "sort_order": 5,
+      "summary": "令和8年度の流れ：6月定例会（第2回）、第1回臨時会、9月定例会（第3回・令和7年度決算認定）、12月定例会（第4回）と続き、令和9年3月定例会が開催予定です。令和9年3月定例会は開催予定です。会期・議案・一般質問者は公式サイトで未公表のため、資料は入れていません。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "shirakawa-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "専決処分",
+      "title": "専決処分した事件の承認について（令和7年度白川町一般会計補正予算（第9号））",
+      "result": "原案承認",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shirakawa-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "専決処分",
+      "title": "専決処分した事件の承認について（令和7年度白川町地域振興券交付事業特別会計補正予算（第1号））",
+      "result": "原案承認",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "shirakawa-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "条例",
+      "title": "白川町税条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "shirakawa-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "条例",
+      "title": "白川町コミュニティバス条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "shirakawa-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "条例",
+      "title": "白川町民の歯と口腔の健康づくりに関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "shirakawa-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "予算",
+      "title": "令和8年度白川町一般会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "shirakawa-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "人事",
+      "title": "名誉町民の選定について（藤井孝男氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "shirakawa-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "人事",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "shirakawa-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "議員発議",
+      "title": "白川町議会委員会条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "shirakawa-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "議員発議",
+      "title": "白川町議会会議規則の一部を改正する規則について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "shirakawa-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "議員発議",
+      "title": "白川町議会基本条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "shirakawa-r8-extra1-01",
+      "session_id": "r8-extra1",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "財産取得",
+      "title": "財産の取得について（公共交通バス1台）",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shirakawa-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "条例",
+      "title": "白川町特定乳児等通園支援事業の運営基準を定める条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shirakawa-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "条例",
+      "title": "白川町コミュニティバス条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "shirakawa-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "条例",
+      "title": "白川町簡易水道事業の設置等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "shirakawa-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "条例",
+      "title": "白川町簡易水道分担金徴収条例及び料金に関する条例等の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "shirakawa-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "契約",
+      "title": "工事請負契約の締結について（飛騨川流域簡易水道鷲原地内配水管布設替工事）",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "shirakawa-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "契約",
+      "title": "工事請負契約の締結について（赤川簡易水道日向配水池施設改良工事）",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "shirakawa-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "財産取得",
+      "title": "財産の取得について（自家用有償旅客運送自動車）",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "shirakawa-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "財産取得",
+      "title": "財産の取得について（施設一体型小中学校用什器）",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "shirakawa-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "その他",
+      "title": "町有林のFSC認証林への追加について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "shirakawa-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "予算",
+      "title": "令和8年度白川町一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "shirakawa-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "予算",
+      "title": "令和8年度白川町国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "shirakawa-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "予算",
+      "title": "令和8年度白川町介護保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "shirakawa-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "決算認定",
+      "title": "令和7年度白川町一般会計決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "shirakawa-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "決算認定",
+      "title": "令和7年度白川町特別会計決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "shirakawa-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "決算認定",
+      "title": "令和7年度白川町簡易水道事業会計決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "shirakawa-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "人事",
+      "title": "副町長の選任について（安江章氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "shirakawa-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議案（番号は転記待ち）",
+      "kind": "人事",
+      "title": "教育委員会委員の任命について（高木守氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "shirakawa-r8-june-01",
+      "level": "normal",
+      "summary": "「専決処分した事件の承認について（令和7年度白川町一般会計補正予算（第9号））」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案承認」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分した事件の承認について（令和7年度白川町一般会計補正予算（第9号））」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案承認」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-june-02",
+      "level": "normal",
+      "summary": "「専決処分した事件の承認について（令和7年度白川町地域振興券交付事業特別会計補正予算（第1号））」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案承認」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分した事件の承認について（令和7年度白川町地域振興券交付事業特別会計補正予算（第1号））」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案承認」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-june-03",
+      "level": "normal",
+      "summary": "「白川町税条例の一部を改正する条例について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「白川町税条例の一部を改正する条例について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-june-04",
+      "level": "normal",
+      "summary": "「白川町コミュニティバス条例の一部を改正する条例について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「白川町コミュニティバス条例の一部を改正する条例について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-june-05",
+      "level": "normal",
+      "summary": "「白川町民の歯と口腔の健康づくりに関する条例の一部を改正する条例について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「白川町民の歯と口腔の健康づくりに関する条例の一部を改正する条例について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-june-06",
+      "level": "normal",
+      "summary": "「令和8年度白川町一般会計補正予算（第1号）」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度白川町一般会計補正予算（第1号）」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-june-07",
+      "level": "normal",
+      "summary": "「名誉町民の選定について（藤井孝男氏）」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案同意」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「名誉町民の選定について（藤井孝男氏）」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案同意」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-june-08",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案同意」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案同意」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-june-09",
+      "level": "normal",
+      "summary": "「白川町議会委員会条例の一部を改正する条例について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「白川町議会委員会条例の一部を改正する条例について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-june-10",
+      "level": "normal",
+      "summary": "「白川町議会会議規則の一部を改正する規則について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「白川町議会会議規則の一部を改正する規則について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-june-11",
+      "level": "normal",
+      "summary": "「白川町議会基本条例の一部を改正する条例について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「白川町議会基本条例の一部を改正する条例について」は、令和8年第2回白川町議会定例会（6月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-extra1-01",
+      "level": "normal",
+      "summary": "「財産の取得について（公共交通バス1台）」は、令和8年第1回白川町議会臨時会の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「財産の取得について（公共交通バス1台）」は、令和8年第1回白川町議会臨時会の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-01",
+      "level": "normal",
+      "summary": "「白川町特定乳児等通園支援事業の運営基準を定める条例の制定について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「白川町特定乳児等通園支援事業の運営基準を定める条例の制定について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-02",
+      "level": "normal",
+      "summary": "「白川町コミュニティバス条例の一部を改正する条例について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「白川町コミュニティバス条例の一部を改正する条例について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-03",
+      "level": "normal",
+      "summary": "「白川町簡易水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「白川町簡易水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-04",
+      "level": "normal",
+      "summary": "「白川町簡易水道分担金徴収条例及び料金に関する条例等の一部を改正する条例について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「白川町簡易水道分担金徴収条例及び料金に関する条例等の一部を改正する条例について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-05",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（飛騨川流域簡易水道鷲原地内配水管布設替工事）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「工事請負契約の締結について（飛騨川流域簡易水道鷲原地内配水管布設替工事）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-06",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（赤川簡易水道日向配水池施設改良工事）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「工事請負契約の締結について（赤川簡易水道日向配水池施設改良工事）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-07",
+      "level": "normal",
+      "summary": "「財産の取得について（自家用有償旅客運送自動車）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「財産の取得について（自家用有償旅客運送自動車）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-08",
+      "level": "normal",
+      "summary": "「財産の取得について（施設一体型小中学校用什器）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「財産の取得について（施設一体型小中学校用什器）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-09",
+      "level": "normal",
+      "summary": "「町有林のFSC認証林への追加について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「町有林のFSC認証林への追加について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-10",
+      "level": "normal",
+      "summary": "「令和8年度白川町一般会計補正予算（第2号）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度白川町一般会計補正予算（第2号）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-11",
+      "level": "normal",
+      "summary": "「令和8年度白川町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度白川町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-12",
+      "level": "normal",
+      "summary": "「令和8年度白川町介護保険特別会計補正予算（第1号）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度白川町介護保険特別会計補正予算（第1号）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案可決」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-13",
+      "level": "normal",
+      "summary": "「令和7年度白川町一般会計決算の認定について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案認定」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度白川町一般会計決算の認定について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案認定」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-14",
+      "level": "normal",
+      "summary": "「令和7年度白川町特別会計決算の認定について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案認定」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度白川町特別会計決算の認定について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案認定」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-15",
+      "level": "normal",
+      "summary": "「令和7年度白川町簡易水道事業会計決算の認定について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案認定」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度白川町簡易水道事業会計決算の認定について」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案認定」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-16",
+      "level": "normal",
+      "summary": "「副町長の選任について（安江章氏）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案同意」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「副町長の選任について（安江章氏）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案同意」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "bill_id": "shirakawa-r8-september-17",
+      "level": "normal",
+      "summary": "「教育委員会委員の任命について（高木守氏）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案同意」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "body": "「教育委員会委員の任命について（高木守氏）」は、令和8年第3回白川町議会定例会（9月定例会）の公式資料（しらかわ議会だより）に掲載されています。結果は「原案同意」です。公式資料（白川町公式ホームページ）に基づきます。議案番号は議会だよりに掲載がなく転記待ちです。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "野尻悟",
+      "faction": null,
+      "topics": [
+        "茶業におけるスマート農業・乗用肥料散布機の導入について",
+        "学校部活動の地域移行について"
+      ],
+      "answer_summary": "乗用肥料散布機は作業時間の短縮と省力化に有効で、生産者負担や利用料の適正化、国の補助事業活用を検討すると答えました。部活動の地域移行では指導者謝金や教員の負担軽減、子どもたちの活動機会の確保が課題とされました（議会だよりNo.221）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "三戸勝徳",
+      "faction": null,
+      "topics": [
+        "熱中症対策と児童生徒の通学の安全について",
+        "移住・関係人口の創出について"
+      ],
+      "answer_summary": "暑さ指数に応じた対応や保護者送迎、学校統合を見据えた通学手段の確保が議論されました。移住・関係人口については、地域と関わる仕組みづくりや情報発信を進めると答えました（議会だよりNo.221）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "杉山哉史",
+      "faction": null,
+      "topics": [
+        "中小企業・小規模事業者支援について"
+      ],
+      "answer_summary": "新たに創設された事業者支援制度の周知や申請手続き、商工会と連携した経営支援、事業承継への対応について答えました（議会だよりNo.221）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "梅田みつよ",
+      "faction": null,
+      "topics": [
+        "職員の働き方・残業時間について",
+        "新庁舎の窓口開庁時間について"
+      ],
+      "answer_summary": "職員1人当たりの残業時間や部署による偏り、勤怠管理や窓口時間の見直しについて、県内自治体の事例も踏まえて検討すると答えました（議会だよりNo.221）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "伊佐治優",
+      "faction": null,
+      "topics": [
+        "防災気象情報の新体系と町の防災体制について"
+      ],
+      "answer_summary": "令和8年5月29日から運用される新しい防災気象情報への対応や、LINE等を活用した情報発信、防災訓練の実施について答えました（議会だよりNo.221）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/221.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "藤井宏之",
+      "faction": null,
+      "topics": [
+        "町長2期目の町政運営と「にぎやかな過疎」について",
+        "公共交通の維持について",
+        "防災・減災対策について"
+      ],
+      "answer_summary": "人口減少を止めるのではなく関係人口の創出などで「にぎやかな過疎」を目指す考えや、自家用有償旅客運送など地域公共交通の維持、道路改良など防災・減災の取り組みについて答えました（議会だよりNo.222）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "梅田みつよ",
+      "faction": null,
+      "topics": [
+        "白川橋のネーミング公募と活用について"
+      ],
+      "answer_summary": "完成から百年を迎える白川橋について、住民発案のネーミング公募やライトアップ、観光振興・郷土愛の醸成への活用を検討すると答えました（議会だよりNo.222）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "杉山哉史",
+      "faction": null,
+      "topics": [
+        "町内産米の販売戦略と学校給食への活用について",
+        "中小企業・小規模事業者支援の継続について"
+      ],
+      "answer_summary": "米価の乱高下の中で営農組合等と連携した町内産米の安定供給や学校給食への導入、事業者支援制度の継続・周知について答えました（議会だよりNo.222）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "野尻悟",
+      "faction": null,
+      "topics": [
+        "施設一体型小中学校と図書館機能・美濃白川楽集館の活用について"
+      ],
+      "answer_summary": "新校舎への中央図書館機能の集約や図書スペースの開放、学校教育と社会教育を融合した地域コミュニティの拠点づくりについて答えました（議会だよりNo.222）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf",
+      "sort_order": 4
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "伊佐治優",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/880/r7_teireikai3_1.pdf"
+    },
+    {
+      "seat_number": 2,
+      "name": "野尻悟",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/880/r7_teireikai3_1.pdf"
+    },
+    {
+      "seat_number": 3,
+      "name": "杉山哉史",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "seat_number": 4,
+      "name": "三戸勝徳",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/003/239/222.pdf"
+    },
+    {
+      "seat_number": 5,
+      "name": "佐伯好典",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/880/r7_teireikai3_1.pdf"
+    },
+    {
+      "seat_number": 6,
+      "name": "梅田みつよ",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/880/r7_teireikai3_1.pdf"
+    },
+    {
+      "seat_number": 7,
+      "name": "藤井宏之",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/880/r7_teireikai3_1.pdf"
+    },
+    {
+      "seat_number": 8,
+      "name": "田口守也",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/880/r7_teireikai3_1.pdf"
+    }
+  ]
 }
