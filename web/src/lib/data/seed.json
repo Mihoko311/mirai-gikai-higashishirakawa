@@ -1,59 +1,48 @@
 {
   "sessions": [
     {
-      "id": "r8-april-extra",
-      "name": "令和8年第1回笠松町議会臨時会",
+      "id": "r8-may-extra",
+      "name": "令和8年第2回養老町議会臨時会（5月）",
       "kind": "臨時会",
-      "starts_on": "2026-04-03",
-      "ends_on": "2026-04-03",
+      "starts_on": "2026-05-13",
+      "ends_on": "2026-05-13",
       "status": "held",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026041100019/file_contents/8page.pdf",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "sort_order": 1,
-      "summary": "令和8年度の流れ：4月臨時会で正副議長選挙等を行い、6月定例会、7月臨時会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。4月3日の臨時会では議長に川島功士議員、副議長に竹中光重議員が選出され、常任委員会・議会運営委員会の委員選任、監査委員の選任同意などが行われました。収録した選挙2件・議案3件は広報かさまつ令和8年5月号で「すべて可決」とされています。議員別賛否は公式資料で確認できていません。"
+      "summary": "令和8年度の流れ：5月臨時会（正副議長選挙・委員会構成）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。5月13日の1日間開催。報告4件・承認2件・同意2件・許可2件・選挙2件・選任5件の計17件を収録しました。議長・副議長の辞職許可と選挙が行われ、野村永一議員が議長、西脇康議員が副議長に当選しました。議員別賛否は公式サイトで公表されていません（正副議長選挙の得票数は会議録に記載）。"
     },
     {
       "id": "r8-june",
-      "name": "令和8年第2回笠松町議会定例会（6月定例会）",
+      "name": "令和8年第2回養老町議会定例会（6月）",
       "kind": "定例会",
-      "starts_on": "2026-06-09",
-      "ends_on": "2026-06-17",
+      "starts_on": "2026-06-03",
+      "ends_on": "2026-06-18",
       "status": "held",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "sort_order": 2,
-      "summary": "6月9日開会、6月17日閉会。広報かさまつ令和8年8月号の議決結果に掲載された第28号から第40号までの13件を収録し、すべて可決とされています。一般質問の質問者・項目・答弁は公式会議録を特定できていないため未収録です。議員別賛否は公式資料で確認できていません。"
-    },
-    {
-      "id": "r8-july-extra",
-      "name": "令和8年第2回笠松町議会臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-07-22",
-      "ends_on": "2026-07-22",
-      "status": "held",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026080700010/file_contents/15page.pdf",
-      "sort_order": 3,
-      "summary": "7月22日開会、同日閉会。広報かさまつ令和8年9月号の議決結果に掲載された第41号から第46号までの6件を収録し、すべて可決とされています。議員別賛否は公式資料で確認できていません。"
+      "summary": "6月3日から18日まで16日間開催。報告1件・議案8件・同意19件（農業委員会委員の任命同意）の計28件を収録し、いずれも報告・可決・同意となりました。一般質問は6月17日に6人が行いました。会議録は公表されていますが、答弁要旨の転記は未了のため通告段階として掲載しています。議員別賛否は公式サイトで公表されていません。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第3回笠松町議会定例会（9月定例会）",
+      "name": "令和8年第3回養老町議会定例会（9月）",
       "kind": "定例会",
-      "starts_on": "2026-09-07",
-      "ends_on": "2026-09-16",
+      "starts_on": "2026-09-03",
+      "ends_on": "2026-09-17",
       "status": "held",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "sort_order": 4,
-      "summary": "9月7日開会、9月16日閉会。広報かさまつ令和8年11月号の議決結果に掲載された第47号から第64号までの18件（令和7年度決算認定6件を含む）を収録し、すべて可決とされています。一般質問は9月14日に5人が行い、答弁要旨は公式会議録（第2号）に基づきます。議員別賛否は公式資料で確認できていません。"
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "sort_order": 3,
+      "summary": "9月3日から17日まで15日間開催。報告1件・認定10件（令和7年度決算）・選任1件・議案12件・同意5件・発議1件の計30件を会議録に基づき収録しました。一般質問は9月16日に行われ会議録も公表されていますが、質問者・質問事項の転記が未了のため、一般質問カードは未収録です。議員別賛否は公式サイトで公表されていません。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第4回笠松町議会定例会（12月定例会）",
+      "name": "令和8年第4回養老町議会定例会（12月）",
       "kind": "定例会",
-      "starts_on": "2026-12-07",
+      "starts_on": null,
       "ends_on": null,
       "status": "held",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
-      "sort_order": 5,
-      "summary": "12月7日付の公式議案書に掲載された第4号選挙と第65号から第85号までの議案21件、計22件を収録しています。閉会日・議決結果・一般質問は2026年12月28日時点で公式資料で確認できていないため、各件の結果は「結果は公式サイトで未公表」とし、一般質問は未収録です。議員別賛否は公式資料で確認できていません。"
+      "source_url": "https://www.town.yoro.gifu.jp/",
+      "sort_order": 4,
+      "summary": "12月に開催されましたが、2026年12月28日時点で公式サイトの会議結果・会議録・一般質問通告者一覧を確認できていないため、会期日程・議案・一般質問は未収録です。公式資料の公表後に収録します。"
     },
     {
       "id": "r9-march",
@@ -62,1303 +51,1521 @@
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2013032600245/",
-      "sort_order": 6,
-      "summary": "開催予定です。日程・議案・質問者は公式資料で確認できていません。"
+      "source_url": "https://www.town.yoro.gifu.jp/",
+      "sort_order": 5,
+      "summary": "開催予定です。日程・議案・質問者は2026年12月28日時点で公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "kasamatsu-r8-april-extra-01",
-      "session_id": "r8-april-extra",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "笠松町議会議長選挙",
-      "result": "川島功士議員を選出",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026041100019/file_contents/8page.pdf",
+      "id": "yoro-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "債権放棄の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kasamatsu-r8-april-extra-02",
-      "session_id": "r8-april-extra",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "笠松町議会副議長選挙",
-      "result": "竹中光重議員を選出",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026041100019/file_contents/8page.pdf",
+      "id": "yoro-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "令和7年度養老町上水道事業会計予算繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "kasamatsu-r8-april-extra-03",
-      "session_id": "r8-april-extra",
-      "number_label": "第25号",
-      "kind": "議案",
-      "title": "令和8年度笠松町一般会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026041100019/file_contents/8page.pdf",
+      "id": "yoro-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "専決処分の報告について（養老町営住宅の管理に関する訴えの提起）",
+      "result": "報告",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "kasamatsu-r8-april-extra-04",
-      "session_id": "r8-april-extra",
-      "number_label": "第26号",
-      "kind": "議案",
-      "title": "笠松町議会副議長辞職許可",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026041100019/file_contents/8page.pdf",
+      "id": "yoro-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "専決処分の報告について（養老町営住宅の管理に関する訴えの提起）",
+      "result": "報告",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "kasamatsu-r8-april-extra-05",
-      "session_id": "r8-april-extra",
-      "number_label": "第27号",
-      "kind": "議案",
-      "title": "監査委員の選任同意",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026041100019/file_contents/8page.pdf",
+      "id": "yoro-r8-may-extra-05",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "専決処分の報告並びにその承認について（養老町税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "kasamatsu-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "第28号",
-      "kind": "議案",
-      "title": "笠松町税条例の一部を改正する条例の専決処分の承認",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kasamatsu-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "第29号",
-      "kind": "議案",
-      "title": "笠松町国民健康保険税条例の一部を改正する条例の専決処分の承認",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kasamatsu-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "第30号",
-      "kind": "議案",
-      "title": "令和8年度笠松町一般会計補正予算（専決第1号）の専決処分の承認",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kasamatsu-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "第31号",
-      "kind": "議案",
-      "title": "令和8年度笠松町一般会計補正予算（専決第2号）の専決処分の承認",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kasamatsu-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "第32号",
-      "kind": "議案",
-      "title": "笠松町固定資産評価審査委員会委員の選任同意",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kasamatsu-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "第33号",
-      "kind": "議案",
-      "title": "羽島郡二町教育委員会委員の任命同意",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
+      "id": "yoro-r8-may-extra-06",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分の報告並びにその承認について（養老町国民健康保険税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "kasamatsu-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "第34号",
-      "kind": "議案",
-      "title": "笠松町農業委員会委員の任命同意",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
+      "id": "yoro-r8-may-extra-07",
+      "session_id": "r8-may-extra",
+      "number_label": "同意第1号",
+      "kind": "同意",
+      "title": "固定資産評価員の選任同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "kasamatsu-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "第35号",
-      "kind": "議案",
-      "title": "笠松町中小企業・小規模企業振興基本条例",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
+      "id": "yoro-r8-may-extra-08",
+      "session_id": "r8-may-extra",
+      "number_label": "選任第1号",
+      "kind": "選任",
+      "title": "常任委員会委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "kasamatsu-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "第36号",
-      "kind": "議案",
-      "title": "笠松町印鑑条例の一部を改正する条例",
+      "id": "yoro-r8-may-extra-09",
+      "session_id": "r8-may-extra",
+      "number_label": "選任第2号",
+      "kind": "選任",
+      "title": "議会運営委員会委員の選任について",
       "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "kasamatsu-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "第37号",
-      "kind": "議案",
-      "title": "令和8年度笠松町一般会計補正予算（第2号）",
+      "id": "yoro-r8-may-extra-10",
+      "session_id": "r8-may-extra",
+      "number_label": "選任第3号",
+      "kind": "選任",
+      "title": "予算特別委員会委員の選任について",
       "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "kasamatsu-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "第38号",
-      "kind": "議案",
-      "title": "令和8年度笠松町国民健康保険特別会計補正予算（第1号）",
+      "id": "yoro-r8-may-extra-11",
+      "session_id": "r8-may-extra",
+      "number_label": "選任第4号",
+      "kind": "選任",
+      "title": "議会改革特別委員会委員の選任について",
       "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "kasamatsu-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "第39号",
-      "kind": "議案",
-      "title": "令和8年度笠松町後期高齢者医療特別会計補正予算（第1号）",
+      "id": "yoro-r8-may-extra-12",
+      "session_id": "r8-may-extra",
+      "number_label": "選任第5号",
+      "kind": "選任",
+      "title": "議会だより編集特別委員会委員の選任について",
       "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "kasamatsu-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "第40号",
-      "kind": "議案",
-      "title": "令和8年度笠松町下水道事業会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf",
+      "id": "yoro-r8-may-extra-13",
+      "session_id": "r8-may-extra",
+      "number_label": "同意第2号",
+      "kind": "同意",
+      "title": "監査委員の選任同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "kasamatsu-r8-july-extra-01",
-      "session_id": "r8-july-extra",
-      "number_label": "第41号",
-      "kind": "議案",
-      "title": "松枝小学校トイレ改修工事（東舎）請負契約の締結",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026080700010/file_contents/15page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kasamatsu-r8-july-extra-02",
-      "session_id": "r8-july-extra",
-      "number_label": "第42号",
-      "kind": "議案",
-      "title": "松枝小学校ロッカー・掃除用具入れの売買契約の締結",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026080700010/file_contents/15page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kasamatsu-r8-july-extra-03",
-      "session_id": "r8-july-extra",
-      "number_label": "第43号",
-      "kind": "議案",
-      "title": "令和8年度笠松町一般会計補正予算（第3号）",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026080700010/file_contents/15page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kasamatsu-r8-july-extra-04",
-      "session_id": "r8-july-extra",
-      "number_label": "第44号",
-      "kind": "議案",
-      "title": "令和8年度笠松町国民健康保険会計補正予算（第2号）",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026080700010/file_contents/15page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kasamatsu-r8-july-extra-05",
-      "session_id": "r8-july-extra",
-      "number_label": "第45号",
-      "kind": "議案",
-      "title": "令和8年度笠松町介護保険特別会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026080700010/file_contents/15page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kasamatsu-r8-july-extra-06",
-      "session_id": "r8-july-extra",
-      "number_label": "第46号",
-      "kind": "議案",
-      "title": "令和8年度笠松町水道事業会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026080700010/file_contents/15page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "kasamatsu-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "第47号",
-      "kind": "議案",
-      "title": "令和8年度笠松町一般会計補正予算（専決第3号）の専決処分の承認",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kasamatsu-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "第48号",
-      "kind": "議案",
-      "title": "令和8年度笠松町一般会計補正予算（専決第4号）の専決処分の承認",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kasamatsu-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "第49号",
-      "kind": "議案",
-      "title": "笠松町監査委員条例の一部を改正する条例",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kasamatsu-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "第50号",
-      "kind": "議案",
-      "title": "笠松町公共施設巡回町民バス設置条例の一部を改正する条例",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kasamatsu-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "第51号",
-      "kind": "議案",
-      "title": "笠松町税条例の一部を改正する条例",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kasamatsu-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "第52号",
-      "kind": "議案",
-      "title": "笠松町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "kasamatsu-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "第53号",
-      "kind": "議案",
-      "title": "総合交流センター空調設備改修工事請負契約の締結",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "kasamatsu-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "第54号",
-      "kind": "議案",
-      "title": "町道の路線廃止",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "kasamatsu-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "第55号",
-      "kind": "議案",
-      "title": "令和8年度笠松町一般会計補正予算（第4号）",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "kasamatsu-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "第56号",
-      "kind": "議案",
-      "title": "令和8年度笠松町国民健康保険特別会計補正予算（第3号）",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "kasamatsu-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "第57号",
-      "kind": "議案",
-      "title": "令和8年度笠松町後期高齢者医療特別会計補正予算（第2号）",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "kasamatsu-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "第58号",
-      "kind": "議案",
-      "title": "令和8年度笠松町介護保険特別会計補正予算（第2号）",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "kasamatsu-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "第59号",
-      "kind": "議案",
-      "title": "令和7年度笠松町一般会計歳入歳出決算認定",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "kasamatsu-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "第60号",
-      "kind": "議案",
-      "title": "令和7年度笠松町国民健康保険特別会計歳入歳出決算認定",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
+      "id": "yoro-r8-may-extra-14",
+      "session_id": "r8-may-extra",
+      "number_label": "許可第1号",
+      "kind": "許可",
+      "title": "議長の辞職許可について",
+      "result": "許可",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "kasamatsu-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "第61号",
-      "kind": "議案",
-      "title": "令和7年度笠松町後期高齢者医療特別会計歳入歳出決算認定",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
+      "id": "yoro-r8-may-extra-15",
+      "session_id": "r8-may-extra",
+      "number_label": "選挙第1号",
+      "kind": "選挙",
+      "title": "議長選挙について",
+      "result": "選挙",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "kasamatsu-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "第62号",
-      "kind": "議案",
-      "title": "令和7年度笠松町介護保険特別会計歳入歳出決算認定",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
+      "id": "yoro-r8-may-extra-16",
+      "session_id": "r8-may-extra",
+      "number_label": "許可第2号",
+      "kind": "許可",
+      "title": "副議長の辞職許可について",
+      "result": "許可",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "kasamatsu-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "第63号",
-      "kind": "議案",
-      "title": "令和7年度笠松町水道事業会計剰余金の処分及び決算認定",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
+      "id": "yoro-r8-may-extra-17",
+      "session_id": "r8-may-extra",
+      "number_label": "選挙第2号",
+      "kind": "選挙",
+      "title": "副議長選挙について",
+      "result": "選挙",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "kasamatsu-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "第64号",
-      "kind": "議案",
-      "title": "令和7年度笠松町下水道事業会計決算認定",
-      "result": "可決",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "kasamatsu-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "第4号選挙",
-      "kind": "選挙",
-      "title": "岐阜県後期高齢者医療広域連合議会議員選挙について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "令和7年度養老町一般会計予算繰越明許費繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kasamatsu-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "第65号議案",
+      "id": "yoro-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議案第28号",
       "kind": "議案",
-      "title": "令和8年度笠松町一般会計補正予算（専決第5号）の専決処分の承認について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "title": "養老町印鑑条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "kasamatsu-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "第66号議案",
+      "id": "yoro-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議案第29号",
       "kind": "議案",
-      "title": "笠松町松枝みなみ会館の設置及び管理に関する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "title": "養老町消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "kasamatsu-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "第67号議案",
+      "id": "yoro-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議案第30号",
       "kind": "議案",
-      "title": "笠松町役場支所設置条例を廃止する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "title": "養老町企業立地促進条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "kasamatsu-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "第68号議案",
-      "kind": "議案",
-      "title": "笠松町公共施設の共通使用手続に関する条例を廃止する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "同意第3号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "kasamatsu-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "第69号議案",
-      "kind": "議案",
-      "title": "公共施設の使用料見直しに伴う関係条例の整備に関する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "kasamatsu-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "第70号議案",
-      "kind": "議案",
-      "title": "笠松町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "同意第5号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "kasamatsu-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "第71号議案",
-      "kind": "議案",
-      "title": "笠松町常勤の特別職職員の給与に関する条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "同意第6号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "kasamatsu-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "第72号議案",
-      "kind": "議案",
-      "title": "笠松町職員の給与に関する条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "同意第7号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "kasamatsu-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "第73号議案",
-      "kind": "議案",
-      "title": "笠松町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "同意第8号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "kasamatsu-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "第74号議案",
-      "kind": "議案",
-      "title": "笠松町福祉医療費の助成に関する条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "同意第9号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "kasamatsu-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "第75号議案",
-      "kind": "議案",
-      "title": "笠松町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "同意第10号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "kasamatsu-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "第76号議案",
-      "kind": "議案",
-      "title": "笠松町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "同意第11号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "kasamatsu-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "第77号議案",
-      "kind": "議案",
-      "title": "笠松町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "同意第12号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "kasamatsu-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "第78号議案",
-      "kind": "議案",
-      "title": "笠松町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "同意第13号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "kasamatsu-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "第79号議案",
-      "kind": "議案",
-      "title": "令和8年度笠松町一般会計補正予算（第5号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "同意第14号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "kasamatsu-r8-december-17",
-      "session_id": "r8-december",
-      "number_label": "第80号議案",
-      "kind": "議案",
-      "title": "令和8年度笠松町一般会計補正予算（第6号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "同意第15号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "kasamatsu-r8-december-18",
-      "session_id": "r8-december",
-      "number_label": "第81号議案",
-      "kind": "議案",
-      "title": "令和8年度笠松町国民健康保険特別会計補正予算（第4号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "同意第16号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "kasamatsu-r8-december-19",
-      "session_id": "r8-december",
-      "number_label": "第82号議案",
-      "kind": "議案",
-      "title": "令和8年度笠松町国民健康保険特別会計補正予算（第5号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "同意第17号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "kasamatsu-r8-december-20",
-      "session_id": "r8-december",
-      "number_label": "第83号議案",
-      "kind": "議案",
-      "title": "令和8年度笠松町介護保険特別会計補正予算（第3号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "同意第18号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "kasamatsu-r8-december-21",
-      "session_id": "r8-december",
-      "number_label": "第84号議案",
-      "kind": "議案",
-      "title": "令和8年度笠松町介護保険特別会計補正予算（第4号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "同意第19号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "kasamatsu-r8-december-22",
-      "session_id": "r8-december",
-      "number_label": "第85号議案",
-      "kind": "議案",
-      "title": "令和8年度笠松町下水道事業会計補正予算（第2号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf",
+      "id": "yoro-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "同意第20号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
       "source_is_pdf": true,
       "sort_order": 22
+    },
+    {
+      "id": "yoro-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "同意第21号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "yoro-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "財産（常備消防関係車両等（救助工作車））の取得について",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "yoro-r8-june-25",
+      "session_id": "r8-june",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "令和8年度養老町立食肉事業センター特別会計の繰入れの変更について",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "yoro-r8-june-26",
+      "session_id": "r8-june",
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "令和8年度養老町一般会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "yoro-r8-june-27",
+      "session_id": "r8-june",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "令和8年度養老町立食肉事業センター特別会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "yoro-r8-june-28",
+      "session_id": "r8-june",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "令和8年度養老町下水道事業会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "yoro-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償の額の決定）",
+      "result": "報告",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80903kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "yoro-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度養老町一般会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "yoro-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度養老町国民健康保険特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "yoro-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度養老町簡易水道特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "yoro-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度養老町立食肉事業センター特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "yoro-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度養老町住宅新築資金等貸付特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "yoro-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度養老町介護保険事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "yoro-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度養老町介護サービス事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "yoro-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "認定第8号",
+      "kind": "認定",
+      "title": "令和7年度養老町後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "yoro-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "認定第9号",
+      "kind": "認定",
+      "title": "令和7年度養老町上水道事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "yoro-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "認定第10号",
+      "kind": "認定",
+      "title": "令和7年度養老町下水道事業会計剰余金の処分及び決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "yoro-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "選任第6号",
+      "kind": "選任",
+      "title": "決算特別委員会委員の選任について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80903kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "yoro-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "養老町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "yoro-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "養老町非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "yoro-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "養老町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "yoro-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "養老町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "yoro-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "養老町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "yoro-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "養老町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "yoro-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "同意第22号",
+      "kind": "同意",
+      "title": "養老町教育委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "yoro-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "同意第23号",
+      "kind": "同意",
+      "title": "養老町農業委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "yoro-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "同意第24号",
+      "kind": "同意",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "yoro-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "同意第25号",
+      "kind": "同意",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "yoro-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "同意第26号",
+      "kind": "同意",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "同意",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "yoro-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "令和8年度養老町立食肉事業センター特別会計の繰入れの変更について",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "yoro-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "令和8年度養老町一般会計補正予算（第2号）",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "yoro-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "令和8年度養老町国民健康保険特別会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "yoro-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "令和8年度養老町立食肉事業センター特別会計補正予算（第2号）",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "yoro-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "令和8年度養老町介護保険事業特別会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "yoro-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "令和8年度養老町後期高齢者医療特別会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "yoro-r8-september-30",
+      "session_id": "r8-september",
+      "number_label": "発議第1号",
+      "kind": "発議",
+      "title": "養老町議会議員政治倫理条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "kasamatsu-r8-april-extra-01",
+      "bill_id": "yoro-r8-may-extra-01",
       "level": "normal",
-      "summary": "「笠松町議会議長選挙」は、令和8年第1回笠松町議会臨時会の公式資料に選挙として掲載されています。結果は「川島功士議員を選出」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町議会議長選挙」は、令和8年第1回笠松町議会臨時会の公式資料に選挙として掲載されています。結果は「川島功士議員を選出」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026041100019/file_contents/8page.pdf"
+      "summary": "「債権放棄の報告について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に報告第2号として掲載されています。結果は「報告」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「債権放棄の報告について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に報告第2号として掲載されています。結果は「報告」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-april-extra-02",
+      "bill_id": "yoro-r8-may-extra-02",
       "level": "normal",
-      "summary": "「笠松町議会副議長選挙」は、令和8年第1回笠松町議会臨時会の公式資料に選挙として掲載されています。結果は「竹中光重議員を選出」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町議会副議長選挙」は、令和8年第1回笠松町議会臨時会の公式資料に選挙として掲載されています。結果は「竹中光重議員を選出」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026041100019/file_contents/8page.pdf"
+      "summary": "「令和7年度養老町上水道事業会計予算繰越計算書の報告について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に報告第3号として掲載されています。結果は「報告」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度養老町上水道事業会計予算繰越計算書の報告について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に報告第3号として掲載されています。結果は「報告」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-april-extra-03",
+      "bill_id": "yoro-r8-may-extra-03",
       "level": "normal",
-      "summary": "「令和8年度笠松町一般会計補正予算（第1号）」は、令和8年第1回笠松町議会臨時会の公式資料に第25号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町一般会計補正予算（第1号）」は、令和8年第1回笠松町議会臨時会の公式資料に第25号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026041100019/file_contents/8page.pdf"
+      "summary": "「専決処分の報告について（養老町営住宅の管理に関する訴えの提起）」は、令和8年第2回養老町議会臨時会（5月）の公式資料に報告第4号として掲載されています。結果は「報告」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分の報告について（養老町営住宅の管理に関する訴えの提起）」は、令和8年第2回養老町議会臨時会（5月）の公式資料に報告第4号として掲載されています。結果は「報告」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-april-extra-04",
+      "bill_id": "yoro-r8-may-extra-04",
       "level": "normal",
-      "summary": "「笠松町議会副議長辞職許可」は、令和8年第1回笠松町議会臨時会の公式資料に第26号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町議会副議長辞職許可」は、令和8年第1回笠松町議会臨時会の公式資料に第26号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026041100019/file_contents/8page.pdf"
+      "summary": "「専決処分の報告について（養老町営住宅の管理に関する訴えの提起）」は、令和8年第2回養老町議会臨時会（5月）の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分の報告について（養老町営住宅の管理に関する訴えの提起）」は、令和8年第2回養老町議会臨時会（5月）の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-april-extra-05",
+      "bill_id": "yoro-r8-may-extra-05",
       "level": "normal",
-      "summary": "「監査委員の選任同意」は、令和8年第1回笠松町議会臨時会の公式資料に第27号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「監査委員の選任同意」は、令和8年第1回笠松町議会臨時会の公式資料に第27号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026041100019/file_contents/8page.pdf"
+      "summary": "「専決処分の報告並びにその承認について（養老町税条例の一部を改正する条例）」は、令和8年第2回養老町議会臨時会（5月）の公式資料に承認第2号として掲載されています。結果は「承認」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分の報告並びにその承認について（養老町税条例の一部を改正する条例）」は、令和8年第2回養老町議会臨時会（5月）の公式資料に承認第2号として掲載されています。結果は「承認」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-june-01",
+      "bill_id": "yoro-r8-may-extra-06",
       "level": "normal",
-      "summary": "「笠松町税条例の一部を改正する条例の専決処分の承認」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第28号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町税条例の一部を改正する条例の専決処分の承認」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第28号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf"
+      "summary": "「専決処分の報告並びにその承認について（養老町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回養老町議会臨時会（5月）の公式資料に承認第3号として掲載されています。結果は「承認」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分の報告並びにその承認について（養老町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回養老町議会臨時会（5月）の公式資料に承認第3号として掲載されています。結果は「承認」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-june-02",
+      "bill_id": "yoro-r8-may-extra-07",
       "level": "normal",
-      "summary": "「笠松町国民健康保険税条例の一部を改正する条例の専決処分の承認」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第29号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町国民健康保険税条例の一部を改正する条例の専決処分の承認」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第29号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf"
+      "summary": "「固定資産評価員の選任同意について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に同意第1号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「固定資産評価員の選任同意について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に同意第1号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-june-03",
+      "bill_id": "yoro-r8-may-extra-08",
       "level": "normal",
-      "summary": "「令和8年度笠松町一般会計補正予算（専決第1号）の専決処分の承認」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第30号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町一般会計補正予算（専決第1号）の専決処分の承認」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第30号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf"
+      "summary": "「常任委員会委員の選任について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選任第1号として掲載されています。結果は「選任」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「常任委員会委員の選任について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選任第1号として掲載されています。結果は「選任」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-june-04",
+      "bill_id": "yoro-r8-may-extra-09",
       "level": "normal",
-      "summary": "「令和8年度笠松町一般会計補正予算（専決第2号）の専決処分の承認」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第31号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町一般会計補正予算（専決第2号）の専決処分の承認」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第31号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf"
+      "summary": "「議会運営委員会委員の選任について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選任第2号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「議会運営委員会委員の選任について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選任第2号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-june-05",
+      "bill_id": "yoro-r8-may-extra-10",
       "level": "normal",
-      "summary": "「笠松町固定資産評価審査委員会委員の選任同意」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第32号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町固定資産評価審査委員会委員の選任同意」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第32号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf"
+      "summary": "「予算特別委員会委員の選任について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選任第3号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「予算特別委員会委員の選任について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選任第3号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-june-06",
+      "bill_id": "yoro-r8-may-extra-11",
       "level": "normal",
-      "summary": "「羽島郡二町教育委員会委員の任命同意」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第33号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「羽島郡二町教育委員会委員の任命同意」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第33号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf"
+      "summary": "「議会改革特別委員会委員の選任について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選任第4号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「議会改革特別委員会委員の選任について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選任第4号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-june-07",
+      "bill_id": "yoro-r8-may-extra-12",
       "level": "normal",
-      "summary": "「笠松町農業委員会委員の任命同意」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第34号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町農業委員会委員の任命同意」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第34号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf"
+      "summary": "「議会だより編集特別委員会委員の選任について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選任第5号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「議会だより編集特別委員会委員の選任について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選任第5号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-june-08",
+      "bill_id": "yoro-r8-may-extra-13",
       "level": "normal",
-      "summary": "「笠松町中小企業・小規模企業振興基本条例」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第35号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町中小企業・小規模企業振興基本条例」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第35号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf"
+      "summary": "「監査委員の選任同意について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に同意第2号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「監査委員の選任同意について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に同意第2号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-june-09",
+      "bill_id": "yoro-r8-may-extra-14",
       "level": "normal",
-      "summary": "「笠松町印鑑条例の一部を改正する条例」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第36号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町印鑑条例の一部を改正する条例」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第36号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf"
+      "summary": "「議長の辞職許可について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に許可第1号として掲載されています。結果は「許可」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「議長の辞職許可について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に許可第1号として掲載されています。結果は「許可」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-june-10",
+      "bill_id": "yoro-r8-may-extra-15",
       "level": "normal",
-      "summary": "「令和8年度笠松町一般会計補正予算（第2号）」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第37号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町一般会計補正予算（第2号）」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第37号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf"
+      "summary": "「議長選挙について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選挙第1号として掲載されています。結果は「選挙」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「議長選挙について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選挙第1号として掲載されています。結果は「選挙」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-june-11",
+      "bill_id": "yoro-r8-may-extra-16",
       "level": "normal",
-      "summary": "「令和8年度笠松町国民健康保険特別会計補正予算（第1号）」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第38号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町国民健康保険特別会計補正予算（第1号）」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第38号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf"
+      "summary": "「副議長の辞職許可について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に許可第2号として掲載されています。結果は「許可」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「副議長の辞職許可について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に許可第2号として掲載されています。結果は「許可」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-june-12",
+      "bill_id": "yoro-r8-may-extra-17",
       "level": "normal",
-      "summary": "「令和8年度笠松町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第39号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第39号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf"
+      "summary": "「副議長選挙について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選挙第2号として掲載されています。結果は「選挙」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「副議長選挙について」は、令和8年第2回養老町議会臨時会（5月）の公式資料に選挙第2号として掲載されています。結果は「選挙」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-june-13",
+      "bill_id": "yoro-r8-june-01",
       "level": "normal",
-      "summary": "「令和8年度笠松町下水道事業会計補正予算（第1号）」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第40号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町下水道事業会計補正予算（第1号）」は、令和8年第2回笠松町議会定例会（6月定例会）の公式資料に第40号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026063000021/file_contents/7page.pdf"
+      "summary": "「令和7年度養老町一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第2回養老町議会定例会（6月）の公式資料に報告第6号として掲載されています。結果は「報告」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度養老町一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第2回養老町議会定例会（6月）の公式資料に報告第6号として掲載されています。結果は「報告」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-july-extra-01",
+      "bill_id": "yoro-r8-june-02",
       "level": "normal",
-      "summary": "「松枝小学校トイレ改修工事（東舎）請負契約の締結」は、令和8年第2回笠松町議会臨時会の公式資料に第41号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「松枝小学校トイレ改修工事（東舎）請負契約の締結」は、令和8年第2回笠松町議会臨時会の公式資料に第41号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026080700010/file_contents/15page.pdf"
+      "summary": "「養老町印鑑条例の一部を改正する条例について」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第28号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町印鑑条例の一部を改正する条例について」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第28号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-july-extra-02",
+      "bill_id": "yoro-r8-june-03",
       "level": "normal",
-      "summary": "「松枝小学校ロッカー・掃除用具入れの売買契約の締結」は、令和8年第2回笠松町議会臨時会の公式資料に第42号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「松枝小学校ロッカー・掃除用具入れの売買契約の締結」は、令和8年第2回笠松町議会臨時会の公式資料に第42号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026080700010/file_contents/15page.pdf"
+      "summary": "「養老町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第29号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第29号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-july-extra-03",
+      "bill_id": "yoro-r8-june-04",
       "level": "normal",
-      "summary": "「令和8年度笠松町一般会計補正予算（第3号）」は、令和8年第2回笠松町議会臨時会の公式資料に第43号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町一般会計補正予算（第3号）」は、令和8年第2回笠松町議会臨時会の公式資料に第43号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026080700010/file_contents/15page.pdf"
+      "summary": "「養老町企業立地促進条例の一部を改正する条例について」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第30号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町企業立地促進条例の一部を改正する条例について」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第30号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-july-extra-04",
+      "bill_id": "yoro-r8-june-05",
       "level": "normal",
-      "summary": "「令和8年度笠松町国民健康保険会計補正予算（第2号）」は、令和8年第2回笠松町議会臨時会の公式資料に第44号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町国民健康保険会計補正予算（第2号）」は、令和8年第2回笠松町議会臨時会の公式資料に第44号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026080700010/file_contents/15page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第3号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第3号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-july-extra-05",
+      "bill_id": "yoro-r8-june-06",
       "level": "normal",
-      "summary": "「令和8年度笠松町介護保険特別会計補正予算（第1号）」は、令和8年第2回笠松町議会臨時会の公式資料に第45号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町介護保険特別会計補正予算（第1号）」は、令和8年第2回笠松町議会臨時会の公式資料に第45号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026080700010/file_contents/15page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第4号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第4号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-july-extra-06",
+      "bill_id": "yoro-r8-june-07",
       "level": "normal",
-      "summary": "「令和8年度笠松町水道事業会計補正予算（第1号）」は、令和8年第2回笠松町議会臨時会の公式資料に第46号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町水道事業会計補正予算（第1号）」は、令和8年第2回笠松町議会臨時会の公式資料に第46号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026080700010/file_contents/15page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第5号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第5号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-01",
+      "bill_id": "yoro-r8-june-08",
       "level": "normal",
-      "summary": "「令和8年度笠松町一般会計補正予算（専決第3号）の専決処分の承認」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第47号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町一般会計補正予算（専決第3号）の専決処分の承認」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第47号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第6号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第6号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-02",
+      "bill_id": "yoro-r8-june-09",
       "level": "normal",
-      "summary": "「令和8年度笠松町一般会計補正予算（専決第4号）の専決処分の承認」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第48号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町一般会計補正予算（専決第4号）の専決処分の承認」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第48号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第7号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第7号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-03",
+      "bill_id": "yoro-r8-june-10",
       "level": "normal",
-      "summary": "「笠松町監査委員条例の一部を改正する条例」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第49号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町監査委員条例の一部を改正する条例」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第49号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第8号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第8号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-04",
+      "bill_id": "yoro-r8-june-11",
       "level": "normal",
-      "summary": "「笠松町公共施設巡回町民バス設置条例の一部を改正する条例」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第50号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町公共施設巡回町民バス設置条例の一部を改正する条例」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第50号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第9号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第9号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-05",
+      "bill_id": "yoro-r8-june-12",
       "level": "normal",
-      "summary": "「笠松町税条例の一部を改正する条例」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第51号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町税条例の一部を改正する条例」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第51号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第10号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第10号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-06",
+      "bill_id": "yoro-r8-june-13",
       "level": "normal",
-      "summary": "「笠松町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第52号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第52号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第11号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第11号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-07",
+      "bill_id": "yoro-r8-june-14",
       "level": "normal",
-      "summary": "「総合交流センター空調設備改修工事請負契約の締結」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第53号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「総合交流センター空調設備改修工事請負契約の締結」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第53号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第12号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第12号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-08",
+      "bill_id": "yoro-r8-june-15",
       "level": "normal",
-      "summary": "「町道の路線廃止」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第54号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「町道の路線廃止」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第54号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第13号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第13号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-09",
+      "bill_id": "yoro-r8-june-16",
       "level": "normal",
-      "summary": "「令和8年度笠松町一般会計補正予算（第4号）」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第55号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町一般会計補正予算（第4号）」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第55号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第14号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第14号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-10",
+      "bill_id": "yoro-r8-june-17",
       "level": "normal",
-      "summary": "「令和8年度笠松町国民健康保険特別会計補正予算（第3号）」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第56号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町国民健康保険特別会計補正予算（第3号）」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第56号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第15号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第15号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-11",
+      "bill_id": "yoro-r8-june-18",
       "level": "normal",
-      "summary": "「令和8年度笠松町後期高齢者医療特別会計補正予算（第2号）」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第57号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町後期高齢者医療特別会計補正予算（第2号）」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第57号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第16号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第16号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-12",
+      "bill_id": "yoro-r8-june-19",
       "level": "normal",
-      "summary": "「令和8年度笠松町介護保険特別会計補正予算（第2号）」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第58号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町介護保険特別会計補正予算（第2号）」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第58号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第17号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第17号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-13",
+      "bill_id": "yoro-r8-june-20",
       "level": "normal",
-      "summary": "「令和7年度笠松町一般会計歳入歳出決算認定」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第59号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和7年度笠松町一般会計歳入歳出決算認定」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第59号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第18号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第18号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-14",
+      "bill_id": "yoro-r8-june-21",
       "level": "normal",
-      "summary": "「令和7年度笠松町国民健康保険特別会計歳入歳出決算認定」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第60号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和7年度笠松町国民健康保険特別会計歳入歳出決算認定」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第60号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第19号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第19号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-15",
+      "bill_id": "yoro-r8-june-22",
       "level": "normal",
-      "summary": "「令和7年度笠松町後期高齢者医療特別会計歳入歳出決算認定」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第61号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和7年度笠松町後期高齢者医療特別会計歳入歳出決算認定」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第61号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第20号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第20号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-16",
+      "bill_id": "yoro-r8-june-23",
       "level": "normal",
-      "summary": "「令和7年度笠松町介護保険特別会計歳入歳出決算認定」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第62号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和7年度笠松町介護保険特別会計歳入歳出決算認定」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第62号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第21号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第2回養老町議会定例会（6月）の公式資料に同意第21号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-17",
+      "bill_id": "yoro-r8-june-24",
       "level": "normal",
-      "summary": "「令和7年度笠松町水道事業会計剰余金の処分及び決算認定」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第63号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和7年度笠松町水道事業会計剰余金の処分及び決算認定」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第63号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「財産（常備消防関係車両等（救助工作車））の取得について」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第31号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「財産（常備消防関係車両等（救助工作車））の取得について」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第31号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-september-18",
+      "bill_id": "yoro-r8-june-25",
       "level": "normal",
-      "summary": "「令和7年度笠松町下水道事業会計決算認定」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第64号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和7年度笠松町下水道事業会計決算認定」は、令和8年第3回笠松町議会定例会（9月定例会）の公式資料に第64号として掲載されています。結果は「可決」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026100800010/file_contents/20page.pdf"
+      "summary": "「令和8年度養老町立食肉事業センター特別会計の繰入れの変更について」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第32号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度養老町立食肉事業センター特別会計の繰入れの変更について」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第32号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-01",
+      "bill_id": "yoro-r8-june-26",
       "level": "normal",
-      "summary": "「岐阜県後期高齢者医療広域連合議会議員選挙について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第4号選挙として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「岐阜県後期高齢者医療広域連合議会議員選挙について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第4号選挙として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「令和8年度養老町一般会計補正予算（第1号）」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第33号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度養老町一般会計補正予算（第1号）」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第33号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-02",
+      "bill_id": "yoro-r8-june-27",
       "level": "normal",
-      "summary": "「令和8年度笠松町一般会計補正予算（専決第5号）の専決処分の承認について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第65号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町一般会計補正予算（専決第5号）の専決処分の承認について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第65号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「令和8年度養老町立食肉事業センター特別会計補正予算（第1号）」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第34号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度養老町立食肉事業センター特別会計補正予算（第1号）」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第34号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-03",
+      "bill_id": "yoro-r8-june-28",
       "level": "normal",
-      "summary": "「笠松町松枝みなみ会館の設置及び管理に関する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第66号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町松枝みなみ会館の設置及び管理に関する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第66号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「令和8年度養老町下水道事業会計補正予算（第1号）」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第35号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度養老町下水道事業会計補正予算（第1号）」は、令和8年第2回養老町議会定例会（6月）の公式資料に議案第35号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/kaigikekka08.06.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-04",
+      "bill_id": "yoro-r8-september-01",
       "level": "normal",
-      "summary": "「笠松町役場支所設置条例を廃止する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第67号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町役場支所設置条例を廃止する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第67号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「専決処分の報告について（損害賠償の額の決定）」は、令和8年第3回養老町議会定例会（9月）の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分の報告について（損害賠償の額の決定）」は、令和8年第3回養老町議会定例会（9月）の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80903kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-05",
+      "bill_id": "yoro-r8-september-02",
       "level": "normal",
-      "summary": "「笠松町公共施設の共通使用手続に関する条例を廃止する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第68号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町公共施設の共通使用手続に関する条例を廃止する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第68号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「令和7年度養老町一般会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第1号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度養老町一般会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第1号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-06",
+      "bill_id": "yoro-r8-september-03",
       "level": "normal",
-      "summary": "「公共施設の使用料見直しに伴う関係条例の整備に関する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第69号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「公共施設の使用料見直しに伴う関係条例の整備に関する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第69号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「令和7年度養老町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第2号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度養老町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第2号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-07",
+      "bill_id": "yoro-r8-september-04",
       "level": "normal",
-      "summary": "「笠松町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第70号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第70号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「令和7年度養老町簡易水道特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第3号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度養老町簡易水道特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第3号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-08",
+      "bill_id": "yoro-r8-september-05",
       "level": "normal",
-      "summary": "「笠松町常勤の特別職職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第71号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町常勤の特別職職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第71号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「令和7年度養老町立食肉事業センター特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第4号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度養老町立食肉事業センター特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第4号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-09",
+      "bill_id": "yoro-r8-september-06",
       "level": "normal",
-      "summary": "「笠松町職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第72号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第72号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「令和7年度養老町住宅新築資金等貸付特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第5号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度養老町住宅新築資金等貸付特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第5号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-10",
+      "bill_id": "yoro-r8-september-07",
       "level": "normal",
-      "summary": "「笠松町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第73号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第73号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「令和7年度養老町介護保険事業特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第6号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度養老町介護保険事業特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第6号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-11",
+      "bill_id": "yoro-r8-september-08",
       "level": "normal",
-      "summary": "「笠松町福祉医療費の助成に関する条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第74号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町福祉医療費の助成に関する条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第74号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「令和7年度養老町介護サービス事業特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第7号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度養老町介護サービス事業特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第7号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-12",
+      "bill_id": "yoro-r8-september-09",
       "level": "normal",
-      "summary": "「笠松町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第75号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第75号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「令和7年度養老町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第8号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度養老町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第8号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-13",
+      "bill_id": "yoro-r8-september-10",
       "level": "normal",
-      "summary": "「笠松町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第76号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第76号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「令和7年度養老町上水道事業会計決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第9号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度養老町上水道事業会計決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第9号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-14",
+      "bill_id": "yoro-r8-september-11",
       "level": "normal",
-      "summary": "「笠松町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第77号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第77号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「令和7年度養老町下水道事業会計剰余金の処分及び決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第10号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度養老町下水道事業会計剰余金の処分及び決算認定について」は、令和8年第3回養老町議会定例会（9月）の公式資料に認定第10号として掲載されています。結果は「認定」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-15",
+      "bill_id": "yoro-r8-september-12",
       "level": "normal",
-      "summary": "「笠松町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第78号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「笠松町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第78号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「決算特別委員会委員の選任について」は、令和8年第3回養老町議会定例会（9月）の公式資料に選任第6号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「決算特別委員会委員の選任について」は、令和8年第3回養老町議会定例会（9月）の公式資料に選任第6号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80903kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-16",
+      "bill_id": "yoro-r8-september-13",
       "level": "normal",
-      "summary": "「令和8年度笠松町一般会計補正予算（第5号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第79号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町一般会計補正予算（第5号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第79号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「養老町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第36号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第36号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-17",
+      "bill_id": "yoro-r8-september-14",
       "level": "normal",
-      "summary": "「令和8年度笠松町一般会計補正予算（第6号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第80号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町一般会計補正予算（第6号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第80号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「養老町非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第37号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第37号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-18",
+      "bill_id": "yoro-r8-september-15",
       "level": "normal",
-      "summary": "「令和8年度笠松町国民健康保険特別会計補正予算（第4号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第81号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町国民健康保険特別会計補正予算（第4号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第81号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「養老町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第38号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第38号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-19",
+      "bill_id": "yoro-r8-september-16",
       "level": "normal",
-      "summary": "「令和8年度笠松町国民健康保険特別会計補正予算（第5号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第82号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町国民健康保険特別会計補正予算（第5号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第82号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「養老町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第39号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第39号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-20",
+      "bill_id": "yoro-r8-september-17",
       "level": "normal",
-      "summary": "「令和8年度笠松町介護保険特別会計補正予算（第3号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第83号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町介護保険特別会計補正予算（第3号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第83号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「養老町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第40号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第40号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-21",
+      "bill_id": "yoro-r8-september-18",
       "level": "normal",
-      "summary": "「令和8年度笠松町介護保険特別会計補正予算（第4号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第84号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町介護保険特別会計補正予算（第4号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第84号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「養老町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第41号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第41号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     },
     {
-      "bill_id": "kasamatsu-r8-december-22",
+      "bill_id": "yoro-r8-september-19",
       "level": "normal",
-      "summary": "「令和8年度笠松町下水道事業会計補正予算（第2号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第85号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "body": "「令和8年度笠松町下水道事業会計補正予算（第2号）について」は、令和8年第4回笠松町議会定例会（12月定例会）の公式資料に第85号議案として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（笠松町公式ホームページ）に基づきます。議員別賛否は公式資料で確認できていません。",
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2024120600023/file_contents/file_202612141104552_1.pdf"
+      "summary": "「養老町教育委員会委員の任命同意について」は、令和8年第3回養老町議会定例会（9月）の公式資料に同意第22号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町教育委員会委員の任命同意について」は、令和8年第3回養老町議会定例会（9月）の公式資料に同意第22号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
+    },
+    {
+      "bill_id": "yoro-r8-september-20",
+      "level": "normal",
+      "summary": "「養老町農業委員会委員の任命同意について」は、令和8年第3回養老町議会定例会（9月）の公式資料に同意第23号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町農業委員会委員の任命同意について」は、令和8年第3回養老町議会定例会（9月）の公式資料に同意第23号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
+    },
+    {
+      "bill_id": "yoro-r8-september-21",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回養老町議会定例会（9月）の公式資料に同意第24号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回養老町議会定例会（9月）の公式資料に同意第24号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
+    },
+    {
+      "bill_id": "yoro-r8-september-22",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回養老町議会定例会（9月）の公式資料に同意第25号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回養老町議会定例会（9月）の公式資料に同意第25号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
+    },
+    {
+      "bill_id": "yoro-r8-september-23",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回養老町議会定例会（9月）の公式資料に同意第26号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回養老町議会定例会（9月）の公式資料に同意第26号として掲載されています。結果は「同意」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
+    },
+    {
+      "bill_id": "yoro-r8-september-24",
+      "level": "normal",
+      "summary": "「令和8年度養老町立食肉事業センター特別会計の繰入れの変更について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第42号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度養老町立食肉事業センター特別会計の繰入れの変更について」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第42号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
+    },
+    {
+      "bill_id": "yoro-r8-september-25",
+      "level": "normal",
+      "summary": "「令和8年度養老町一般会計補正予算（第2号）」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第43号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度養老町一般会計補正予算（第2号）」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第43号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
+    },
+    {
+      "bill_id": "yoro-r8-september-26",
+      "level": "normal",
+      "summary": "「令和8年度養老町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第44号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度養老町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第44号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
+    },
+    {
+      "bill_id": "yoro-r8-september-27",
+      "level": "normal",
+      "summary": "「令和8年度養老町立食肉事業センター特別会計補正予算（第2号）」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第45号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度養老町立食肉事業センター特別会計補正予算（第2号）」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第45号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
+    },
+    {
+      "bill_id": "yoro-r8-september-28",
+      "level": "normal",
+      "summary": "「令和8年度養老町介護保険事業特別会計補正予算（第1号）」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第46号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度養老町介護保険事業特別会計補正予算（第1号）」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第46号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
+    },
+    {
+      "bill_id": "yoro-r8-september-29",
+      "level": "normal",
+      "summary": "「令和8年度養老町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第47号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度養老町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回養老町議会定例会（9月）の公式資料に議案第47号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
+    },
+    {
+      "bill_id": "yoro-r8-september-30",
+      "level": "normal",
+      "summary": "「養老町議会議員政治倫理条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に発議第1号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「養老町議会議員政治倫理条例の一部を改正する条例について」は、令和8年第3回養老町議会定例会（9月）の公式資料に発議第1号として掲載されています。結果は「可決」です。公式資料（養老町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r80917kaigiroku.pdf"
     }
   ],
   "general_questions": [
     {
-      "session_id": "r8-september",
-      "member_name": "伏屋隆男",
+      "session_id": "r8-june",
+      "member_name": "岩永義仁",
       "faction": null,
       "topics": [
-        "笠松町都市計画マスタープランについて",
-        "大規模災害時の対応について"
+        "ナフサ不足による町指定ごみ袋の供給について",
+        "川地町長の議会答弁が虚偽答弁状態となっている事態について"
       ],
-      "answer_summary": "町長は、市街化区域に大規模工場用地が乏しく、市街化調整区域への企業誘致には地区計画等の手続と農業・住環境との調和が必要だと答えました。市街化調整区域の指定解除は、市街化区域に未利用地が残り具体的な企業相談もないことなどから現時点では困難とし、産業基盤の考え方は維持するとしました。災害対応では、白川町等との相互応援協定による広域避難、インスタントハウスの調査研究、内水ハザードマップの令和9年4月頃の公表準備、土のうステーションの16か所への増設などが示されました。",
-      "notice_only": false,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/279/ippannshitumonnr08-06.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-september",
-      "member_name": "關谷樹弘",
+      "session_id": "r8-june",
+      "member_name": "吉田太郎",
       "faction": null,
       "topics": [
-        "八幡神社東側を通る県道177号線について",
-        "公共施設におけるネーミングライツ導入の検討状況について",
-        "ふるさと納税額の減少の原因と町財政への影響について"
+        "部活動遠征の体制について"
       ],
-      "answer_summary": "町長は県道177号線の慢性的な混雑と歩行者・自転車の安全面の課題を認め、岐阜県や岐阜羽島警察署へ交通量・速度調査や路面表示・標識を働きかけると答えました。時間帯規制や一方通行は地元合意と警察の所管が必要だとしました。ネーミングライツは、町施設は地域利用が中心で広告効果が限られ、看板等の変更費用もかかるため現時点では導入は現実的でないとしました。ふるさと納税の減少は返礼品価格の上昇と地場産品基準の厳格化が主因で、住民サービスへの当面の影響はないとし、新規返礼品の開発支援などを進めると答えました。",
-      "notice_only": false,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/279/ippannshitumonnr08-06.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-september",
-      "member_name": "伊神和弘",
+      "session_id": "r8-june",
+      "member_name": "早崎百合子",
       "faction": null,
       "topics": [
-        "水道事業における大地震に対する備えについて",
-        "全国学力・学習状況調査から分かる小・中学校教育の現状について"
+        "熊被害が相次ぐ中、町の安全対策について",
+        "ヘルプマークの普及啓発と支援体制について"
       ],
-      "answer_summary": "水道については、第1水源地の耐震化が完了し震度7に耐える一方、第3・第4水源地は震度5強程度までで、管路の耐震化率は令和7年度末で29.2％、重要給水施設への経路は66.23％と説明されました。全管路の耐震化には約115km・約115億円が見込まれ、水道料金との均衡が必要だとされました。学力調査では小学校国語・算数、中学校数学・英語が全国平均を上回る一方、中学校国語はやや下回り、家庭学習時間は全国・県平均を大きく上回ると説明されました。",
-      "notice_only": false,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/279/ippannshitumonnr08-06.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-september",
-      "member_name": "番有里",
+      "session_id": "r8-june",
+      "member_name": "松永民夫",
       "faction": null,
       "topics": [
-        "笠松町におけるロケツーリズム推進事業について"
+        "みらいシートの普及について",
+        "五三川の護岸工事の今後の対策について"
       ],
-      "answer_summary": "町長はロケツーリズムを交流・関係人口の拡大と郷土への誇りにつながる取組と位置付け、国・県のロケツーリズム協議会への参加、制作者へのトップセールス、ロケーションカタログの公表などを説明しました。今後は官民の協議会を立ち上げて誘致・支援を積極化し、町を舞台とするオリジナル作品づくりも検討すると答えました。円城寺厩舎跡地については、移転後は当面岐阜県地方競馬組合が管理し活用は組合が決めるため、町として協力を求めていくとしました。",
-      "notice_only": false,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/279/ippannshitumonnr08-06.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-september",
-      "member_name": "髙橋伸治",
+      "session_id": "r8-june",
+      "member_name": "西脇康",
       "faction": null,
       "topics": [
-        "笠松競馬場円城寺厩舎跡地問題について"
+        "自治町民会議の現状と今後について"
       ],
-      "answer_summary": "厩舎移転は令和9年8月完了予定で、跡地は笠松町約7.7ha・岐南町約3.5haの計約11ha、その約77％が市街化調整区域と説明されました。両町はプロジェクトチームや共同調査、令和8年4月からの新たな検討組織で検討し、地権者説明会や競馬組合との返還条件の調整、県との区域区分の協議を進めていると答えました。土地区画整理を中心とする案は時間・費用・合意形成の面で現時点では実施困難で、具体的な施設・事業者・手法は未決定、両町が事業主体にはならないとされました。",
-      "notice_only": false,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/279/ippannshitumonnr08-06.pdf",
       "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "水谷久美子",
+      "faction": null,
+      "topics": [
+        "登下校の熱中症・紫外線対策について",
+        "シニア世代向け、資格取得等支援事業補助の創設について",
+        "職員通年採用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/279/ippannshitumonnr08-06.pdf",
+      "sort_order": 6
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "伊神和弘",
+      "name": "佐野伸也",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf"
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/269/2.pdf"
     },
     {
       "seat_number": 2,
-      "name": "番有里",
+      "name": "大橋みち子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf"
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/269/2.pdf"
     },
     {
       "seat_number": 3,
-      "name": "竹中光重",
+      "name": "西脇康",
       "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf"
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/269/2.pdf"
     },
     {
       "seat_number": 4,
-      "name": "髙橋伸治",
+      "name": "清水由美子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf"
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/269/2.pdf"
     },
     {
       "seat_number": 5,
-      "name": "關谷樹弘",
+      "name": "北倉義博",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf"
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/269/2.pdf"
     },
     {
       "seat_number": 6,
-      "name": "間宮寿和",
+      "name": "岩永義仁",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf"
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/269/2.pdf"
     },
     {
       "seat_number": 7,
-      "name": "尾関俊治",
+      "name": "吉田太郎",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf"
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/269/2.pdf"
     },
     {
       "seat_number": 8,
-      "name": "川島功士",
-      "role": "議長",
+      "name": "早崎百合子",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf"
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/269/2.pdf"
     },
     {
       "seat_number": 9,
-      "name": "田島清美",
-      "role": null,
+      "name": "野村永一",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf"
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/269/2.pdf"
     },
     {
       "seat_number": 10,
-      "name": "伏屋隆男",
+      "name": "松永民夫",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2026052900028/file_contents/file_20261293142158_1.pdf"
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/269/2.pdf"
+    },
+    {
+      "seat_number": 11,
+      "name": "水谷久美子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/269/2.pdf"
     }
   ]
 }
