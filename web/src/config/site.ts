@@ -14,3 +14,5 @@ export const LAST_UPDATED = "2026-12-28";
 export const NEXT_UPDATE = "2027-01-04";
 
 // 台帳接続 2026-12-28
+
+// 台帳接続 2026-12-28
