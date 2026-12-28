@@ -1,675 +1,589 @@
 {
   "sessions": [
     {
-      "id": "r8-may-extra",
-      "name": "令和8年第2回臨時会（5月）",
-      "kind": "extraordinary",
-      "starts_on": "2026-05-08",
-      "ends_on": "2026-05-08",
+      "id": "r8-june",
+      "name": "令和8年第2回安八町議会定例会（6月）",
+      "kind": "定例会",
+      "starts_on": "2026-06-08",
+      "ends_on": "2026-06-18",
       "status": "held",
-      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/kaigiroku-parliament/post0073280/",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2634/20260801.pdf",
       "sort_order": 1,
-      "summary": "令和8年度（2026年4月〜2027年3月）の輪之内町議会は、5月8日の第2回臨時会、6月2日〜10日の第2回定例会、9月8日〜18日の第3回定例会、12月の第4回定例会が開かれ、次は令和9年3月の第1回定例会が予定されています。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。 この臨時会では上野賢二議員が再び議長に選ばれました（議長挨拶、令和8年5月8日付）。提出議案・議決結果は公式サイト「会議の結果について」に掲載されていますが、本seed作成時点ではPDF本文の転記ができておらず、議案は転記待ちです。"
+      "summary": "令和8年度は、6月定例会、7月臨時会、9月定例会、12月定例会の順に開かれ、次は令和9年3月定例会が予定される見込みです。議員別賛否は、確認できた公式会議録・議会だよりでは公表されていません。 6月定例会は2026年6月8日から18日まで開かれ、一般会計補正予算（デマンドバス更新、交流拠点いきいき広場への日よけ設置、小学校防犯カメラ更新など）や条例案件、農業委員の任命同意などが審議され、最終日に5議員が一般質問を行いました。議案番号・件名・結果の全件は、議会だより第106号の縦書きPDFから正確に転記できていないため転記待ちで、本seedには未収録です。"
     },
     {
-      "id": "r8-june",
-      "name": "令和8年第2回定例会（6月）",
-      "kind": "regular",
-      "starts_on": "2026-06-02",
-      "ends_on": "2026-06-10",
+      "id": "r8-july-extra",
+      "name": "令和8年第1回安八町議会臨時会（7月）",
+      "kind": "臨時会",
+      "starts_on": "2026-07-16",
+      "ends_on": "2026-07-16",
       "status": "held",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2656/20260716.pdf",
       "sort_order": 2,
-      "summary": "令和8年度（2026年4月〜2027年3月）の輪之内町議会は、5月8日の第2回臨時会、6月2日〜10日の第2回定例会、9月8日〜18日の第3回定例会、12月の第4回定例会が開かれ、次は令和9年3月の第1回定例会が予定されています。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。 6月定例会では議第27号から議第35号までの9件が審議され、農業委員会委員の任命同意、一般会計・国民健康保険の補正予算、条例改正などが同意・可決されました。一般質問は6人が登壇しました（議会だより151号、2026年8月）。一般質問の通告内容と答弁要旨は転記待ちです。"
+      "summary": "令和8年度は、6月定例会、7月臨時会、9月定例会、12月定例会の順に開かれ、次は令和9年3月定例会が予定される見込みです。議員別賛否は、確認できた公式会議録・議会だよりでは公表されていません。 7月16日の臨時会では、小学校屋内運動場の改修・空調設備工事に関する工事請負契約2件と一般会計補正予算（第2号）の計3議案が審議され、いずれも原案どおり可決されました。一般質問はありませんでした。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第3回定例会（9月）",
-      "kind": "regular",
+      "name": "令和8年第3回安八町議会定例会（9月）",
+      "kind": "定例会",
       "starts_on": "2026-09-08",
       "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "sort_order": 3,
-      "summary": "令和8年度（2026年4月〜2027年3月）の輪之内町議会は、5月8日の第2回臨時会、6月2日〜10日の第2回定例会、9月8日〜18日の第3回定例会、12月の第4回定例会が開かれ、次は令和9年3月の第1回定例会が予定されています。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。 9月定例会では議第36号から議第52号までの17件が審議され、令和7年度各会計決算の認定、補正予算、条例改正、大吉新田防災拠点整備工事の請負契約などが同意・可決・認定されました。一般質問は6人が登壇しました（議会だより152号、2026年11月）。答弁要旨は議会だより152号からの転記待ちです。"
+      "summary": "令和8年度は、6月定例会、7月臨時会、9月定例会、12月定例会の順に開かれ、次は令和9年3月定例会が予定される見込みです。議員別賛否は、確認できた公式会議録・議会だよりでは公表されていません。 9月定例会は2026年9月8日から18日まで開かれ、教育委員の任命同意、条例改正5件、補正予算3件、令和7年度決算認定7件の計16議案が審議されました。委員会ではいずれも全員一致で原案どおり承認・認定され、本会議でも委員長報告のとおり決定しました。9月18日に4議員が一般質問を行いました。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第4回定例会（12月）",
-      "kind": "regular",
-      "starts_on": null,
+      "name": "令和8年第4回安八町議会定例会（12月）",
+      "kind": "定例会",
+      "starts_on": "2026-12-01",
       "ends_on": null,
       "status": "held",
-      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/osirase/post0067432/",
+      "source_url": "https://www.town.anpachi.lg.jp/",
       "sort_order": 4,
-      "summary": "令和8年度（2026年4月〜2027年3月）の輪之内町議会は、5月8日の第2回臨時会、6月2日〜10日の第2回定例会、9月8日〜18日の第3回定例会、12月の第4回定例会が開かれ、次は令和9年3月の第1回定例会が予定されています。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。 12月定例会の議決結果と一般質問通告一覧は公式サイトに掲載されていますが、本seed作成時点ではPDF本文の転記ができておらず、会期・議案・一般質問は転記待ちです。会議録は公式サイトの令和8年会議録一覧にまだ掲載されていません（9月分まで）。"
+      "summary": "令和8年度は、6月定例会、7月臨時会、9月定例会、12月定例会の順に開かれ、次は令和9年3月定例会が予定される見込みです。議員別賛否は、確認できた公式会議録・議会だよりでは公表されていません。 12月定例会は2026年12月1日に開会したことが報じられていますが、2026年12月28日時点で公式会議録・議案一覧・一般質問通告・議会だよりを公式サイト上で確認できていません。閉会日・議案・結果・質問者は未確認のため、本seedには議案・質問を収録していません（未公表と断定はしていません）。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年第1回定例会（3月・予定）",
-      "kind": "regular",
+      "name": "令和9年3月定例会",
+      "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/",
+      "source_url": "https://www.town.anpachi.lg.jp/",
       "sort_order": 5,
-      "summary": "令和8年度（2026年4月〜2027年3月）の輪之内町議会は、5月8日の第2回臨時会、6月2日〜10日の第2回定例会、9月8日〜18日の第3回定例会、12月の第4回定例会が開かれ、次は令和9年3月の第1回定例会が予定されています。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。 令和9年3月の定例会は開催予定としてのみ掲載し、議案等の資料は入れていません。日程は公式サイトで未公表です。"
+      "summary": "開催予定です。日程・議案・質問者は公式サイトで確認できていません。"
     }
   ],
   "bills": [
     {
-      "id": "wanouchi-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "議第27号",
-      "kind": "議案",
-      "title": "輪之内町農業委員会委員の任命同意について",
-      "result": "同意（6月2日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
+      "id": "anpachi-r8-july-extra-01",
+      "session_id": "r8-july-extra",
+      "number_label": "議第35号",
+      "kind": "契約",
+      "title": "工事請負契約の締結について",
+      "result": "原案どおり可決",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2656/20260716.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "wanouchi-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "議第28号",
-      "kind": "議案",
-      "title": "令和８年度 輪之内町一般会計補正予算（第1号）",
-      "result": "可決（6月10日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
+      "id": "anpachi-r8-july-extra-02",
+      "session_id": "r8-july-extra",
+      "number_label": "議第36号",
+      "kind": "契約",
+      "title": "工事請負契約の締結について",
+      "result": "原案どおり可決",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2656/20260716.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "wanouchi-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "議第29号",
-      "kind": "議案",
-      "title": "令和８年度輪之内町国民健康保険事業特別会計補正予算（第１号）",
-      "result": "可決（6月10日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
+      "id": "anpachi-r8-july-extra-03",
+      "session_id": "r8-july-extra",
+      "number_label": "議第37号",
+      "kind": "補正予算",
+      "title": "令和8年度安八郡安八町一般会計補正予算（第2号）",
+      "result": "原案どおり可決",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2656/20260716.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "wanouchi-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議第30号",
-      "kind": "議案",
-      "title": "輪之内町公共施設等総合管理計画検討委員会設置条例の一部を改正する条例について",
-      "result": "可決（6月2日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "wanouchi-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議第31号",
-      "kind": "議案",
-      "title": "輪之内町印鑑条例の一部を改正する条例について",
-      "result": "可決（6月2日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "wanouchi-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議第32号",
-      "kind": "議案",
-      "title": "輪之内町職員の特殊勤務手当に関する条例の一部を改正する条例について",
-      "result": "可決（6月2日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "wanouchi-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議第33号",
-      "kind": "議案",
-      "title": "輪之内町廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
-      "result": "可決（6月2日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "wanouchi-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議第34号",
-      "kind": "議案",
-      "title": "輪之内町消防団員等公務災害補償条例の一部を改正する条例について",
-      "result": "可決（6月2日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "wanouchi-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議第35号",
-      "kind": "議案",
-      "title": "町の字区域の変更について",
-      "result": "可決（6月2日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "wanouchi-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "議第36号",
-      "kind": "議案",
-      "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
-      "result": "同意（9月8日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "wanouchi-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "議第37号",
-      "kind": "議案",
-      "title": "輪之内町教育委員会委員の任命につき同意を求める事について",
-      "result": "同意（9月8日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "wanouchi-r8-september-03",
+      "id": "anpachi-r8-september-01",
       "session_id": "r8-september",
       "number_label": "議第38号",
-      "kind": "議案",
-      "title": "令和８年度輪之内町一般会計補正予算(第２号)について",
-      "result": "可決（9月18日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "kind": "同意",
+      "title": "教育委員の任命につき同意を求める件",
+      "result": "原案どおり同意",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "anpachi-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "議第39号",
+      "kind": "条例",
+      "title": "安八町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例制定について",
+      "result": "原案どおり可決",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "anpachi-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "議第40号",
+      "kind": "条例",
+      "title": "安八町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案どおり可決",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "wanouchi-r8-september-04",
+      "id": "anpachi-r8-september-04",
       "session_id": "r8-september",
-      "number_label": "議第39号",
-      "kind": "議案",
-      "title": "令和８年度輪之内町国民健康保険事業特別会計補正予算（第2号）",
-      "result": "可決（9月18日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "number_label": "議第41号",
+      "kind": "条例",
+      "title": "安八町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案どおり可決",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "wanouchi-r8-september-05",
+      "id": "anpachi-r8-september-05",
       "session_id": "r8-september",
-      "number_label": "議第40号",
-      "kind": "議案",
-      "title": "令和７年度輪之内町一般会計歳入歳出決算の認定について",
-      "result": "認定（9月18日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "number_label": "議第42号",
+      "kind": "条例",
+      "title": "安八町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案どおり可決",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "wanouchi-r8-september-06",
+      "id": "anpachi-r8-september-06",
       "session_id": "r8-september",
-      "number_label": "議第41号",
-      "kind": "議案",
-      "title": "令和７年度輪之内町国民健康保険事業特別会計歳入歳出決算の認定について",
-      "result": "認定（9月18日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "number_label": "議第43号",
+      "kind": "条例",
+      "title": "安八町消防団員等公務災害補償条例の一部を改正する条例制定について",
+      "result": "原案どおり可決",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "wanouchi-r8-september-07",
+      "id": "anpachi-r8-september-07",
       "session_id": "r8-september",
-      "number_label": "議第42号",
-      "kind": "議案",
-      "title": "令和７年度輪之内町後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "認定（9月18日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "number_label": "議第44号",
+      "kind": "補正予算",
+      "title": "令和8年度安八郡安八町一般会計補正予算（第3号）",
+      "result": "原案どおり可決",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "wanouchi-r8-september-08",
+      "id": "anpachi-r8-september-08",
       "session_id": "r8-september",
-      "number_label": "議第43号",
-      "kind": "議案",
-      "title": "令和７年度輪之内町児童発達支援事業特別会計歳入歳出決算の認定について",
-      "result": "認定（9月18日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "number_label": "議第45号",
+      "kind": "補正予算",
+      "title": "令和8年度安八郡安八町国民健康保険特別会計補正予算（第1号）",
+      "result": "原案どおり可決",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "wanouchi-r8-september-09",
+      "id": "anpachi-r8-september-09",
       "session_id": "r8-september",
-      "number_label": "議第44号",
-      "kind": "議案",
-      "title": "令和7年度輪之内町水道事業会計決算の認定及び剰余金処分について",
-      "result": "認定（9月18日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "number_label": "議第46号",
+      "kind": "補正予算",
+      "title": "令和8年度安八郡安八町後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案どおり可決",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "wanouchi-r8-september-10",
+      "id": "anpachi-r8-september-10",
       "session_id": "r8-september",
-      "number_label": "議第45号",
-      "kind": "議案",
-      "title": "（件名は公式議決結果PDFの転記待ち）",
-      "result": "結果は公式議決結果PDFの転記待ち",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "number_label": "認定第1号",
+      "kind": "決算認定",
+      "title": "令和7年度安八郡安八町一般会計歳入歳出決算の認定について",
+      "result": "原案どおり認定",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "wanouchi-r8-september-11",
+      "id": "anpachi-r8-september-11",
       "session_id": "r8-september",
-      "number_label": "議第46号",
-      "kind": "議案",
-      "title": "輪之内町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
-      "result": "可決（9月8日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "number_label": "認定第2号",
+      "kind": "決算認定",
+      "title": "令和7年度安八郡安八町国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "原案どおり認定",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "wanouchi-r8-september-12",
+      "id": "anpachi-r8-september-12",
       "session_id": "r8-september",
-      "number_label": "議第47号",
-      "kind": "議案",
-      "title": "輪之内町職員の特殊勤務手当に関する条例の一部を改正する条例について",
-      "result": "可決（9月8日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "number_label": "認定第3号",
+      "kind": "決算認定",
+      "title": "令和7年度安八郡安八町後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "原案どおり認定",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "wanouchi-r8-september-13",
+      "id": "anpachi-r8-september-13",
       "session_id": "r8-september",
-      "number_label": "議第48号",
-      "kind": "議案",
-      "title": "輪之内町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
-      "result": "可決（9月8日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "number_label": "認定第4号",
+      "kind": "決算認定",
+      "title": "令和7年度安八郡安八町児童発達支援事業特別会計歳入歳出決算の認定について",
+      "result": "原案どおり認定",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "wanouchi-r8-september-14",
+      "id": "anpachi-r8-september-14",
       "session_id": "r8-september",
-      "number_label": "議第49号",
-      "kind": "議案",
-      "title": "特定教育･保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
-      "result": "可決（9月8日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "number_label": "認定第5号",
+      "kind": "決算認定",
+      "title": "令和7年度安八郡安八町土地取得特別会計歳入歳出決算の認定について",
+      "result": "原案どおり認定",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "wanouchi-r8-september-15",
+      "id": "anpachi-r8-september-15",
       "session_id": "r8-september",
-      "number_label": "議第50号",
-      "kind": "議案",
-      "title": "輪之内町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
-      "result": "可決（9月8日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "number_label": "認定第6号",
+      "kind": "決算認定",
+      "title": "令和7年度安八郡安八町水道事業会計決算の認定について",
+      "result": "原案どおり認定",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "wanouchi-r8-september-16",
+      "id": "anpachi-r8-september-16",
       "session_id": "r8-september",
-      "number_label": "議第51号",
-      "kind": "議案",
-      "title": "輪之内町企業立地促進条例の一部を改正する条例",
-      "result": "可決（9月18日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
+      "number_label": "認定第7号",
+      "kind": "決算認定",
+      "title": "令和7年度安八郡安八町公共下水道事業会計決算の認定について",
+      "result": "原案どおり認定",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
       "source_is_pdf": true,
       "sort_order": 16
-    },
-    {
-      "id": "wanouchi-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "議第52号",
-      "kind": "議案",
-      "title": "大吉新田防災拠点整備工事（３期工事）請負契約の締結について",
-      "result": "可決（9月8日）",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "wanouchi-r8-june-01",
+      "bill_id": "anpachi-r8-july-extra-01",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月）の議第27号「輪之内町農業委員会委員の任命同意について」です。議決結果は「同意（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第2回定例会（6月）の議第27号「輪之内町農業委員会委員の任命同意について」です。議決結果は「同意（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
+      "summary": "『工事請負契約の締結について』は、令和8年第1回安八町議会臨時会の公式会議録に議第35号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『工事請負契約の締結について』は、令和8年第1回安八町議会臨時会の公式会議録に議第35号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2656/20260716.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-june-02",
+      "bill_id": "anpachi-r8-july-extra-02",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月）の議第28号「令和８年度 輪之内町一般会計補正予算（第1号）」です。議決結果は「可決（6月10日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第2回定例会（6月）の議第28号「令和８年度 輪之内町一般会計補正予算（第1号）」です。議決結果は「可決（6月10日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
+      "summary": "『工事請負契約の締結について』は、令和8年第1回安八町議会臨時会の公式会議録に議第36号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『工事請負契約の締結について』は、令和8年第1回安八町議会臨時会の公式会議録に議第36号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2656/20260716.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-june-03",
+      "bill_id": "anpachi-r8-july-extra-03",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月）の議第29号「令和８年度輪之内町国民健康保険事業特別会計補正予算（第１号）」です。議決結果は「可決（6月10日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第2回定例会（6月）の議第29号「令和８年度輪之内町国民健康保険事業特別会計補正予算（第１号）」です。議決結果は「可決（6月10日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
+      "summary": "『令和8年度安八郡安八町一般会計補正予算（第2号）』は、令和8年第1回安八町議会臨時会の公式会議録に議第37号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『令和8年度安八郡安八町一般会計補正予算（第2号）』は、令和8年第1回安八町議会臨時会の公式会議録に議第37号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2656/20260716.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-june-04",
+      "bill_id": "anpachi-r8-september-01",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月）の議第30号「輪之内町公共施設等総合管理計画検討委員会設置条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第2回定例会（6月）の議第30号「輪之内町公共施設等総合管理計画検討委員会設置条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
+      "summary": "『教育委員の任命につき同意を求める件』は、令和8年第3回安八町議会定例会の公式会議録に議第38号として掲載されています。結果は『原案どおり同意』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『教育委員の任命につき同意を求める件』は、令和8年第3回安八町議会定例会の公式会議録に議第38号として掲載されています。結果は『原案どおり同意』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-june-05",
+      "bill_id": "anpachi-r8-september-02",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月）の議第31号「輪之内町印鑑条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第2回定例会（6月）の議第31号「輪之内町印鑑条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
+      "summary": "『安八町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例制定について』は、令和8年第3回安八町議会定例会の公式会議録に議第39号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『安八町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例制定について』は、令和8年第3回安八町議会定例会の公式会議録に議第39号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-june-06",
+      "bill_id": "anpachi-r8-september-03",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月）の議第32号「輪之内町職員の特殊勤務手当に関する条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第2回定例会（6月）の議第32号「輪之内町職員の特殊勤務手当に関する条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
+      "summary": "『安八町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について』は、令和8年第3回安八町議会定例会の公式会議録に議第40号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『安八町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について』は、令和8年第3回安八町議会定例会の公式会議録に議第40号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-june-07",
+      "bill_id": "anpachi-r8-september-04",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月）の議第33号「輪之内町廃棄物の処理及び清掃に関する条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第2回定例会（6月）の議第33号「輪之内町廃棄物の処理及び清掃に関する条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
+      "summary": "『安八町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について』は、令和8年第3回安八町議会定例会の公式会議録に議第41号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『安八町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について』は、令和8年第3回安八町議会定例会の公式会議録に議第41号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-june-08",
+      "bill_id": "anpachi-r8-september-05",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月）の議第34号「輪之内町消防団員等公務災害補償条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第2回定例会（6月）の議第34号「輪之内町消防団員等公務災害補償条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
+      "summary": "『安八町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について』は、令和8年第3回安八町議会定例会の公式会議録に議第42号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『安八町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について』は、令和8年第3回安八町議会定例会の公式会議録に議第42号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-june-09",
+      "bill_id": "anpachi-r8-september-06",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月）の議第35号「町の字区域の変更について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第2回定例会（6月）の議第35号「町の字区域の変更について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
+      "summary": "『安八町消防団員等公務災害補償条例の一部を改正する条例制定について』は、令和8年第3回安八町議会定例会の公式会議録に議第43号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『安八町消防団員等公務災害補償条例の一部を改正する条例制定について』は、令和8年第3回安八町議会定例会の公式会議録に議第43号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-september-01",
+      "bill_id": "anpachi-r8-september-07",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第36号「固定資産評価審査委員会委員の選任につき同意を求めることについて」です。議決結果は「同意（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第36号「固定資産評価審査委員会委員の選任につき同意を求めることについて」です。議決結果は「同意（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
+      "summary": "『令和8年度安八郡安八町一般会計補正予算（第3号）』は、令和8年第3回安八町議会定例会の公式会議録に議第44号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『令和8年度安八郡安八町一般会計補正予算（第3号）』は、令和8年第3回安八町議会定例会の公式会議録に議第44号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-september-02",
+      "bill_id": "anpachi-r8-september-08",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第37号「輪之内町教育委員会委員の任命につき同意を求める事について」です。議決結果は「同意（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第37号「輪之内町教育委員会委員の任命につき同意を求める事について」です。議決結果は「同意（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
+      "summary": "『令和8年度安八郡安八町国民健康保険特別会計補正予算（第1号）』は、令和8年第3回安八町議会定例会の公式会議録に議第45号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『令和8年度安八郡安八町国民健康保険特別会計補正予算（第1号）』は、令和8年第3回安八町議会定例会の公式会議録に議第45号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-september-03",
+      "bill_id": "anpachi-r8-september-09",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第38号「令和８年度輪之内町一般会計補正予算(第２号)について」です。議決結果は「可決（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第38号「令和８年度輪之内町一般会計補正予算(第２号)について」です。議決結果は「可決（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
+      "summary": "『令和8年度安八郡安八町後期高齢者医療特別会計補正予算（第1号）』は、令和8年第3回安八町議会定例会の公式会議録に議第46号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『令和8年度安八郡安八町後期高齢者医療特別会計補正予算（第1号）』は、令和8年第3回安八町議会定例会の公式会議録に議第46号として掲載されています。結果は『原案どおり可決』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-september-04",
+      "bill_id": "anpachi-r8-september-10",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第39号「令和８年度輪之内町国民健康保険事業特別会計補正予算（第2号）」です。議決結果は「可決（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第39号「令和８年度輪之内町国民健康保険事業特別会計補正予算（第2号）」です。議決結果は「可決（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
+      "summary": "『令和7年度安八郡安八町一般会計歳入歳出決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第1号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『令和7年度安八郡安八町一般会計歳入歳出決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第1号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-september-05",
+      "bill_id": "anpachi-r8-september-11",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第40号「令和７年度輪之内町一般会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第40号「令和７年度輪之内町一般会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
+      "summary": "『令和7年度安八郡安八町国民健康保険特別会計歳入歳出決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第2号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『令和7年度安八郡安八町国民健康保険特別会計歳入歳出決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第2号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-september-06",
+      "bill_id": "anpachi-r8-september-12",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第41号「令和７年度輪之内町国民健康保険事業特別会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第41号「令和７年度輪之内町国民健康保険事業特別会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
+      "summary": "『令和7年度安八郡安八町後期高齢者医療特別会計歳入歳出決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第3号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『令和7年度安八郡安八町後期高齢者医療特別会計歳入歳出決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第3号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-september-07",
+      "bill_id": "anpachi-r8-september-13",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第42号「令和７年度輪之内町後期高齢者医療特別会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第42号「令和７年度輪之内町後期高齢者医療特別会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
+      "summary": "『令和7年度安八郡安八町児童発達支援事業特別会計歳入歳出決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第4号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『令和7年度安八郡安八町児童発達支援事業特別会計歳入歳出決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第4号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-september-08",
+      "bill_id": "anpachi-r8-september-14",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第43号「令和７年度輪之内町児童発達支援事業特別会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第43号「令和７年度輪之内町児童発達支援事業特別会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
+      "summary": "『令和7年度安八郡安八町土地取得特別会計歳入歳出決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第5号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『令和7年度安八郡安八町土地取得特別会計歳入歳出決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第5号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-september-09",
+      "bill_id": "anpachi-r8-september-15",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第44号「令和7年度輪之内町水道事業会計決算の認定及び剰余金処分について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第44号「令和7年度輪之内町水道事業会計決算の認定及び剰余金処分について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
+      "summary": "『令和7年度安八郡安八町水道事業会計決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第6号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『令和7年度安八郡安八町水道事業会計決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第6号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
-      "bill_id": "wanouchi-r8-september-10",
+      "bill_id": "anpachi-r8-september-16",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第45号「（件名は公式議決結果PDFの転記待ち）」です。議決結果は「結果は公式議決結果PDFの転記待ち」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第45号「（件名は公式議決結果PDFの転記待ち）」です。議決結果は「結果は公式議決結果PDFの転記待ち」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
-    },
-    {
-      "bill_id": "wanouchi-r8-september-11",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第46号「輪之内町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第46号「輪之内町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
-    },
-    {
-      "bill_id": "wanouchi-r8-september-12",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第47号「輪之内町職員の特殊勤務手当に関する条例の一部を改正する条例について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第47号「輪之内町職員の特殊勤務手当に関する条例の一部を改正する条例について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
-    },
-    {
-      "bill_id": "wanouchi-r8-september-13",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第48号「輪之内町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第48号「輪之内町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
-    },
-    {
-      "bill_id": "wanouchi-r8-september-14",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第49号「特定教育･保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第49号「特定教育･保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
-    },
-    {
-      "bill_id": "wanouchi-r8-september-15",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第50号「輪之内町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第50号「輪之内町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
-    },
-    {
-      "bill_id": "wanouchi-r8-september-16",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第51号「輪之内町企業立地促進条例の一部を改正する条例」です。議決結果は「可決（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第51号「輪之内町企業立地促進条例の一部を改正する条例」です。議決結果は「可決（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
-    },
-    {
-      "bill_id": "wanouchi-r8-september-17",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（9月）の議第52号「大吉新田防災拠点整備工事（３期工事）請負契約の締結について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "body": "令和8年第3回定例会（9月）の議第52号「大吉新田防災拠点整備工事（３期工事）請負契約の締結について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
+      "summary": "『令和7年度安八郡安八町公共下水道事業会計決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第7号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "body": "『令和7年度安八郡安八町公共下水道事業会計決算の認定について』は、令和8年第3回安八町議会定例会の公式会議録に認定第7号として掲載されています。結果は『原案どおり認定』です。安八町公式ホームページ（www.town.anpachi.lg.jp）の公式資料に基づきます。議員別賛否は、確認できた公式資料では公表されていません。",
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     }
   ],
   "general_questions": [
     {
-      "session_id": "r8-september",
-      "member_name": "田中実",
+      "session_id": "r8-june",
+      "member_name": "西松幸子",
       "faction": null,
       "topics": [
-        "総合防災訓練実施と防災計画内容について",
-        "福束地区・大藪地区防災用堤防階段の新設について",
-        "こども誰でも通園制度の障がい児利用について",
-        "東江川防草シート工事について",
-        "粗大ゴミ個別回収の利用制限について",
-        "スポーツ少年団の地域クラブへの移行について"
+        "異学年教育を進めることについて",
+        "熱中症対策（冷凍庫の設置等）について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/4833c2ffeb6281c6eecd84ea71a543e0.pdf",
+      "answer_summary": "教育長は、異学年教育について段階的導入事例を参考に調査研究を進めると答え、熱中症対策では学校と家庭が連携し、生活リズムづくり等に取り組む考えを示しました（あんぱち議会だより第106号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2634/20260801.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-september",
-      "member_name": "林日出雄",
+      "session_id": "r8-june",
+      "member_name": "石原英一",
       "faction": null,
       "topics": [
-        "能登半島地震の教訓を踏まえた感震ブレイカーの設置推進について"
+        "防災意識を高める取り組みについて"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/4833c2ffeb6281c6eecd84ea71a543e0.pdf",
+      "answer_summary": "総務課長は、9.12豪雨災害から50年の節目を踏まえ、自助・互助・共助・公助の考え方のもと、防災学習や備蓄、防災会の支援などを通じて町民の防災意識を高める取り組みを進めると答えました（あんぱち議会だより第106号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2634/20260801.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-september",
-      "member_name": "浅野重行",
+      "session_id": "r8-june",
+      "member_name": "傍嶋邦博",
       "faction": null,
       "topics": [
-        "防災訓練のあり方について"
+        "教育環境と教育の方向性について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/4833c2ffeb6281c6eecd84ea71a543e0.pdf",
+      "answer_summary": "町長・教育長は、総合教育会議や教育大綱・教育振興基本計画に基づき教育を進める考えを示し、学校のAED設置など快適な教育環境の整備を計画的に進めると答えました（あんぱち議会だより第106号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2634/20260801.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-september",
-      "member_name": "浅野進",
+      "session_id": "r8-june",
+      "member_name": "渡辺康司",
       "faction": null,
       "topics": [
-        "中学校給食費無償化について"
+        "子どもサポーターの現状と今後について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/4833c2ffeb6281c6eecd84ea71a543e0.pdf",
+      "answer_summary": "教育課長は、登下校の見守り活動を行う子どもサポーターの現状と今後の継続、防犯カメラ等による子どもの安全確保について答えました（あんぱち議会だより第106号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2634/20260801.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-september",
-      "member_name": "大橋慶裕",
+      "session_id": "r8-june",
+      "member_name": "桒原宏行",
       "faction": null,
       "topics": [
-        "小中学校におけるライフジャケット（救命胴衣）着用啓発について",
-        "避難所生活の支援対策について",
-        "地盤沈下、地下水位、地盤収縮の状況から視る町政について"
+        "防災機能のある学校給食センターについて"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/4833c2ffeb6281c6eecd84ea71a543e0.pdf",
+      "answer_summary": "執行部は、災害時の食事提供やペット同伴避難、通学路・避難経路の安全など、防災面から見た学校給食センターの役割について答えました（あんぱち議会だより第106号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2634/20260801.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-september",
-      "member_name": "田中政治",
+      "member_name": "西松幸子",
       "faction": null,
       "topics": [
-        "輪之内町の情報発信について",
-        "ふるさと納税と特産品開発について",
-        "空家対策について",
-        "防災について",
-        "越境避難について",
-        "輪之内町の将来を見据えた自然環境への取り組みについて"
+        "防災について（災害級の暑さの中での熊本地震、炊き出し・物資配送等）"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/4833c2ffeb6281c6eecd84ea71a543e0.pdf",
-      "sort_order": 6
+      "answer_summary": "執行部は、災害時の炊き出しは被災を免れた学校給食センター等で行い、地域でも平時の防災訓練を通じて温かい食事の提供体制を構築すること、物資配送は平時から顔の見える関係を築き防災体制を強化することなどを答えました（令和8年第3回定例会会議録）。",
+      "notice_only": false,
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "傍嶋邦博",
+      "faction": null,
+      "topics": [
+        "町の財政状況について",
+        "アンヒルパーク及び総合体育館の整備について"
+      ],
+      "answer_summary": "執行部は、令和7年度の財政指標は基金の積み増しやスマートインターチェンジ建設に係る地方債償還の進展により3年続けて改善しているとし、アンヒルパーク及び総合体育館は老朽化や防災拠点としての機能の観点から改修の検討を始めていると答えました（令和8年第3回定例会会議録）。",
+      "notice_only": false,
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "石原英一",
+      "faction": null,
+      "topics": [
+        "空中防除の今後の方向性について"
+      ],
+      "answer_summary": "執行部は、空中防除の今後の方向性について、関係機関と連携しながら農業者の負担軽減と病害虫防除の両立を図る考えを答えました（令和8年第3回定例会会議録。答弁要旨の詳細は転記待ち）。",
+      "notice_only": false,
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "桒原宏行",
+      "faction": null,
+      "topics": [
+        "農業者への支援・相談窓口の開設について"
+      ],
+      "answer_summary": "執行部は、認定農業者や集落営農組織など担い手の育成確保、スマート農業機械の導入や農地の集積集約化への支援を進める考えを示しました（令和8年第3回定例会会議録）。",
+      "notice_only": false,
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf",
+      "sort_order": 4
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "田中実",
-      "role": "議員",
+      "name": "桒原宏行",
+      "role": null,
       "faction": null,
-      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
       "seat_number": 2,
-      "name": "大橋慶裕",
-      "role": "議員",
+      "name": "渡辺康司",
+      "role": null,
       "faction": null,
-      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
       "seat_number": 3,
-      "name": "林日出雄",
-      "role": "議員",
+      "name": "西松幸子",
+      "role": null,
       "faction": null,
-      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
       "seat_number": 4,
-      "name": "浅野重行",
-      "role": "議員",
+      "name": "傍嶋邦博",
+      "role": null,
       "faction": null,
-      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
       "seat_number": 5,
-      "name": "浅野進",
-      "role": "議員",
+      "name": "坂悟",
+      "role": null,
       "faction": null,
-      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
       "seat_number": 6,
-      "name": "上野賢二",
-      "role": "議長",
+      "name": "渡邊裕光",
+      "role": null,
       "faction": null,
-      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0069121/"
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
       "seat_number": 7,
-      "name": "髙橋愛子",
-      "role": "議員",
+      "name": "石原英一",
+      "role": null,
       "faction": null,
-      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
+    },
+    {
+      "seat_number": 8,
+      "name": "大平文雄",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     },
     {
       "seat_number": 9,
-      "name": "田中政治",
-      "role": "議員",
+      "name": "岩田讓治",
+      "role": null,
       "faction": null,
-      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
+    },
+    {
+      "seat_number": 10,
+      "name": "山中美惠子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2707/2026.9.pdf"
     }
   ]
 }
