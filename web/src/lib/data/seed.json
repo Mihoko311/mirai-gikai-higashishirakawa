@@ -1,1188 +1,698 @@
 {
   "sessions": [
     {
-      "id": "r8-may-extra",
-      "name": "令和8年第1回坂祝町議会臨時会（5月臨時会）",
-      "kind": "臨時会",
-      "starts_on": "2026-05-13",
-      "ends_on": "2026-05-13",
-      "status": "held",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/g195/19501.pdf",
-      "sort_order": 1,
-      "summary": "令和8年度の流れ：5月臨時会、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。5月13日の臨時会では承認2件・予算1件・その他1件・同意1件の計5件を審議し、いずれも承認・可決・同意となりました。正副議長の選出と委員会構成も新たに決まり、議長は竹内浩一議員、副議長は佐藤猛議員です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。"
-    },
-    {
       "id": "r8-june",
-      "name": "令和8年第2回坂祝町議会定例会（6月定例会）",
+      "name": "令和8年第3回富加町議会定例会（6月定例会）",
       "kind": "定例会",
       "starts_on": "2026-06-02",
       "ends_on": "2026-06-12",
       "status": "held",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
-      "sort_order": 2,
-      "summary": "6月2日から12日まで開催。公式お知らせでは報告2件・条例4件・予算2件・同意14件の計22件が上程されました。一般質問は6月3日に7人が行い、答弁要旨は『広報さかほぎ』2026年8月号の議会だより第197号に基づきます。議案名・議決結果の全件は同号の議案一覧ページが画像中心でテキスト抽出できず、転記待ちのため、確認できた題名以外は未確認として収録しています。なお公式お知らせは一般会計補正予算を「第1号」と記しますが、5月臨時会で第1号が可決済みであり、議会だよりでは第2号とされるため第2号として収録しました。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。"
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
+      "sort_order": 1,
+      "summary": "令和8年度の流れ：6月定例会（第3回）、9月定例会、12月定例会と続き、令和9年3月定例会が開催予定です。なお、9月・12月定例会の議案一覧・審議結果は、2026年12月28日時点で公式議会だより・公式ページのテキスト取得では確認できておらず、確認できた範囲（included-so-far）で収録しています。 6月定例会は2026年6月2日から6月12日までの11日間開催され、6月12日に一般質問（6人・11件）が行われました。富加町農業委員会委員の任命14件に同意したほか、専決処分承認2件、条例2件、工事請負契約1件、財産取得1件、予算2件、報告2件を収録しています。議案第28号「令和8年度富加町一般会計補正予算（第1号）」への修正動議は賛成2・反対5で否決され、原案は賛成5・反対2で原案可決となりました。その他の案件はいずれも全員一致で承認・可決・同意されました。答弁要旨は富加町議会だよりNo.202（2026年8月号）「町政Q&A」に基づきます。議員別賛否は、賛否が分かれた案件について議会だよりで公表されています（議長は採決に加わりません）。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第3回坂祝町議会定例会（9月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-09-03",
-      "ends_on": "2026-09-15",
-      "status": "held",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "sort_order": 3,
-      "summary": "9月3日から15日まで開催。公式お知らせでは条例7件・予算5件・決算認定6件・その他（同意を含む）3件の計21件が上程されました。一般質問は9月4日に8人が行いました。議案名・議決結果の全件と答弁要旨は、掲載号の特定と転記が済んでいないため、確認できた題名以外は未確認、一般質問は通告のみとして収録しています。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。"
-    },
-    {
-      "id": "r8-december",
-      "name": "令和8年第4回坂祝町議会定例会（12月定例会）",
+      "name": "令和8年9月定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "held",
-      "source_url": "https://www.town.sakahogi.gifu.jp/",
-      "sort_order": 4,
-      "summary": "12月定例会は開催されましたが、公式サイトで会期日程・上程議案・一般質問の通告を確認できていないため、議案と一般質問は未収録です。議会だより掲載号（令和9年2月号見込み）で議案と審議結果、答弁要旨が公表される見込みです。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。"
+      "source_url": "https://www.town.tomika.gifu.jp/chosei/gikai/",
+      "sort_order": 2,
+      "summary": "令和8年度の流れ：6月定例会（第3回）、9月定例会、12月定例会と続き、令和9年3月定例会が開催予定です。なお、9月・12月定例会の議案一覧・審議結果は、2026年12月28日時点で公式議会だより・公式ページのテキスト取得では確認できておらず、確認できた範囲（included-so-far）で収録しています。 9月定例会については、回次・会期日程・議案一覧・一般質問・審議結果を公式資料で確認できていません（議会だよりNo.203に当たる号も公式サイト検索で発見できませんでした）。未公表と断定できる状態ではなく、公式資料の確認・転記待ちのため、この会期の議案・一般質問は未収録です。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年12月定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "held",
+      "source_url": "https://www.town.tomika.gifu.jp/docs/3275656.html",
+      "sort_order": 3,
+      "summary": "令和8年度の流れ：6月定例会（第3回）、9月定例会、12月定例会と続き、令和9年3月定例会が開催予定です。なお、9月・12月定例会の議案一覧・審議結果は、2026年12月28日時点で公式議会だより・公式ページのテキスト取得では確認できておらず、確認できた範囲（included-so-far）で収録しています。 12月定例会は、公式ページで2026年12月11日に一般質問（6人、全員一問一答方式）が行われることが公表されています。開会日・閉会日・回次・議案一覧・審議結果・答弁要旨は公式資料で確認できていないため、一般質問は通告段階（notice_only）として収録し、議案は未収録です。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年坂祝町議会定例会（3月定例会）",
+      "name": "令和9年3月定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.sakahogi.gifu.jp/",
-      "sort_order": 5,
-      "summary": "定例会は年4回（3月・6月・9月・12月）開催されるため、次回は令和9年3月定例会の開催予定です。会期日程・議案・一般質問は公式サイトで未公表です。"
+      "source_url": "https://www.town.tomika.gifu.jp/chosei/gikai/",
+      "sort_order": 4,
+      "summary": "開催予定です。日程・議案・質問者は公式資料で未公表のため、資料は入れていません。"
     }
   ],
   "bills": [
     {
-      "id": "sakahogi-r8-may-extra-01",
-      "session_id": "r8-may-extra",
-      "number_label": "承認第5号",
+      "id": "tomika-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "番号は公式議会だよりで未掲載",
       "kind": "専決処分",
-      "title": "専決処分の承認を求めることについて（坂祝町税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf",
+      "title": "専決処分の承認について（富加町税条例の一部を改正する条例）",
+      "result": "原案承認",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "sakahogi-r8-may-extra-02",
-      "session_id": "r8-may-extra",
-      "number_label": "承認第6号",
+      "id": "tomika-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "番号は公式議会だよりで未掲載",
       "kind": "専決処分",
-      "title": "専決処分の承認を求めることについて（坂祝町国民健康保険税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf",
+      "title": "専決処分の承認について（富加町国民健康保険税条例の一部を改正する条例）",
+      "result": "原案承認",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "sakahogi-r8-may-extra-03",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第18号",
-      "kind": "予算",
-      "title": "令和8年度坂祝町一般会計補正予算（第1号）について",
-      "result": "可決",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf",
+      "id": "tomika-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町長期継続契約を締結することができる契約に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "sakahogi-r8-may-extra-04",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第19号",
-      "kind": "その他",
-      "title": "財産の取得について（坂祝小中学校GIGAスクール端末（iPad）整備、取得価格45,429,450円）",
-      "result": "可決",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf",
+      "id": "tomika-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町印鑑条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "sakahogi-r8-may-extra-05",
-      "session_id": "r8-may-extra",
-      "number_label": "同意第3号",
-      "kind": "同意",
-      "title": "坂祝町固定資産評価審査委員会の委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf",
+      "id": "tomika-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（富加小学校屋内運動場空調設備設置工事）",
+      "result": "原案可決",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "sakahogi-r8-june-01",
+      "id": "tomika-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "番号未確認（報告案件）",
-      "kind": "報告",
-      "title": "令和7年度坂祝町一般会計繰越明許費繰越計算書の報告について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "sakahogi-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "番号未確認（報告案件）",
-      "kind": "報告",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "sakahogi-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "番号未確認（条例案件）",
-      "kind": "条例",
-      "title": "坂祝町職員の給与に関する条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "sakahogi-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "番号未確認（条例案件）",
-      "kind": "条例",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "sakahogi-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "番号未確認（条例案件）",
-      "kind": "条例",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "sakahogi-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "番号未確認（条例案件）",
-      "kind": "条例",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "財産の取得について（事務用ノートパソコン21台）",
+      "result": "原案可決",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "sakahogi-r8-june-07",
+      "id": "tomika-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "番号未確認（予算案件）",
-      "kind": "予算",
-      "title": "令和8年度坂祝町一般会計補正予算（第2号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
+      "number_label": "議案第28号",
+      "kind": "議案",
+      "title": "令和8年度富加町一般会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "sakahogi-r8-june-08",
+      "id": "tomika-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "番号未確認（予算案件）",
-      "kind": "予算",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "令和8年度富加町下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "sakahogi-r8-june-09",
+      "id": "tomika-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "坂祝町農業委員会委員の任命につき同意を求めることについて",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "報告",
+      "title": "令和7年度一般会計繰越明許費繰越計算書について",
+      "result": "報告",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "sakahogi-r8-june-10",
+      "id": "tomika-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "報告",
+      "title": "令和7年度水道事業会計予算繰越計算書について",
+      "result": "報告",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "sakahogi-r8-june-11",
+      "id": "tomika-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（井戸章）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "sakahogi-r8-june-12",
+      "id": "tomika-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（川村秀之）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "sakahogi-r8-june-13",
+      "id": "tomika-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（新美惠美）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "sakahogi-r8-june-14",
+      "id": "tomika-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（足立典生）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "sakahogi-r8-june-15",
+      "id": "tomika-r8-june-15",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（足立美吉）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "sakahogi-r8-june-16",
+      "id": "tomika-r8-june-16",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（福田定道）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "sakahogi-r8-june-17",
+      "id": "tomika-r8-june-17",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（石原剛）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "sakahogi-r8-june-18",
+      "id": "tomika-r8-june-18",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（板津德次）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "sakahogi-r8-june-19",
+      "id": "tomika-r8-june-19",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（髙井宣彰）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "sakahogi-r8-june-20",
+      "id": "tomika-r8-june-20",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（河野奈央子）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "sakahogi-r8-june-21",
+      "id": "tomika-r8-june-21",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（佐藤貞男）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "sakahogi-r8-june-22",
+      "id": "tomika-r8-june-22",
       "session_id": "r8-june",
-      "number_label": "番号未確認（同意案件）",
-      "kind": "同意",
-      "title": "（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（西部秀之）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "sakahogi-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（条例案件）",
-      "kind": "条例",
-      "title": "書面掲示規制の見直しに伴う関係条例の整備に関する条例の制定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "id": "tomika-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（木澤忠和）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
-      "sort_order": 1
+      "sort_order": 23
     },
     {
-      "id": "sakahogi-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（条例案件）",
-      "kind": "条例",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "id": "tomika-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "番号は公式議会だよりで未掲載",
+      "kind": "議案",
+      "title": "富加町農業委員会委員の任命について（川崎伸泰）",
+      "result": "同意",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "sakahogi-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（条例案件）",
-      "kind": "条例",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "sakahogi-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（条例案件）",
-      "kind": "条例",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "sakahogi-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（条例案件）",
-      "kind": "条例",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "sakahogi-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（条例案件）",
-      "kind": "条例",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "sakahogi-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（条例案件）",
-      "kind": "条例",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "sakahogi-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（予算案件）",
-      "kind": "予算",
-      "title": "令和8年度坂祝町一般会計補正予算（第3号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/04_00.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "sakahogi-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（予算案件）",
-      "kind": "予算",
-      "title": "令和8年度坂祝町国民健康保険特別会計補正予算（第1号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/04_01.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "sakahogi-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（予算案件）",
-      "kind": "予算",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "sakahogi-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（予算案件）",
-      "kind": "予算",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "sakahogi-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（予算案件）",
-      "kind": "予算",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "sakahogi-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（決算認定）",
-      "kind": "決算認定",
-      "title": "令和7年度坂祝町一般会計歳入歳出決算の認定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "sakahogi-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（決算認定案件）",
-      "kind": "決算認定",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "sakahogi-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（決算認定案件）",
-      "kind": "決算認定",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "sakahogi-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（決算認定案件）",
-      "kind": "決算認定",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "sakahogi-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（決算認定案件）",
-      "kind": "決算認定",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "sakahogi-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（決算認定案件）",
-      "kind": "決算認定",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "sakahogi-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（その他案件）",
-      "kind": "その他",
-      "title": "町道の路線の認定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "sakahogi-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（その他案件）",
-      "kind": "その他",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "sakahogi-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "番号未確認（その他案件）",
-      "kind": "その他",
-      "title": "（題名未確認：議案名・番号の転記待ち）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
+      "sort_order": 24
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "sakahogi-r8-may-extra-01",
+      "bill_id": "tomika-r8-june-01",
       "level": "normal",
-      "summary": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された承認第5号「専決処分の承認を求めることについて（坂祝町税条例の一部を改正する条例）」です。議決結果は「承認」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された承認第5号「専決処分の承認を求めることについて（坂祝町税条例の一部を改正する条例）」です。議決結果は「承認」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf"
+      "summary": "「専決処分の承認について（富加町税条例の一部を改正する条例）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案承認」です。地方税法等改正に伴う軽自動車税環境性能割の廃止、個人住民税の公的年金等受給者の扶養親族等申告書提出義務範囲の見直し等です。全員一致で承認されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「専決処分の承認について（富加町税条例の一部を改正する条例）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案承認」です。地方税法等改正に伴う軽自動車税環境性能割の廃止、個人住民税の公的年金等受給者の扶養親族等申告書提出義務範囲の見直し等です。全員一致で承認されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-may-extra-02",
+      "bill_id": "tomika-r8-june-02",
       "level": "normal",
-      "summary": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された承認第6号「専決処分の承認を求めることについて（坂祝町国民健康保険税条例の一部を改正する条例）」です。議決結果は「承認」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された承認第6号「専決処分の承認を求めることについて（坂祝町国民健康保険税条例の一部を改正する条例）」です。議決結果は「承認」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf"
+      "summary": "「専決処分の承認について（富加町国民健康保険税条例の一部を改正する条例）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案承認」です。課税限度額の引上げ、軽減措置の所得判定基準の改定、子ども・子育て支援金の創設に伴う税率設定等です。全員一致で承認されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「専決処分の承認について（富加町国民健康保険税条例の一部を改正する条例）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案承認」です。課税限度額の引上げ、軽減措置の所得判定基準の改定、子ども・子育て支援金の創設に伴う税率設定等です。全員一致で承認されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-may-extra-03",
+      "bill_id": "tomika-r8-june-03",
       "level": "normal",
-      "summary": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された議案第18号「令和8年度坂祝町一般会計補正予算（第1号）について」です。議決結果は「可決」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された議案第18号「令和8年度坂祝町一般会計補正予算（第1号）について」です。議決結果は「可決」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf"
+      "summary": "「富加町長期継続契約を締結することができる契約に関する条例の一部を改正する条例について」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案可決」です。一日も欠かせない物品の借入れ・役務提供契約について、長期継続契約の対象を拡大するものです。全員一致で可決されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町長期継続契約を締結することができる契約に関する条例の一部を改正する条例について」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案可決」です。一日も欠かせない物品の借入れ・役務提供契約について、長期継続契約の対象を拡大するものです。全員一致で可決されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-may-extra-04",
+      "bill_id": "tomika-r8-june-04",
       "level": "normal",
-      "summary": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された議案第19号「財産の取得について（坂祝小中学校GIGAスクール端末（iPad）整備、取得価格45,429,450円）」です。議決結果は「可決」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された議案第19号「財産の取得について（坂祝小中学校GIGAスクール端末（iPad）整備、取得価格45,429,450円）」です。議決結果は「可決」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf"
+      "summary": "「富加町印鑑条例の一部を改正する条例について」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案可決」です。在留カードと個人番号カードの一体化に伴い、新たな特定在留カードによるコンビニ交付に対応するものです。全員一致で可決されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町印鑑条例の一部を改正する条例について」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案可決」です。在留カードと個人番号カードの一体化に伴い、新たな特定在留カードによるコンビニ交付に対応するものです。全員一致で可決されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-may-extra-05",
+      "bill_id": "tomika-r8-june-05",
       "level": "normal",
-      "summary": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された同意第3号「坂祝町固定資産評価審査委員会の委員の選任につき同意を求めることについて」です。議決結果は「同意」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第1回坂祝町議会臨時会（5月臨時会）に上程された同意第3号「坂祝町固定資産評価審査委員会の委員の選任につき同意を求めることについて」です。議決結果は「同意」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/02_00.pdf"
+      "summary": "「工事請負契約の締結について（富加小学校屋内運動場空調設備設置工事）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案可決」です。契約金額は5,347万1千円です。全員一致で可決されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「工事請負契約の締結について（富加小学校屋内運動場空調設備設置工事）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案可決」です。契約金額は5,347万1千円です。全員一致で可決されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-01",
+      "bill_id": "tomika-r8-june-06",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（報告案件）「令和7年度坂祝町一般会計繰越明許費繰越計算書の報告について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（報告案件）「令和7年度坂祝町一般会計繰越明許費繰越計算書の報告について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「財産の取得について（事務用ノートパソコン21台）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案可決」です。取得金額は840万9千5百円です。全員一致で可決されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「財産の取得について（事務用ノートパソコン21台）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案可決」です。取得金額は840万9千5百円です。全員一致で可決されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-02",
+      "bill_id": "tomika-r8-june-07",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（報告案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（報告案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「令和8年度富加町一般会計補正予算（第1号）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に議案第28号として掲載されています。結果は「原案可決」です。補正額1,161万6千円、総額37億8,761万6千円。骨格予算だった当初予算に、道の駅駐車場拡充整備実施設計委託、中学校入学祝金、長良川鉄道高校通学支援、住宅リフォーム補助の4事業を追加しました。木村康夫議員が道の駅駐車場拡充整備実施設計委託847万円を減額する修正動議を提出し、修正案は賛成2・反対5で否決、原案は賛成5・反対2で可決されました。修正案への賛成討論は井戸亨議員、反対討論は佐曽利敏議員、原案への反対討論は木村康夫議員、賛成討論は山田直行議員が行いました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「令和8年度富加町一般会計補正予算（第1号）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に議案第28号として掲載されています。結果は「原案可決」です。補正額1,161万6千円、総額37億8,761万6千円。骨格予算だった当初予算に、道の駅駐車場拡充整備実施設計委託、中学校入学祝金、長良川鉄道高校通学支援、住宅リフォーム補助の4事業を追加しました。木村康夫議員が道の駅駐車場拡充整備実施設計委託847万円を減額する修正動議を提出し、修正案は賛成2・反対5で否決、原案は賛成5・反対2で可決されました。修正案への賛成討論は井戸亨議員、反対討論は佐曽利敏議員、原案への反対討論は木村康夫議員、賛成討論は山田直行議員が行いました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-03",
+      "bill_id": "tomika-r8-june-08",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「坂祝町職員の給与に関する条例の一部を改正する条例について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「坂祝町職員の給与に関する条例の一部を改正する条例について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「令和8年度富加町下水道事業会計補正予算（第1号）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案可決」です。資本的支出の補正額は▲5,520万円、総額1億7,301万5千円。浄化センター撹拌機更新工事が13か月・2か年かかるため債務負担行為を行い、令和9年度限度額まで減額補正するものです。全員一致で可決されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「令和8年度富加町下水道事業会計補正予算（第1号）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「原案可決」です。資本的支出の補正額は▲5,520万円、総額1億7,301万5千円。浄化センター撹拌機更新工事が13か月・2か年かかるため債務負担行為を行い、令和9年度限度額まで減額補正するものです。全員一致で可決されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-04",
+      "bill_id": "tomika-r8-june-09",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「令和7年度一般会計繰越明許費繰越計算書について」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「報告」です。総務費等5事業、総額7,134万3千4百円を令和8年度へ繰り越したものです。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「令和7年度一般会計繰越明許費繰越計算書について」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「報告」です。総務費等5事業、総額7,134万3千4百円を令和8年度へ繰り越したものです。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-05",
+      "bill_id": "tomika-r8-june-10",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「令和7年度水道事業会計予算繰越計算書について」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「報告」です。3事業、総額9,190万4千円を令和8年度へ繰り越したものです。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「令和7年度水道事業会計予算繰越計算書について」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「報告」です。3事業、総額9,190万4千円を令和8年度へ繰り越したものです。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-06",
+      "bill_id": "tomika-r8-june-11",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「富加町農業委員会委員の任命について（井戸章）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（井戸章）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-07",
+      "bill_id": "tomika-r8-june-12",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（予算案件）「令和8年度坂祝町一般会計補正予算（第2号）について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（予算案件）「令和8年度坂祝町一般会計補正予算（第2号）について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf"
+      "summary": "「富加町農業委員会委員の任命について（川村秀之）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（川村秀之）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-08",
+      "bill_id": "tomika-r8-june-13",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「富加町農業委員会委員の任命について（新美惠美）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（新美惠美）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-09",
+      "bill_id": "tomika-r8-june-14",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「坂祝町農業委員会委員の任命につき同意を求めることについて」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「坂祝町農業委員会委員の任命につき同意を求めることについて」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「富加町農業委員会委員の任命について（足立典生）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（足立典生）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-10",
+      "bill_id": "tomika-r8-june-15",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「富加町農業委員会委員の任命について（足立美吉）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（足立美吉）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-11",
+      "bill_id": "tomika-r8-june-16",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「富加町農業委員会委員の任命について（福田定道）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（福田定道）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-12",
+      "bill_id": "tomika-r8-june-17",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「富加町農業委員会委員の任命について（石原剛）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（石原剛）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-13",
+      "bill_id": "tomika-r8-june-18",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「富加町農業委員会委員の任命について（板津德次）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（板津德次）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-14",
+      "bill_id": "tomika-r8-june-19",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「富加町農業委員会委員の任命について（髙井宣彰）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（髙井宣彰）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-15",
+      "bill_id": "tomika-r8-june-20",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「富加町農業委員会委員の任命について（河野奈央子）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（河野奈央子）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-16",
+      "bill_id": "tomika-r8-june-21",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「富加町農業委員会委員の任命について（佐藤貞男）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（佐藤貞男）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-17",
+      "bill_id": "tomika-r8-june-22",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「富加町農業委員会委員の任命について（西部秀之）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（西部秀之）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-18",
+      "bill_id": "tomika-r8-june-23",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
+      "summary": "「富加町農業委員会委員の任命について（木澤忠和）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（木澤忠和）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
-      "bill_id": "sakahogi-r8-june-19",
+      "bill_id": "tomika-r8-june-24",
       "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-june-20",
-      "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-june-21",
-      "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-june-22",
-      "level": "normal",
-      "summary": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第2回坂祝町議会定例会（6月定例会）に上程された番号未確認（同意案件）「（題名未確認：農業委員会委員の任命ほか同意案件の議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/05/坂祝町議会6月定例会のお知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-01",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「書面掲示規制の見直しに伴う関係条例の整備に関する条例の制定について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「書面掲示規制の見直しに伴う関係条例の整備に関する条例の制定について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-02",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-03",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-04",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-05",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-06",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-07",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（条例案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-08",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「令和8年度坂祝町一般会計補正予算（第3号）について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「令和8年度坂祝町一般会計補正予算（第3号）について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/04_00.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-09",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「令和8年度坂祝町国民健康保険特別会計補正予算（第1号）について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「令和8年度坂祝町国民健康保険特別会計補正予算（第1号）について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/regular/2026/04_01.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-10",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-11",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-12",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（予算案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-13",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定）「令和7年度坂祝町一般会計歳入歳出決算の認定について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定）「令和7年度坂祝町一般会計歳入歳出決算の認定について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-14",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-15",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-16",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-17",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-18",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（決算認定案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-19",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（その他案件）「町道の路線の認定について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（その他案件）「町道の路線の認定について」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-20",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（その他案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（その他案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
-    },
-    {
-      "bill_id": "sakahogi-r8-september-21",
-      "level": "normal",
-      "summary": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（その他案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "body": "令和8年第3回坂祝町議会定例会（9月定例会）に上程された番号未確認（その他案件）「（題名未確認：議案名・番号の転記待ち）」です。議決結果は「結果は公式サイトで未公表」です。出典は坂祝町公式サイトの公式資料です。議員別賛否は、賛否が分かれた議案について議会だよりに掲載される運用です。",
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf"
+      "summary": "「富加町農業委員会委員の任命について（川崎伸泰）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "body": "「富加町農業委員会委員の任命について（川崎伸泰）」は、令和8年第3回富加町議会定例会（6月定例会）の公式資料（富加町議会だよりNo.202）に番号は公式議会だよりで未掲載として掲載されています。結果は「同意」です。農業委員の任期満了に伴う任命で、14名全員について全会一致で同意されました。公式資料（富加町公式ホームページ）に基づきます。議員別賛否は、賛否が分かれた案件について富加町議会だよりNo.202で公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "林俊太",
+      "member_name": "木村康夫",
       "faction": null,
       "topics": [
-        "生活圏における野生動物対策と、自然環境・地域安全の両立について"
+        "道の駅駐車場拡張について"
       ],
-      "answer_summary": "防護柵や緩衝帯の整備には地域の協力と環境意識が不可欠と答弁。学校周辺の目撃情報は「すぐーる」で共有し、学校・警察・猟友会と連携する。野生動物対策は地域全体の課題として、関係機関の連携、環境整備、啓発を強めるとした。",
+      "answer_summary": "令和2年度基本構想では現行39台に対し31台不足と試算し、令和6年アンケートでも駐車場不足・拡張希望・満車で利用を諦めた回答が各約34〜40％ありました。指定管理者・出荷団体からも満車や無断駐車の問題が示され、安全性・利便性のため拡充が必要と判断したと答えました。エリアマネジメント構想は当面個別推進とし、将来の施設整備で無駄が出ないよう当面は緑地等に留めます。指定管理料は駅長人件費・共用部空調費が含まれるようになったため増えており、駐車場拡張で縮小しないと答えました（議会だよりNo.202）。",
       "notice_only": false,
-      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "佐藤猛",
+      "member_name": "山田直行",
       "faction": null,
       "topics": [
-        "町道などの愛称命名について",
-        "サイクリングロードについて"
+        "町の財政について",
+        "当初予算について"
       ],
-      "answer_summary": "道路の愛称は地域への愛着や観光振興につながり、住民・児童生徒の参加が望ましいとして、先進自治体を調べ主要路線での実施を検討すると答弁。木曽川サイクリングロードの協議会に参加しており、日本ラインロマンチック街道を含む路線の案内・安全対策を進め、川や岩屋観音、森林の資源を生かして交流人口を増やすとした。",
+      "answer_summary": "財政調整基金は2026年5月末で14億3,620万3千円、11基金合計20億968万1千円を普通預金・定期預金・国債／地方債等で運用し、大きな変更予定はないと答えました。元本割れ回避が原則で株式売買の予定はありません。当初予算は小学校体育館空調、町道稲荷・北野線等へ重点配分し、骨格予算分は6月補正で4事業を追加しました。町長は子育てしやすく安心安全な町を住民と作りたいと述べました（議会だよりNo.202）。",
       "notice_only": false,
-      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "松田賢治",
+      "member_name": "林由香里",
       "faction": null,
       "topics": [
-        "保育士等の待遇改善と「こども未来戦略方針」について",
-        "「子どもの権利」の周知・啓発の継続的な取組について",
-        "「坂祝町こどもの権利に関する条例」の具体化と子どもの権利宣言について"
+        "町小学校通学時の熱中症対策について",
+        "放課後児童クラブについて",
+        "消防団の今後について"
       ],
-      "answer_summary": "保育園・こども園の職員配置は運営法人の中で適正に行われており、町として状況を確認し質の高い保育を支援すると答弁。子どもの権利の啓発は継続が必要で、提案のあった特別な日の設定など効果的な取組を検討する。町独自の宣言は作らず、予定する「ゆるトーク」や先進自治体の対話の仕組みを生かして、子どもが意見を表明できる機会を制度化するとした。",
+      "answer_summary": "冷凍庫導入は電源・設置場所・衛生管理・教職員負担を踏まえ検討継続とし、下校時は健康観察と水分補給指導を行い、水筒不足時は水道水を補給すると答えました。自動車送迎は体力低下やスクールバス基準等を踏まえ継続検討としました。放課後児童クラブは屋外和式トイレを洋式化予定で、支援員報酬は近隣同程度、不足時間帯向けに募集し、令和10年度以降の定員超過の可能性には児童センター空き教室の活用を検討すると答えました。消防団詰所の統一は資材・人件費高騰で一時見送り、規模見直しや既存施設活用を検討し、上羽生班は現施設の使用を継続すると答えました（議会だよりNo.202）。",
       "notice_only": false,
-      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "宮内聰樹",
+      "member_name": "森利和",
       "faction": null,
       "topics": [
-        "ボランティア募集方法について",
-        "みのかも定住自立圏第4次共生ビジョンについて"
+        "渡邉町長が町長として実現したいことについて",
+        "町における議員のなり手不足解消対策について"
       ],
-      "answer_summary": "「ゆるトーク」や町公式LINEの若者向け情報、コミュニティ・スクールや社会福祉協議会との連携で、若者が企画・運営に関わる機会を広げ、長期的なつながりやUターンにつなげると答弁。定住自立圏の連携は行政の効率化、圏域を越えた交流、自治体間の調整に効果があったとし、今後5年は限られた職員数でサービスを維持・向上させ、資源を有効に使うとした。",
+      "answer_summary": "町長は6つの柱を挙げ、最重要は子育て支援・教育充実だと述べました。議員のなり手不足対策は立候補しやすい環境、待遇改善、議会活動支援が軸で、情報公開と住民が当事者意識を持つ場づくりを進めると答えました。議員になってほしいのは富加町を想い、富加町が好きな人だと述べました（議会だよりNo.202）。",
       "notice_only": false,
-      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "兼松雄司",
+      "member_name": "井戸亨",
       "faction": null,
       "topics": [
-        "不登校支援について"
+        "富加町の定年・役職定年・再任用について",
+        "特殊詐欺被害対策について"
       ],
-      "answer_summary": "不登校の割合は全国より低く、担任だけでなく複数の職員で生徒指導に当たっていると答弁。中学校の複数担任制は検討できるが十分な準備が必要とした。中学校の教育支援センターは利用者が複数いて登校や進路で成果がある一方、長期・固定化が課題。小学校に新設した支援センターは専任相談員を置き生徒指導担当と連携しており、情報共有と行事参加への支援を進めるとした。",
+      "answer_summary": "定年は条例上65歳だが段階引上げ中で現在62歳、役職定年は昇進機会確保と組織の新陳代謝が目的で、60歳到達後の給料は原則7割と答えました。特例任用は組織運営上特に必要な場合の例外で、副町長不在下の継続性確保のため参事を特例任用したと説明しました。特殊詐欺対策はホームページ・チラシ、番号表示や国際電話着信停止の案内、警察相談の呼びかけ、1市3町の広域消費生活相談室で対応すると答えました（議会だよりNo.202）。",
       "notice_only": false,
-      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "林重光",
+      "member_name": "酒井一弘",
       "faction": null,
       "topics": [
-        "令和8年4月道路交通法（自転車の交通反則通告制度導入）に伴う町民生活への影響と坂祝町の対応について"
+        "総務省決算カードに記載の令和6年度決算額について"
       ],
-      "answer_summary": "令和8年1月に町民へメールで周知し、県の対象である中学3年生を坂祝中学校の全学年と保護者に広げ、「すぐーる」などで3回通知したと答弁した。",
+      "answer_summary": "町の決算書と総務省決算カードの差695万2千円は整理方法の違いで、地域包括支援センター介護予防サービス計画作成費241万3千円と県後期高齢者医療広域連合派遣職員人件費453万9千円が決算統計上は公営事業会計として除かれるためと答えました。目的別歳出の差も統計基準による経費再分類が理由と説明しました（議会だよりNo.202）。",
       "notice_only": false,
-      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-june",
-      "member_name": "三品美紀",
+      "session_id": "r8-december",
+      "member_name": "森利和",
       "faction": null,
       "topics": [
-        "マンホールポンプ場におけるトラブルについて",
-        "空き家対策について"
-      ],
-      "answer_summary": "令和7年度のマンホールポンプの警報は104件で、繊維類や紙おむつなどが原因と答弁。粉砕型ポンプ（スマッシュポンプ）を認識しており、更新時に費用対効果を比べるとした。空き家バンクの登録は現在0件で、活用が地域活性化や移住につながるため、周知と所有者への働きかけを優先して登録を増やすとした。",
-      "notice_only": false,
-      "source_url": "https://www.town.sakahogi.gifu.jp/kouhou/k2608/260811.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "佐藤猛",
-      "faction": null,
-      "topics": [
-        "坂祝町指定文化財の保存・管理と活用について"
+        "国史跡夕田墳墓群を核とした富加町歴史周遊観光振興事業について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_url": "https://www.town.tomika.gifu.jp/docs/3275656.html",
       "sort_order": 1
     },
     {
-      "session_id": "r8-september",
-      "member_name": "宮内聰樹",
+      "session_id": "r8-december",
+      "member_name": "山田直行",
       "faction": null,
       "topics": [
-        "ごみの分別収集の進展について"
+        "ゴミの削減について",
+        "自然災害の対応策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_url": "https://www.town.tomika.gifu.jp/docs/3275656.html",
       "sort_order": 2
     },
     {
-      "session_id": "r8-september",
-      "member_name": "三品幸範",
+      "session_id": "r8-december",
+      "member_name": "木村康夫",
       "faction": null,
       "topics": [
-        "まちの道路や水道をこれからどう守っていくかについて"
+        "令和9年度予算編成の基本方針について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_url": "https://www.town.tomika.gifu.jp/docs/3275656.html",
       "sort_order": 3
     },
     {
-      "session_id": "r8-september",
-      "member_name": "兼松雄司",
+      "session_id": "r8-december",
+      "member_name": "酒井一弘",
       "faction": null,
       "topics": [
-        "パブリックコメント制度の実効性向上について"
+        "ふるさと納税寄付金について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_url": "https://www.town.tomika.gifu.jp/docs/3275656.html",
       "sort_order": 4
     },
     {
-      "session_id": "r8-september",
-      "member_name": "林重光",
+      "session_id": "r8-december",
+      "member_name": "井戸亨",
       "faction": null,
       "topics": [
-        "災害時における人的受援計画の実行性と必要人員の事前把握について"
+        "役場職員採用について",
+        "広報TOMIKA結び 町長のコラムについて",
+        "電子投票について",
+        "道の駅駐車場拡張計画について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_url": "https://www.town.tomika.gifu.jp/docs/3275656.html",
       "sort_order": 5
     },
     {
-      "session_id": "r8-september",
-      "member_name": "松田賢治",
+      "session_id": "r8-december",
+      "member_name": "林由香里",
       "faction": null,
       "topics": [
-        "身寄りのない高齢者の包括支援体制の強化と、介護人材の確保・育成及び制度の運営について",
-        "改正農地法の施行に伴う農地管理の徹底、遊休農地対策及び農業インフラの将来計画について"
+        "子ども・高齢者・町への来訪者に対する移動支援について",
+        "富加町民まつりについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
+      "source_url": "https://www.town.tomika.gifu.jp/docs/3275656.html",
       "sort_order": 6
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "三品美紀",
-      "faction": null,
-      "topics": [
-        "犯罪の起きにくい町をつくるにはについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "林俊太",
-      "faction": null,
-      "topics": [
-        "豪雨時におけるアンダーパスの冠水事故防止対策について",
-        "「夏休みこどもマップ」の検証と今後のこどもの居場所づくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.sakahogi.gifu.jp/diary/wp-content/uploads/2026/08/お知らせ.pdf",
-      "sort_order": 8
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "三品美紀",
-      "role": "議員",
+      "name": "福田定道",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
       "seat_number": 2,
-      "name": "林俊太",
-      "role": "議員",
+      "name": "森利和",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
       "seat_number": 3,
-      "name": "佐藤猛",
-      "role": "副議長",
+      "name": "林由香里",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
       "seat_number": 4,
-      "name": "宮内聰樹",
-      "role": "議員",
+      "name": "酒井一弘",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
       "seat_number": 5,
-      "name": "三品幸範",
-      "role": "議員",
+      "name": "山田直行",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
       "seat_number": 6,
-      "name": "兼松雄司",
-      "role": "議員",
+      "name": "木村康夫",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
       "seat_number": 7,
-      "name": "林重光",
-      "role": "議員",
+      "name": "井戸亨",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     },
     {
       "seat_number": 8,
-      "name": "松田和樹",
-      "role": "議員",
+      "name": "佐曽利敏",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
-    },
-    {
-      "seat_number": 9,
-      "name": "竹内浩一",
-      "role": "議長",
-      "faction": null,
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
-    },
-    {
-      "seat_number": 10,
-      "name": "松田賢治",
-      "role": "議員",
-      "faction": null,
-      "source_url": "https://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf"
+      "source_url": "https://www.town.tomika.gifu.jp/fs/3/5/3/4/9/6/_/_____2026.8___No.202_.pdf"
     }
   ]
 }
