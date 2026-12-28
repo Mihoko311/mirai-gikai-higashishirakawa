@@ -1,949 +1,1221 @@
 {
   "sessions": [
     {
-      "id": "r8-may-extra",
-      "name": "令和8年大野町議会第2回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-05-08",
-      "ends_on": "2026-05-08",
-      "status": "held",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf",
-      "sort_order": 1,
-      "summary": "令和8年度の流れ：5月8日の第2回臨時会で議会構成を決め、6月第2回定例会、9月第3回定例会（令和7年度決算認定）と続き、12月第4回定例会分は確認日（2026年12月28日）時点で公式資料が未公表で、令和9年3月第1回定例会が開催予定です。第2回臨時会は5月8日に1日間の会期で開催し、議会構成並びに人事案件、専決処分を審議し、原案のとおり同意、承認しました。議長に野村光宣議員、副議長に国枝利樹議員が再任・就任し、監査委員に久保田かずしげ議員が選任同意されました。収録は議第34号・承第1号・承第2号の3件です。議員別賛否は公式資料で公表されていません（広報おおの2026年6月号「議会の窓」）。"
-    },
-    {
       "id": "r8-june",
-      "name": "令和8年大野町議会第2回定例会（6月定例会）",
+      "name": "令和8年池田町議会第2回定例会（6月定例会）",
       "kind": "定例会",
-      "starts_on": "2026-06-02",
-      "ends_on": "2026-06-10",
+      "starts_on": "2026-06-03",
+      "ends_on": "2026-06-12",
       "status": "held",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
+      "sort_order": 1,
+      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、10月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。6月定例会は6月3日に開会し、6月12日に一般質問、委員長報告、採決を行って閉会しました。報告・選挙・議案あわせて13件を収録し、承認・選挙・同意・可決・原案可決となりました。一般質問は5人が行い、答弁要旨は議会だよりNo.201（2026年8月1日発行）に基づきます。議員別賛否は公式サイトで公表されていません。"
+    },
+    {
+      "id": "r8-aug-rinji",
+      "name": "令和8年池田町議会第2回臨時会（8月臨時会）",
+      "kind": "臨時会",
+      "starts_on": "2026-08-03",
+      "ends_on": "2026-08-03",
+      "status": "held",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf",
       "sort_order": 2,
-      "summary": "6月2日から10日までの9日間の会期で開催し、人事案件、契約案件、条例案件、予算案件等の11議案を審議し、同意、可決しました。9日には6名の議員が一般質問をしました。収録は議第35号〜議第45号の11件と諸般の報告1件の計12件です。学校再編計画の進め方や指名競争入札の適正運用をめぐり、既存校活用案との比較検討を求める質問に対し、町は小学校1校・中学校1校への統合案が最適との判断を示しました。議員別賛否は公式資料で公表されていません（広報おおの2026年8月号「議会の窓」）。"
+      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、10月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。8月3日の臨時会では、池田温泉施設条例の全部改正、指定管理者の指定、一般会計補正予算（第4号）の3件が審議され、いずれも可決されました。6月定例会の公共施設整備検討特別委員会で報告された池田温泉の方針を受けた案件です。議員別賛否は公式サイトで公表されていません。"
     },
     {
-      "id": "r8-september",
-      "name": "令和8年大野町議会第3回定例会（9月定例会）",
+      "id": "r8-sep",
+      "name": "令和8年池田町議会第3回定例会（9月定例会）",
       "kind": "定例会",
-      "starts_on": "2026-09-01",
-      "ends_on": "2026-09-09",
+      "starts_on": "2026-09-03",
+      "ends_on": "2026-09-14",
       "status": "held",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
       "sort_order": 3,
-      "summary": "9月1日から9日までの9日間の会期で開催し、人事案件、条例改正、予算案件、決算等の18議案を審議し、同意、可決及び認定しました。8日には7名の議員が一般質問をしました。収録は議第46号〜議第58号・認第1号〜認第5号の18件に、報第1号・報第2号と諸般の報告を加えた計21件です。新設校の施設規模と整備時期、統廃合後の既存学校施設の利活用をめぐる質問に対し、町は新設を選択する理由と基本計画策定後の検討方針を示しました。議員別賛否は公式資料で公表されていません（広報おおの2026年11月号「議会の窓」）。"
+      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、10月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。9月定例会は9月3日に開会し、9月14日に一般質問、委員長報告、採決を行って閉会しました。議案・意見・認定・報告あわせて21件を収録し、令和7年度決算9件は認定されました。一般質問は4人が行い、答弁要旨は議会だよりNo.202（2026年11月1日発行）に基づきます。同号には委員会質疑の要旨と、森政郎議員の陳謝処分をめぐる損害賠償請求を棄却した岐阜地裁判決（9月16日）の報告も掲載されています。議員別賛否は公式サイトで公表されていません。"
     },
     {
-      "id": "r8-december",
-      "name": "令和8年大野町議会第4回定例会（12月定例会）",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "id": "r8-oct-rinji",
+      "name": "令和8年池田町議会第3回臨時会（10月臨時会）",
+      "kind": "臨時会",
+      "starts_on": "2026-10-21",
+      "ends_on": "2026-10-21",
       "status": "held",
-      "source_url": "https://www.town-ono.jp",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/20261021.pdf",
       "sort_order": 4,
-      "summary": "12月定例会分は、確認日（2026年12月28日）時点で議案・審議結果・一般質問を掲載した公式資料（広報おおの「議会の窓」等）が未公表のため、会期・議案・質問者は収録していません。公式資料の公表後に追加します。"
+      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、10月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。10月21日の臨時会では、令和8年度一般会計補正予算（第6号）1件が審議され、可決されました。議員別賛否は公式サイトで公表されていません。"
     },
     {
-      "id": "r9-march",
-      "name": "令和9年大野町議会第1回定例会（3月定例会・開催予定）",
+      "id": "r8-dec",
+      "name": "令和8年池田町議会第4回定例会（12月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-11",
+      "status": "held",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "sort_order": 5,
+      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、10月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。12月定例会は12月1日に開会し、12月11日に一般質問、委員長報告、採決を行って閉会しました。議案11件を収録し、原案可決・可決となりました。電子投票に関する条例（議第70号）は、9月定例会で岩谷真海議員が導入検討を質問した流れを受けたものです。一般質問は6人が行いましたが、議会だよりの12月定例会分は未発行のため、質問項目と答弁要旨は未公表です。議員別賛否は公式サイトで公表されていません。"
+    },
+    {
+      "id": "r9-mar",
+      "name": "令和9年池田町議会第1回定例会（3月定例会・開催予定）",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town-ono.jp",
-      "sort_order": 5,
-      "summary": "令和9年3月に開催予定の定例会です。日程・議案・一般質問者は確認日（2026年12月28日）時点で公式資料で未公表のため、開催予定としてのみ掲載し、資料は入れていません。"
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003504.html",
+      "sort_order": 6,
+      "summary": "令和8年度の流れ：6月定例会、8月臨時会、9月定例会（令和7年度決算認定）、10月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。令和9年3月定例会は開催予定としてのみ掲載します。日程・議案・一般質問者は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "ono-r8-may-extra-01",
-      "session_id": "r8-may-extra",
-      "number_label": "議第34号",
-      "kind": "人事",
-      "title": "大野町監査委員の選任同意について",
-      "result": "同意",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "ono-r8-may-extra-02",
-      "session_id": "r8-may-extra",
-      "number_label": "承第1号",
-      "kind": "専決処分",
-      "title": "大野町税条例の一部を改正する条例について",
-      "result": "承認",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "ono-r8-may-extra-03",
-      "session_id": "r8-may-extra",
-      "number_label": "承第2号",
-      "kind": "専決処分",
-      "title": "大野町国民健康保険税条例の一部を改正する条例について",
-      "result": "承認",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "ono-r8-june-01",
+      "id": "ikeda-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "議第35号",
-      "kind": "人事",
-      "title": "大野町固定資産評価審査委員会委員の選任同意について",
-      "result": "同意",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "ono-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "議第36号",
-      "kind": "人事",
-      "title": "大野町農業委員会委員の任命同意について",
-      "result": "同意",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "ono-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "議第37号",
-      "kind": "その他",
-      "title": "指定金融機関の指定について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "ono-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議第38号",
-      "kind": "契約",
-      "title": "大野中学校屋内運動場トイレ改修工事の請負契約の締結について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "ono-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議第39号",
-      "kind": "条例",
-      "title": "ぎふ大野ふるさと応援基金条例の一部を改正する条例について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "ono-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議第40号",
-      "kind": "条例",
-      "title": "大野町印鑑条例の一部を改正する条例について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "ono-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議第41号",
-      "kind": "条例",
-      "title": "大野町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "ono-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議第42号",
-      "kind": "条例",
-      "title": "大野町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "ono-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議第43号",
-      "kind": "条例",
-      "title": "大野町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "ono-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "議第44号",
-      "kind": "条例",
-      "title": "大野町上水道事業給水条例の一部を改正する条例について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "ono-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議第45号",
-      "kind": "予算",
-      "title": "令和8年度大野町一般会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "ono-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "諸般の報告",
+      "number_label": "報第2号",
       "kind": "報告",
-      "title": "令和7年度大野町一般会計繰越明許費繰越計算書について",
-      "result": "議決なし",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "ono-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "議第46号",
-      "kind": "人事",
-      "title": "大野町固定資産評価審査委員会委員の選任同意について",
-      "result": "同意",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "title": "専決処分事項（池田町税条例の一部を改正する条例について）の報告について",
+      "result": "承認",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "ono-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "議第47号",
-      "kind": "条例",
-      "title": "大野町監査委員条例の一部を改正する条例について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "報第3号",
+      "kind": "報告",
+      "title": "専決処分事項（池田町国民健康保険税条例の一部を改正する条例について）の報告について",
+      "result": "承認",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "ono-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "議第48号",
-      "kind": "条例",
-      "title": "大野町企業誘致事業特別会計条例について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "報第4号",
+      "kind": "報告",
+      "title": "専決処分事項（令和7年度池田町一般会計補正予算（第11号））の報告について",
+      "result": "承認",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "ono-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "議第49号",
-      "kind": "条例",
-      "title": "大野町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "報第5号",
+      "kind": "報告",
+      "title": "専決処分事項（令和8年度池田町一般会計補正予算（第2号））の報告について",
+      "result": "承認",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "ono-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "議第50号",
-      "kind": "条例",
-      "title": "大野町消防団員等公務災害補償条例の一部を改正する条例について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "選第5号",
+      "kind": "選挙",
+      "title": "揖斐郡養基小学校、養基保育所組合議会議員の選挙について",
+      "result": "選挙",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "ono-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "議第51号",
-      "kind": "条例",
-      "title": "大野町営住宅管理条例の一部を改正する条例について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "報第6号",
+      "kind": "報告",
+      "title": "令和7年度池田町一般会計繰越明許費繰越計算書について",
+      "result": "承認",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "ono-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議第52号",
-      "kind": "条例",
-      "title": "大野町上水道事業の設置等に関する条例の一部を改正する条例について",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "報第7号",
+      "kind": "報告",
+      "title": "令和7年度池田町公共下水道事業会計予算繰越計算書について",
+      "result": "承認",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "ono-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議第53号",
-      "kind": "決算",
-      "title": "令和7年度大野町上水道事業会計利益の処分及び決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議第51号",
+      "kind": "議案",
+      "title": "池田町農業委員会委員任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "ono-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議第54号",
-      "kind": "予算",
-      "title": "令和8年度大野町一般会計補正予算（第2号）",
+      "id": "ikeda-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議第52号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について",
       "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "ono-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議第55号",
-      "kind": "予算",
-      "title": "令和8年度大野町国民健康保険事業特別会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議第53号",
+      "kind": "議案",
+      "title": "池田町防災会議条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "ono-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議第56号",
-      "kind": "予算",
-      "title": "令和8年度大野町後期高齢者医療特別会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議第54号",
+      "kind": "議案",
+      "title": "池田町消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "ono-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議第57号",
-      "kind": "予算",
-      "title": "令和8年度大野町大野神戸インターチェンジ周辺まちづくり整備事業特別会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議第55号",
+      "kind": "議案",
+      "title": "池田町印鑑条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "ono-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議第58号",
-      "kind": "予算",
-      "title": "令和8年度大野町上水道事業会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議第56号",
+      "kind": "議案",
+      "title": "令和8年度池田町一般会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "ono-r8-september-14",
-      "session_id": "r8-september",
+      "id": "ikeda-r8-aug-rinji-01",
+      "session_id": "r8-aug-rinji",
+      "number_label": "議第57号",
+      "kind": "議案",
+      "title": "池田町温泉施設の設置及び管理に関する条例の全部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "ikeda-r8-aug-rinji-02",
+      "session_id": "r8-aug-rinji",
+      "number_label": "議第58号",
+      "kind": "議案",
+      "title": "指定管理者の指定について",
+      "result": "可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "ikeda-r8-aug-rinji-03",
+      "session_id": "r8-aug-rinji",
+      "number_label": "議第59号",
+      "kind": "議案",
+      "title": "令和8年度池田町一般会計補正予算（第4号）",
+      "result": "可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "ikeda-r8-sep-01",
+      "session_id": "r8-sep",
+      "number_label": "議第60号",
+      "kind": "議案",
+      "title": "池田町固定資産評価審査委員会委員選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "ikeda-r8-sep-02",
+      "session_id": "r8-sep",
+      "number_label": "意第2号",
+      "kind": "意見",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "同意",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "ikeda-r8-sep-03",
+      "session_id": "r8-sep",
+      "number_label": "議第61号",
+      "kind": "議案",
+      "title": "池田町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "ikeda-r8-sep-04",
+      "session_id": "r8-sep",
+      "number_label": "議第62号",
+      "kind": "議案",
+      "title": "池田町防災会議条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "ikeda-r8-sep-05",
+      "session_id": "r8-sep",
+      "number_label": "議第63号",
+      "kind": "議案",
+      "title": "町道の路線認定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "ikeda-r8-sep-06",
+      "session_id": "r8-sep",
+      "number_label": "議第64号",
+      "kind": "議案",
+      "title": "令和7年度池田町水道事業会計未処分利益剰余金の処分について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "ikeda-r8-sep-07",
+      "session_id": "r8-sep",
+      "number_label": "議第65号",
+      "kind": "議案",
+      "title": "池田町手数料条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "ikeda-r8-sep-08",
+      "session_id": "r8-sep",
       "number_label": "認第1号",
-      "kind": "決算",
-      "title": "令和7年度岐阜県市町村会館組合歳入歳出決算の認定について",
+      "kind": "認定",
+      "title": "令和7年度池田町一般会計歳入歳出決算の認定について",
       "result": "認定",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "ikeda-r8-sep-09",
+      "session_id": "r8-sep",
+      "number_label": "認第2号",
+      "kind": "認定",
+      "title": "令和7年度池田町国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "ikeda-r8-sep-10",
+      "session_id": "r8-sep",
+      "number_label": "認第3号",
+      "kind": "認定",
+      "title": "令和7年度池田町後期高齢者医療事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "ikeda-r8-sep-11",
+      "session_id": "r8-sep",
+      "number_label": "認第4号",
+      "kind": "認定",
+      "title": "令和7年度池田町温泉施設特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "ikeda-r8-sep-12",
+      "session_id": "r8-sep",
+      "number_label": "認第5号",
+      "kind": "認定",
+      "title": "令和7年度池田町小水力発電事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "ikeda-r8-sep-13",
+      "session_id": "r8-sep",
+      "number_label": "認第6号",
+      "kind": "認定",
+      "title": "令和7年度池田町土地取得特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "ikeda-r8-sep-14",
+      "session_id": "r8-sep",
+      "number_label": "認第7号",
+      "kind": "認定",
+      "title": "令和7年度池田町水道事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "ono-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "認第2号",
-      "kind": "決算",
-      "title": "令和7年度大野町一般会計歳入歳出決算の認定について",
+      "id": "ikeda-r8-sep-15",
+      "session_id": "r8-sep",
+      "number_label": "認第8号",
+      "kind": "認定",
+      "title": "令和7年度池田町農業集落排水事業会計決算の認定について",
       "result": "認定",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "ono-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "認第3号",
-      "kind": "決算",
-      "title": "令和7年度大野町国民健康保険事業特別会計歳入歳出決算の認定について",
+      "id": "ikeda-r8-sep-16",
+      "session_id": "r8-sep",
+      "number_label": "認第9号",
+      "kind": "認定",
+      "title": "令和7年度池田町公共下水道事業会計決算の認定について",
       "result": "認定",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "ono-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "認第4号",
-      "kind": "決算",
-      "title": "令和7年度大野町後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-sep-17",
+      "session_id": "r8-sep",
+      "number_label": "報第8号",
+      "kind": "報告",
+      "title": "令和7年度池田町健全化判断比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "ono-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "認第5号",
-      "kind": "決算",
-      "title": "令和7年度大野町大野神戸インターチェンジ周辺まちづくり整備事業特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-sep-18",
+      "session_id": "r8-sep",
+      "number_label": "報第9号",
+      "kind": "報告",
+      "title": "令和7年度池田町資金不足比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "ono-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "報第1号",
-      "kind": "報告",
-      "title": "令和7年度大野町健全化判断比率の報告について",
-      "result": "議決なし",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-sep-19",
+      "session_id": "r8-sep",
+      "number_label": "議第66号",
+      "kind": "議案",
+      "title": "令和8年度池田町一般会計補正予算（第5号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "ono-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "報第2号",
-      "kind": "報告",
-      "title": "令和7年度大野町の公営企業における資金不足比率の報告について",
-      "result": "議決なし",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-sep-20",
+      "session_id": "r8-sep",
+      "number_label": "議第67号",
+      "kind": "議案",
+      "title": "令和8年度池田町国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "ono-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "諸般の報告",
-      "kind": "報告",
-      "title": "令和7年度大野町教育委員会点検評価について",
-      "result": "議決なし",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "id": "ikeda-r8-sep-21",
+      "session_id": "r8-sep",
+      "number_label": "議第68号",
+      "kind": "議案",
+      "title": "令和8年度池田町温泉施設特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf",
       "source_is_pdf": true,
       "sort_order": 21
+    },
+    {
+      "id": "ikeda-r8-oct-rinji-01",
+      "session_id": "r8-oct-rinji",
+      "number_label": "議第69号",
+      "kind": "議案",
+      "title": "令和8年度池田町一般会計補正予算（第6号）",
+      "result": "可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/20261021.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "ikeda-r8-dec-01",
+      "session_id": "r8-dec",
+      "number_label": "議第70号",
+      "kind": "議案",
+      "title": "池田町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "ikeda-r8-dec-02",
+      "session_id": "r8-dec",
+      "number_label": "議第71号",
+      "kind": "議案",
+      "title": "池田町温泉施設の設置及び管理に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "ikeda-r8-dec-03",
+      "session_id": "r8-dec",
+      "number_label": "議第72号",
+      "kind": "議案",
+      "title": "池田町下水道条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "ikeda-r8-dec-04",
+      "session_id": "r8-dec",
+      "number_label": "議第73号",
+      "kind": "議案",
+      "title": "池田町福祉医療費助成に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "ikeda-r8-dec-05",
+      "session_id": "r8-dec",
+      "number_label": "議第74号",
+      "kind": "議案",
+      "title": "池田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "ikeda-r8-dec-06",
+      "session_id": "r8-dec",
+      "number_label": "議第75号",
+      "kind": "議案",
+      "title": "池田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "ikeda-r8-dec-07",
+      "session_id": "r8-dec",
+      "number_label": "議第76号",
+      "kind": "議案",
+      "title": "池田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "ikeda-r8-dec-08",
+      "session_id": "r8-dec",
+      "number_label": "議第77号",
+      "kind": "議案",
+      "title": "令和8年度池田町一般会計補正予算（第7号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "ikeda-r8-dec-09",
+      "session_id": "r8-dec",
+      "number_label": "議第78号",
+      "kind": "議案",
+      "title": "令和8年度池田町国民健康保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "ikeda-r8-dec-10",
+      "session_id": "r8-dec",
+      "number_label": "議第79号",
+      "kind": "議案",
+      "title": "令和8年度池田町温泉施設特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "ikeda-r8-dec-11",
+      "session_id": "r8-dec",
+      "number_label": "議第80号",
+      "kind": "議案",
+      "title": "令和8年度池田町一般会計補正予算（第8号）",
+      "result": "可決",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "ono-r8-may-extra-01",
+      "bill_id": "ikeda-r8-june-01",
       "level": "normal",
-      "summary": "「大野町監査委員の選任同意について」は、令和8年大野町議会第2回臨時会の公式資料（広報おおの「議会の窓」）に議第34号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町監査委員の選任同意について」は、令和8年大野町議会第2回臨時会の公式資料（広報おおの「議会の窓」）に議第34号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+      "summary": "「専決処分事項（池田町税条例の一部を改正する条例について）の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第2号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分事項（池田町税条例の一部を改正する条例について）の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第2号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
     },
     {
-      "bill_id": "ono-r8-may-extra-02",
+      "bill_id": "ikeda-r8-june-02",
       "level": "normal",
-      "summary": "「大野町税条例の一部を改正する条例について」は、令和8年大野町議会第2回臨時会の公式資料（広報おおの「議会の窓」）に承第1号として掲載されています。結果は「承認」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町税条例の一部を改正する条例について」は、令和8年大野町議会第2回臨時会の公式資料（広報おおの「議会の窓」）に承第1号として掲載されています。結果は「承認」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+      "summary": "「専決処分事項（池田町国民健康保険税条例の一部を改正する条例について）の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第3号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分事項（池田町国民健康保険税条例の一部を改正する条例について）の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第3号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
     },
     {
-      "bill_id": "ono-r8-may-extra-03",
+      "bill_id": "ikeda-r8-june-03",
       "level": "normal",
-      "summary": "「大野町国民健康保険税条例の一部を改正する条例について」は、令和8年大野町議会第2回臨時会の公式資料（広報おおの「議会の窓」）に承第2号として掲載されています。結果は「承認」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町国民健康保険税条例の一部を改正する条例について」は、令和8年大野町議会第2回臨時会の公式資料（広報おおの「議会の窓」）に承第2号として掲載されています。結果は「承認」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+      "summary": "「専決処分事項（令和7年度池田町一般会計補正予算（第11号））の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第4号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分事項（令和7年度池田町一般会計補正予算（第11号））の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第4号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
     },
     {
-      "bill_id": "ono-r8-june-01",
+      "bill_id": "ikeda-r8-june-04",
       "level": "normal",
-      "summary": "「大野町固定資産評価審査委員会委員の選任同意について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第35号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町固定資産評価審査委員会委員の選任同意について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第35号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+      "summary": "「専決処分事項（令和8年度池田町一般会計補正予算（第2号））の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第5号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分事項（令和8年度池田町一般会計補正予算（第2号））の報告について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第5号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
     },
     {
-      "bill_id": "ono-r8-june-02",
+      "bill_id": "ikeda-r8-june-05",
       "level": "normal",
-      "summary": "「大野町農業委員会委員の任命同意について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第36号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町農業委員会委員の任命同意について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第36号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+      "summary": "「揖斐郡養基小学校、養基保育所組合議会議員の選挙について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に選第5号として掲載されています。結果は「選挙」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「揖斐郡養基小学校、養基保育所組合議会議員の選挙について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に選第5号として掲載されています。結果は「選挙」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
     },
     {
-      "bill_id": "ono-r8-june-03",
+      "bill_id": "ikeda-r8-june-06",
       "level": "normal",
-      "summary": "「指定金融機関の指定について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第37号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「指定金融機関の指定について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第37号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+      "summary": "「令和7年度池田町一般会計繰越明許費繰越計算書について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第6号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町一般会計繰越明許費繰越計算書について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第6号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
     },
     {
-      "bill_id": "ono-r8-june-04",
+      "bill_id": "ikeda-r8-june-07",
       "level": "normal",
-      "summary": "「大野中学校屋内運動場トイレ改修工事の請負契約の締結について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第38号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野中学校屋内運動場トイレ改修工事の請負契約の締結について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第38号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+      "summary": "「令和7年度池田町公共下水道事業会計予算繰越計算書について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第7号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町公共下水道事業会計予算繰越計算書について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に報第7号として掲載されています。結果は「承認」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
     },
     {
-      "bill_id": "ono-r8-june-05",
+      "bill_id": "ikeda-r8-june-08",
       "level": "normal",
-      "summary": "「ぎふ大野ふるさと応援基金条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第39号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「ぎふ大野ふるさと応援基金条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第39号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+      "summary": "「池田町農業委員会委員任命につき同意を求めることについて」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第51号として掲載されています。結果は「同意」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町農業委員会委員任命につき同意を求めることについて」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第51号として掲載されています。結果は「同意」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
     },
     {
-      "bill_id": "ono-r8-june-06",
+      "bill_id": "ikeda-r8-june-09",
       "level": "normal",
-      "summary": "「大野町印鑑条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第40号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町印鑑条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第40号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+      "summary": "「工事請負契約の締結について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第52号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「工事請負契約の締結について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第52号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
     },
     {
-      "bill_id": "ono-r8-june-07",
+      "bill_id": "ikeda-r8-june-10",
       "level": "normal",
-      "summary": "「大野町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第41号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第41号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+      "summary": "「池田町防災会議条例の一部を改正する条例について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第53号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町防災会議条例の一部を改正する条例について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第53号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
     },
     {
-      "bill_id": "ono-r8-june-08",
+      "bill_id": "ikeda-r8-june-11",
       "level": "normal",
-      "summary": "「大野町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第42号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第42号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+      "summary": "「池田町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第54号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第54号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
     },
     {
-      "bill_id": "ono-r8-june-09",
+      "bill_id": "ikeda-r8-june-12",
       "level": "normal",
-      "summary": "「大野町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第43号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第43号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+      "summary": "「池田町印鑑条例の一部を改正する条例について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第55号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町印鑑条例の一部を改正する条例について」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第55号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
     },
     {
-      "bill_id": "ono-r8-june-10",
+      "bill_id": "ikeda-r8-june-13",
       "level": "normal",
-      "summary": "「大野町上水道事業給水条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第44号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町上水道事業給水条例の一部を改正する条例について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第44号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+      "summary": "「令和8年度池田町一般会計補正予算（第3号）」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第56号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度池田町一般会計補正予算（第3号）」は、令和8年池田町議会第2回定例会（6月定例会）の公式資料に議第56号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.6HP.pdf"
     },
     {
-      "bill_id": "ono-r8-june-11",
+      "bill_id": "ikeda-r8-aug-rinji-01",
       "level": "normal",
-      "summary": "「令和8年度大野町一般会計補正予算（第1号）」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第45号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和8年度大野町一般会計補正予算（第1号）」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に議第45号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+      "summary": "「池田町温泉施設の設置及び管理に関する条例の全部を改正する条例について」は、令和8年池田町議会第2回臨時会（8月臨時会）の公式資料に議第57号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町温泉施設の設置及び管理に関する条例の全部を改正する条例について」は、令和8年池田町議会第2回臨時会（8月臨時会）の公式資料に議第57号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf"
     },
     {
-      "bill_id": "ono-r8-june-12",
+      "bill_id": "ikeda-r8-aug-rinji-02",
       "level": "normal",
-      "summary": "「令和7年度大野町一般会計繰越明許費繰越計算書について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に諸般の報告として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和7年度大野町一般会計繰越明許費繰越計算書について」は、令和8年大野町議会第2回定例会（6月定例会）の公式資料（広報おおの「議会の窓」）に諸般の報告として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf"
+      "summary": "「指定管理者の指定について」は、令和8年池田町議会第2回臨時会（8月臨時会）の公式資料に議第58号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「指定管理者の指定について」は、令和8年池田町議会第2回臨時会（8月臨時会）の公式資料に議第58号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-01",
+      "bill_id": "ikeda-r8-aug-rinji-03",
       "level": "normal",
-      "summary": "「大野町固定資産評価審査委員会委員の選任同意について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第46号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町固定資産評価審査委員会委員の選任同意について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第46号として掲載されています。結果は「同意」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和8年度池田町一般会計補正予算（第4号）」は、令和8年池田町議会第2回臨時会（8月臨時会）の公式資料に議第59号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度池田町一般会計補正予算（第4号）」は、令和8年池田町議会第2回臨時会（8月臨時会）の公式資料に議第59号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.8.3HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-02",
+      "bill_id": "ikeda-r8-sep-01",
       "level": "normal",
-      "summary": "「大野町監査委員条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第47号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町監査委員条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第47号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「池田町固定資産評価審査委員会委員選任につき同意を求めることについて」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第60号として掲載されています。結果は「同意」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町固定資産評価審査委員会委員選任につき同意を求めることについて」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第60号として掲載されています。結果は「同意」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-03",
+      "bill_id": "ikeda-r8-sep-02",
       "level": "normal",
-      "summary": "「大野町企業誘致事業特別会計条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第48号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町企業誘致事業特別会計条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第48号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に意第2号として掲載されています。結果は「同意」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に意第2号として掲載されています。結果は「同意」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-04",
+      "bill_id": "ikeda-r8-sep-03",
       "level": "normal",
-      "summary": "「大野町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第49号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第49号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「池田町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第61号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第61号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-05",
+      "bill_id": "ikeda-r8-sep-04",
       "level": "normal",
-      "summary": "「大野町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第50号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第50号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「池田町防災会議条例の一部を改正する条例について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第62号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町防災会議条例の一部を改正する条例について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第62号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-06",
+      "bill_id": "ikeda-r8-sep-05",
       "level": "normal",
-      "summary": "「大野町営住宅管理条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第51号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町営住宅管理条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第51号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「町道の路線認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第63号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「町道の路線認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第63号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-07",
+      "bill_id": "ikeda-r8-sep-06",
       "level": "normal",
-      "summary": "「大野町上水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第52号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「大野町上水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第52号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和7年度池田町水道事業会計未処分利益剰余金の処分について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第64号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町水道事業会計未処分利益剰余金の処分について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第64号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-08",
+      "bill_id": "ikeda-r8-sep-07",
       "level": "normal",
-      "summary": "「令和7年度大野町上水道事業会計利益の処分及び決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第53号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和7年度大野町上水道事業会計利益の処分及び決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第53号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「池田町手数料条例の一部を改正する条例について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第65号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町手数料条例の一部を改正する条例について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第65号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-09",
+      "bill_id": "ikeda-r8-sep-08",
       "level": "normal",
-      "summary": "「令和8年度大野町一般会計補正予算（第2号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第54号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和8年度大野町一般会計補正予算（第2号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第54号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和7年度池田町一般会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第1号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町一般会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第1号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-10",
+      "bill_id": "ikeda-r8-sep-09",
       "level": "normal",
-      "summary": "「令和8年度大野町国民健康保険事業特別会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第55号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和8年度大野町国民健康保険事業特別会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第55号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和7年度池田町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第2号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第2号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-11",
+      "bill_id": "ikeda-r8-sep-10",
       "level": "normal",
-      "summary": "「令和8年度大野町後期高齢者医療特別会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第56号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和8年度大野町後期高齢者医療特別会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第56号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和7年度池田町後期高齢者医療事業特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第3号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町後期高齢者医療事業特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第3号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-12",
+      "bill_id": "ikeda-r8-sep-11",
       "level": "normal",
-      "summary": "「令和8年度大野町大野神戸インターチェンジ周辺まちづくり整備事業特別会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第57号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和8年度大野町大野神戸インターチェンジ周辺まちづくり整備事業特別会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第57号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和7年度池田町温泉施設特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第4号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町温泉施設特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第4号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-13",
+      "bill_id": "ikeda-r8-sep-12",
       "level": "normal",
-      "summary": "「令和8年度大野町上水道事業会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第58号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和8年度大野町上水道事業会計補正予算（第1号）」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に議第58号として掲載されています。結果は「可決」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和7年度池田町小水力発電事業特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第5号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町小水力発電事業特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第5号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-14",
+      "bill_id": "ikeda-r8-sep-13",
       "level": "normal",
-      "summary": "「令和7年度岐阜県市町村会館組合歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第1号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和7年度岐阜県市町村会館組合歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第1号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和7年度池田町土地取得特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第6号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町土地取得特別会計歳入歳出決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第6号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-15",
+      "bill_id": "ikeda-r8-sep-14",
       "level": "normal",
-      "summary": "「令和7年度大野町一般会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第2号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和7年度大野町一般会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第2号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和7年度池田町水道事業会計決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町水道事業会計決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-16",
+      "bill_id": "ikeda-r8-sep-15",
       "level": "normal",
-      "summary": "「令和7年度大野町国民健康保険事業特別会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第3号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和7年度大野町国民健康保険事業特別会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第3号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和7年度池田町農業集落排水事業会計決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町農業集落排水事業会計決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-17",
+      "bill_id": "ikeda-r8-sep-16",
       "level": "normal",
-      "summary": "「令和7年度大野町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第4号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和7年度大野町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第4号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和7年度池田町公共下水道事業会計決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町公共下水道事業会計決算の認定について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-18",
+      "bill_id": "ikeda-r8-sep-17",
       "level": "normal",
-      "summary": "「令和7年度大野町大野神戸インターチェンジ周辺まちづくり整備事業特別会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第5号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和7年度大野町大野神戸インターチェンジ周辺まちづくり整備事業特別会計歳入歳出決算の認定について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に認第5号として掲載されています。結果は「認定」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和7年度池田町健全化判断比率の報告について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に報第8号として掲載されています。結果は「報告」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町健全化判断比率の報告について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に報第8号として掲載されています。結果は「報告」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-19",
+      "bill_id": "ikeda-r8-sep-18",
       "level": "normal",
-      "summary": "「令和7年度大野町健全化判断比率の報告について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に報第1号として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和7年度大野町健全化判断比率の報告について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に報第1号として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和7年度池田町資金不足比率の報告について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に報第9号として掲載されています。結果は「報告」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度池田町資金不足比率の報告について」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に報第9号として掲載されています。結果は「報告」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-20",
+      "bill_id": "ikeda-r8-sep-19",
       "level": "normal",
-      "summary": "「令和7年度大野町の公営企業における資金不足比率の報告について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に報第2号として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和7年度大野町の公営企業における資金不足比率の報告について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に報第2号として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和8年度池田町一般会計補正予算（第5号）」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第66号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度池田町一般会計補正予算（第5号）」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第66号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
     },
     {
-      "bill_id": "ono-r8-september-21",
+      "bill_id": "ikeda-r8-sep-20",
       "level": "normal",
-      "summary": "「令和7年度大野町教育委員会点検評価について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に諸般の報告として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "body": "「令和7年度大野町教育委員会点検評価について」は、令和8年大野町議会第3回定例会（9月定例会）の公式資料（広報おおの「議会の窓」）に諸般の報告として掲載されています。結果は「議決なし」です。公式資料（大野町公式ホームページ）に基づきます。議員別賛否は公式資料で公表されていません。",
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf"
+      "summary": "「令和8年度池田町国民健康保険特別会計補正予算（第1号）」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第67号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度池田町国民健康保険特別会計補正予算（第1号）」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第67号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+    },
+    {
+      "bill_id": "ikeda-r8-sep-21",
+      "level": "normal",
+      "summary": "「令和8年度池田町温泉施設特別会計補正予算（第1号）」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度池田町温泉施設特別会計補正予算（第1号）」は、令和8年池田町議会第3回定例会（9月定例会）の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.9HP.pdf"
+    },
+    {
+      "bill_id": "ikeda-r8-oct-rinji-01",
+      "level": "normal",
+      "summary": "「令和8年度池田町一般会計補正予算（第6号）」は、令和8年池田町議会第3回臨時会（10月臨時会）の公式資料に議第69号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度池田町一般会計補正予算（第6号）」は、令和8年池田町議会第3回臨時会（10月臨時会）の公式資料に議第69号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/20261021.pdf"
+    },
+    {
+      "bill_id": "ikeda-r8-dec-01",
+      "level": "normal",
+      "summary": "「池田町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
+    },
+    {
+      "bill_id": "ikeda-r8-dec-02",
+      "level": "normal",
+      "summary": "「池田町温泉施設の設置及び管理に関する条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町温泉施設の設置及び管理に関する条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
+    },
+    {
+      "bill_id": "ikeda-r8-dec-03",
+      "level": "normal",
+      "summary": "「池田町下水道条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町下水道条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
+    },
+    {
+      "bill_id": "ikeda-r8-dec-04",
+      "level": "normal",
+      "summary": "「池田町福祉医療費助成に関する条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第73号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町福祉医療費助成に関する条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第73号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
+    },
+    {
+      "bill_id": "ikeda-r8-dec-05",
+      "level": "normal",
+      "summary": "「池田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
+    },
+    {
+      "bill_id": "ikeda-r8-dec-06",
+      "level": "normal",
+      "summary": "「池田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
+    },
+    {
+      "bill_id": "ikeda-r8-dec-07",
+      "level": "normal",
+      "summary": "「池田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第76号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「池田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第76号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
+    },
+    {
+      "bill_id": "ikeda-r8-dec-08",
+      "level": "normal",
+      "summary": "「令和8年度池田町一般会計補正予算（第7号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第77号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度池田町一般会計補正予算（第7号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第77号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
+    },
+    {
+      "bill_id": "ikeda-r8-dec-09",
+      "level": "normal",
+      "summary": "「令和8年度池田町国民健康保険特別会計補正予算（第2号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度池田町国民健康保険特別会計補正予算（第2号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
+    },
+    {
+      "bill_id": "ikeda-r8-dec-10",
+      "level": "normal",
+      "summary": "「令和8年度池田町温泉施設特別会計補正予算（第2号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度池田町温泉施設特別会計補正予算（第2号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
+    },
+    {
+      "bill_id": "ikeda-r8-dec-11",
+      "level": "normal",
+      "summary": "「令和8年度池田町一般会計補正予算（第8号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第80号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度池田町一般会計補正予算（第8号）」は、令和8年池田町議会第4回定例会（12月定例会）の公式資料に議第80号として掲載されています。結果は「可決」です。公式資料（池田町公式ホームページ「会議結果」）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3293/R8.12HP.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "長沼健治郎",
+      "member_name": "林孝英",
       "faction": null,
       "topics": [
-        "第七次総合計画における民間活力の活用について"
+        "部活動遠征時の安全確保と町の責任のある体制について",
+        "スケートボード施設の設置について"
       ],
-      "answer_summary": "行政改革大綱・財政健全化プラン・第2次公共施設等総合管理計画で官民連携の推進を掲げており、公共施設の建て替え・維持管理・運営の効率化には官民連携が有効として、事業特性や地域実情に応じた最適手法の検討と「みんなで創る学校づくりプロジェクト」でのPPP/PFI適用可能性の検討を示しました。指定管理者制度の導入検討やネーミングライツ・広告事業の導入拡大にも取り組むと答えました（広報おおの2026年8月号）。",
+      "answer_summary": "部活動の遠征や大会の送迎は顧問を含む教職員が行わず、近場の送迎は保護者が実地しているとし、県のガイドラインは公共交通機関の利用と貸切バス、保護者の送迎を基本としていると答えました。町は各クラブに運営負担金を出しており、安全・安心な活動となるよう情報共有も含め対応していくとしました。スケートボードについては、公共施設での遊びとしての利用を原則禁止している一方、スポーツとしての価値の高まりは認識しているとし、専用施設の整備は利用者確保と持続性、町民の理解と応援、予算の課題があると答えました（議会だよりNo.201）。",
       "notice_only": false,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3667/No.201.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "宇佐美みやこ",
+      "member_name": "大西照彦",
       "faction": null,
       "topics": [
-        "大野町の農業振興と次世代への継承について"
+        "自転車の交通ルールが改正され、小中学生への指導方法について",
+        "役場開庁時間の変更とセキュリティについて"
       ],
-      "answer_summary": "25年間で農家数が約56％、耕地面積が約10％減少し、担い手確保と若い世代の育成が課題としました。第3次農業基本計画に基づく新規就農支援、農地集積、販路拡大、田んぼダム推進を主要施策とし、経営開始資金や機械購入補助、サポートチームによる就農支援を示しました。今後は「大野の太鼓判」など6次産業化や道の駅等での地元農産物提供で所得向上を図ると答えました（広報おおの2026年8月号）。",
+      "answer_summary": "自転車の交通ルール改正は16歳以上が対象で、小中学生には交通安全教育や街頭指導、自転車の乗り方・交通ルールとマナーの指導・啓発を行っていると答えました。昨年度は生徒会主体で通学路の危険箇所マップを作成し、今後は実体験を元に命の大切さを学ぶ授業を開催する予定としました。役場開庁時間は令和8年4月10日から9時〜16時30分に変更され、短縮時間の来庁者は全体の11％という調査結果等を踏まえたと説明し、セキュリティは職員出入口の電子錠化や監視カメラの解像度向上を進めていると答えました（議会だよりNo.201）。",
       "notice_only": false,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3667/No.201.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "ひろせ一彦",
+      "member_name": "河野直人",
       "faction": null,
       "topics": [
-        "高齢者等支援について"
+        "展望を楽しめる散策・周遊コースの整備について（願成寺古墳群〜大津谷公園）",
+        "『宮地清流発電所』の広報・整備について"
       ],
-      "answer_summary": "独居や身寄りのない高齢者の総合相談窓口として地域包括支援センターが介護・医療・福祉など生活全般の相談に対応しているとし、既存の行政資源や専門機関ネットワークを活用してより包括的に対応できる窓口の役割を担うと答えました。見守り協定は複数の民間事業者と締結済みで、官民一体のセーフティーネットを広げるため連携先拡大へ働きかけを進めるとしました（広報おおの2026年8月号）。",
+      "answer_summary": "願成寺古墳群は7haの範囲に100基を超える古墳があり、県では最大級の古墳群として昭和44年に県の史跡に指定されていると説明し、史跡保全に支障のない範囲で歩行環境や見通しの改善、案内看板や周遊ルート情報の充実、歩道の維持管理強化に努めていくと答えました。宮地清流発電所については、現地に施設の概要や仕組みを説明したパネルの設置、既設看板の改修、紹介パンフレットの配布など広報活動に取り組んでいくと答えました（議会だよりNo.201）。",
       "notice_only": false,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3667/No.201.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "永井啓介",
+      "member_name": "森政郎",
       "faction": null,
       "topics": [
-        "学校再編計画の進め方について",
-        "指名競争入札の適正運用について"
+        "小・中学校クラブ活動等の移動手段について",
+        "クマ対策",
+        "防災ラジオと屋外防災行政無線"
       ],
-      "answer_summary": "学校再編では、外部・内部検討委員会の審議や住民アンケート、3つの再編案の比較を経て、1学年2クラス以上の規模を維持できる小学校1校・中学校1校への統合案への意見が最も多く、9年間一貫教育と新設による学習空間で最大の教育効果が得られる1校新設案が最適と判断したと答えました。2校案は参考として事業費を算出するものの方向性は大きく見直さないとしました。入札では、業者等級格付け基準の見直し、積算内訳書・工事費内訳書の提出義務化、見積徴収による町内業者の受注機会拡大を示しました（広報おおの2026年8月号）。",
+      "answer_summary": "クラブ活動等の移動は公共交通、貸切バス、保護者送迎を基本とし、地域クラブは学校管理下ではないため教育委員会は関与していないと答えました。各クラブの運営負担金は今年度増額したが、今後も検討していくとしました。クマ対策では、緊急銃猟マニュアル運用と捕獲者出動手当は4月より3町で統一対応とし、関係区長や猟友会等へ情報提供していると答えました。防災ラジオと屋外防災行政無線は定時・臨時・緊急放送に分類し、運用基準の見直しを検討していると答えました（議会だよりNo.201）。",
       "notice_only": false,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3667/No.201.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "井上保子",
+      "member_name": "野網義一",
       "faction": null,
       "topics": [
-        "男女共同参画における女性へのヘルスケアへの理解について"
+        "大津谷公園（宮地地区農村基盤総合整備事業）の改善を",
+        "願成寺町営住宅（空き家26戸）目的外使用で入居増を",
+        "宮地小の複式学級の解消を小規模特認校制度の導入で"
       ],
-      "answer_summary": "女性管理職の割合は全国平均を上回る一方、心身の不調を訴える女性職員も一定数いるとして、女性以外の管理職の理解はもちろん組織全体の理解と配慮を促す研修の実施を検討すると答えました。女性自身が身体や健康管理の知識を習得できるよう、専門講師による管理職・女性職員対象の研修会開催も検討するとしました（広報おおの2026年8月号）。",
+      "answer_summary": "大津谷公園は次年度以降に樹木等の伐採・剪定を行い、使用できないベンチは撤去、トイレは不具合等があれば修繕対応し、更新も含め検討すると答えました。願成寺町営住宅は72戸中26戸が空き家で、真に住宅を必要とする方が入居できる環境を維持しつつ、目的外使用は他市町の事例も参考に検討するとし、即入居可能なのは4戸と答えました。小規模特認校制度については、通学区域の決定は町教育委員会の専決事項であり、メリットがあるか議論していると答えました（議会だよりNo.201）。",
       "notice_only": false,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3667/No.201.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-june",
-      "member_name": "久保田かずしげ",
+      "session_id": "r8-sep",
+      "member_name": "岩谷真海",
       "faction": null,
       "topics": [
-        "第七次総合計画に基づく観光振興と名鉄廃線敷活用について"
+        "電子投票導入に向けた検討を"
       ],
-      "answer_summary": "黒野駅レールパークを起点とする名鉄廃線敷整備を進め、大野小学校西側までの自転車歩行者道が完成し、中之元方面は太陽光パネル活用が有効として推進中と答えました。トレッキング・サイクリングコース延長には課題もあり、立地適正化計画や学校づくり基本計画にも配慮して廃線敷のあり方を検討するとしました。財源は国の地域未来交付金や企業版ふるさと納税、クラウドファンディング等の活用可能性を横断的に調査研究すると答えました（広報おおの2026年8月号）。",
+      "answer_summary": "電子投票は投票所へ出向きタブレットで候補者を選択する方式で、開票はUSBメモリーにより2万票を7分程度で集計でき、無効票や疑問票がなくなると説明しました。費用は機器のリース代等で800万円程度、国の特別交付税が750万円程度見込めるとし、令和8年度中に条例制定をし、令和10年予定の町議会議員選挙・町長選挙において電子投票を実施できるよう進めていくと答えました。有権者への広報として、事前に電子投票を体験する日を数日間設ける予定としました（議会だよりNo.202）。",
       "notice_only": false,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202608_0723_p17-23.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "長沼健治郎",
-      "faction": null,
-      "topics": [
-        "人口減少に伴う8がけ社会に向けて行政サービスを上手にスリム化するスマートシュリンク（賢く縮む）という視点の必要性について",
-        "学校統合におけるスクールバスの町内循環バスへの利用拡大について"
-      ],
-      "answer_summary": "人口減少に対応したまちづくりが必要として、こども園統廃合や学校づくりプロジェクト、西美濃地域での行政事務共同化・効率化、デジタル技術やAI活用による事務効率化を進めると答えました。スクールバスの循環バス活用は車両有効活用につながる一方、デマンドタクシー利用者の約90％が70歳以上で自宅前利用のニーズが高いため現状では難しいとし、町民意見を伺いながら選択肢の一つとして総合的に検討するとしました（広報おおの2026年11月号）。",
-      "notice_only": false,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3736/No.202.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-september",
-      "member_name": "宇佐美みやこ",
+      "session_id": "r8-sep",
+      "member_name": "八田隆士",
       "faction": null,
       "topics": [
-        "大野町の空家等対策計画について"
+        "住民サービスの向上",
+        "命を守る先手の安全・防災対策"
       ],
-      "answer_summary": "令和7年の空家数は297件で2年間で29件増加し、所有者の高齢化や相続人不在などで管理・利活用が困難なことが課題としました。管理不全空家には所有者へ適正管理を依頼し法令に基づく対応と早期発見・早期対応に努め、空家等管理活用支援法人と連携した相談会や空家バンク登録促進、改修・除却補助（令和7年度は改修1件・除却3件）を進めると答えました。「住まいのエンディングノート」活用など発生予防から利活用・除却まで一体的に取り組むとしました（広報おおの2026年11月号）。",
+      "answer_summary": "コンビニ交付の利用率は令和6年度15.96％で全国平均27.6％を下回っており、利用方法が分からないことが要因の一つと分析し、広報や窓口での周知、実機を使った体験の機会を設けることも有効と考えると答えました。台風等では気象情報を踏まえ教育委員会と校長会が協議して臨時休校等を決定し、猛暑対策では小学1年生への日傘支給に加え特別教室への空調機設置を進めるとしました。災害時協力井戸は今年度から井戸の現況調査を進めており、登録・公表や要綱整備を含め前向きに検討すると答えました（議会だよりNo.202）。",
       "notice_only": false,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3736/No.202.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-september",
-      "member_name": "国枝利樹",
+      "session_id": "r8-sep",
+      "member_name": "森政郎",
       "faction": null,
       "topics": [
-        "特別職等の報酬について",
-        "防犯対策について"
+        "大規模災害対策",
+        "池田山断層の直下型地震対策",
+        "クマ被害対策"
       ],
-      "answer_summary": "特別職報酬等審議会は直近15年間で8回開催したが、常勤特別職給与と議員報酬は平成23年度の「現状維持」答申以降諮問しておらず、今後は職責・財政状況・近隣動向を踏まえ審議会に現状を報告して報酬等の見直しを含め意見を伺うと答えました。防犯では、防災行政無線・配信メール・情報アプリでの注意喚起、防犯カメラ9台設置、見守り活動やパトロールを示し、自治会等の防犯カメラ補助制度の創設検討と、地域防犯活動への財政的支援を含めた前向きな検討を答えました（広報おおの2026年11月号）。",
+      "answer_summary": "洪水ハザードマップは一級河川の浸水を想定し、杭瀬川は概ね千年に1回規模の降雨（1日総雨量812mm）を想定していると答えました。水道施設の耐震化計画は10年間で延長3,138m、工事費5億円の概要が示されました。池田山断層はSランクとされ、直下型地震への備えとして家具固定、食品・飲料水・日用品の備蓄、避難経路の確認を推進し、感震ブレーカー支援制度を県の補助金制度を早期導入していくと答えました。クマ被害対策ではパトロール継続と箱罠・監視用トレイルカメラ設置、個体数調査は来年度から国が実施し、生息分布・推定個体数・捕獲目標数で適正な管理体制を図るとしました（議会だよりNo.202）。",
       "notice_only": false,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3736/No.202.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-september",
-      "member_name": "ひろせ一彦",
+      "session_id": "r8-sep",
+      "member_name": "野網義一",
       "faction": null,
       "topics": [
-        "小・中学校の体育館への空調設備設置について"
+        "熊本地震を教訓として（避難所の食事対応・災害時協力井戸の確保、水道の計画的な耐震化、避難所の小学校体育館にエアコン設置、災害ゴミ置き場の確保・車中泊所の確保）",
+        "住民基本台帳の自衛隊への名簿提供除外申請を認めよ"
       ],
-      "answer_summary": "町内小中学校体育館は断熱性能が十分とは言いにくく、トイレ改修は令和9年度までに完了予定で、空調設備も今後対応すべき課題と認識していると答えました。利用頻度が高く避難所収容人数も多い大野中学校体育館について早ければ令和9年度から設計業務に着手し、その後他の学校も補助制度を活用して整備手法・優先順位・事業期間を具体的に検討するとしました（広報おおの2026年11月号）。",
+      "answer_summary": "避難所の食対応はキッチンカー組合と協議中で、給食センターの業務委託業者とは災害時の給食支援を協定済みと答えました。災害対応用井戸を公共施設の敷地内に設置することは有効だが、水質の安全性や停電時に利用可能な手動ポンプの併設等課題が多いため慎重に検討するとしました。体育館のエアコンは必要性は認識しており、どここの体育館から整備するかなど検討すると答えました。車中泊は池田温泉の指定管理者と災害時非常対応は事前協議済み、災害ゴミ置き場は池田公園北側の土地も利用指定して利用するとしました。自衛隊への名簿提供については、町長は自衛隊には公益性があり該当者には案内が行くのでご自身で判断を願うとし、除外申請制度については今後検討すると答えました（議会だよりNo.202）。",
       "notice_only": false,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000003/3736/No.202.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-september",
-      "member_name": "宇野等",
+      "session_id": "r8-dec",
+      "member_name": "河野直人",
       "faction": null,
       "topics": [
-        "立地適正化計画の策定について",
-        "農地の集積化について",
-        "文化財保護政策について"
+        "一般質問（質問項目は公式サイトで未公表）"
       ],
-      "answer_summary": "立地適正化計画は今年度に基礎調査や庁内検討を進め、揖斐郡3町で方向性を共有し揖斐都市計画との整合を図りながら策定に取り組むと答えました。農地集積では、柿栽培面積が10年間で約27％減少したとして、令和9年4月に「（仮称）大野の柿研修センター」を開設し2年間の研修で担い手を育成、廃業希望者と研修生をマッチングして農地継承につなげるとしました。文化財では、古墳群の調査・復元図作成や国史跡指定に向けた調査を進めていると答えました（広報おおの2026年11月号）。",
-      "notice_only": false,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003435.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "林孝英",
+      "faction": null,
+      "topics": [
+        "一般質問（質問項目は公式サイトで未公表）"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003435.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "大西照彦",
+      "faction": null,
+      "topics": [
+        "一般質問（質問項目は公式サイトで未公表）"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003435.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "八田隆士",
+      "faction": null,
+      "topics": [
+        "一般質問（質問項目は公式サイトで未公表）"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003435.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "森政郎",
+      "faction": null,
+      "topics": [
+        "一般質問（質問項目は公式サイトで未公表）"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003435.html",
       "sort_order": 5
     },
     {
-      "session_id": "r8-september",
-      "member_name": "永井啓介",
+      "session_id": "r8-dec",
+      "member_name": "野網義一",
       "faction": null,
       "topics": [
-        "新設校の施設規模と整備時期について",
-        "統廃合後の既存学校施設の利活用について"
+        "一般質問（質問項目は公式サイトで未公表）"
       ],
-      "answer_summary": "児童生徒数は令和8年度1,570人から令和13年度1,057人、令和16年度810人へ減少見込みで、令和14年度には複式学級が生じる見込みとして、小学校1校・中学校1校への再編と小中一貫教育で適正な集団規模を確保すると答えました。既存施設活用は増築や二重投資の課題があり新設を選択し、空き教室は支援教室等に柔軟活用できる施設整備を進めるとしました。既存施設・跡地は令和8年度策定の基本計画後に地域ヒアリングや検討委員会で利活用・解体・跡地整備を幅広く検討すると答えました（広報おおの2026年11月号）。",
-      "notice_only": false,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000003435.html",
       "sort_order": 6
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "久保田かずしげ",
-      "faction": null,
-      "topics": [
-        "状況に応じた交通安全施設について",
-        "未利用施設の活用方針と統一的な基準に基づく施設使用料の検証について",
-        "総合教育会議の行政情報公開について"
-      ],
-      "answer_summary": "交通量は全国道路・街路交通情勢調査で把握し事故状況は揖斐警察署等と共有しているとして、東海環状自動車道開通等による交通流変化を踏まえ、矢印信号機の撤去・変更を含め見直しを進めると答えました。用途廃止施設は転用・集約化・売却・賃貸・解体を含め方向性を検討し、使用料・手数料は公共性・受益性・コストに基づく統一的な考え方で見直しを検討するとしました。総合教育会議は原則公開で議事録公表が定められており、開催日時・場所の事前周知を進めると答えました（広報おおの2026年11月号）。",
-      "notice_only": false,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202611_1022_p18-25.pdf",
-      "sort_order": 7
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "野村光宣",
-      "role": "議長",
+      "name": "八田隆士",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
     },
     {
       "seat_number": 2,
-      "name": "国枝利樹",
-      "role": "副議長",
+      "name": "林孝英",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
     },
     {
       "seat_number": 3,
-      "name": "井上保子",
+      "name": "河野直人",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
     },
     {
       "seat_number": 4,
-      "name": "長沼健治郎",
+      "name": "内藤孝義",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
     },
     {
       "seat_number": 5,
-      "name": "宇野等",
+      "name": "大西照彦",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
     },
     {
       "seat_number": 6,
-      "name": "ひろせ一彦",
-      "role": null,
+      "name": "重綱秀次",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
     },
     {
       "seat_number": 7,
-      "name": "山川満",
+      "name": "森政郎",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
     },
     {
       "seat_number": 8,
-      "name": "永井啓介",
-      "role": null,
+      "name": "臼井幹夫",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
     },
     {
       "seat_number": 9,
-      "name": "宇佐美みやこ",
+      "name": "岩谷真海",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
     },
     {
       "seat_number": 10,
-      "name": "久保田かずしげ",
-      "role": "監査委員",
+      "name": "野網義一",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/212/koho-ono_202606_0522_p17.pdf"
+      "source_url": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
     }
   ]
 }
