@@ -1,1185 +1,675 @@
 {
   "sessions": [
     {
-      "id": "r8-april",
-      "name": "令和8年第2回神戸町議会臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-04-21",
-      "ends_on": "2026-04-21",
+      "id": "r8-may-extra",
+      "name": "令和8年第2回臨時会（5月）",
+      "kind": "extraordinary",
+      "starts_on": "2026-05-08",
+      "ends_on": "2026-05-08",
       "status": "held",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/kaigiroku-parliament/post0073280/",
       "sort_order": 1,
-      "summary": "令和8年度の流れ：4月21日の第2回臨時会（議長・副議長選挙）、6月15日〜25日の第3回定例会、9月7日〜17日の第4回定例会（令和7年度決算認定）、12月7日〜17日の第5回定例会と続き、令和9年3月定例会が開催予定です。第2回臨時会は4月21日の1日間で、専決処分の承認3件、議長・副議長の選挙、委員会委員の選任、安八郡広域連合議会議員の選挙、監査委員の選任同意の計10件を審議しました。議長選挙は投票総数10票・有効6票・無効4票で宮嶋健太郎議員が、副議長選挙も有効6票・無効4票で飯沼満議員が当選しました。一般質問はありません。議員別賛否は公式サイトで公表されていません。"
+      "summary": "令和8年度（2026年4月〜2027年3月）の輪之内町議会は、5月8日の第2回臨時会、6月2日〜10日の第2回定例会、9月8日〜18日の第3回定例会、12月の第4回定例会が開かれ、次は令和9年3月の第1回定例会が予定されています。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。 この臨時会では上野賢二議員が再び議長に選ばれました（議長挨拶、令和8年5月8日付）。提出議案・議決結果は公式サイト「会議の結果について」に掲載されていますが、本seed作成時点ではPDF本文の転記ができておらず、議案は転記待ちです。"
     },
     {
       "id": "r8-june",
-      "name": "令和8年第3回神戸町議会定例会（6月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-06-15",
-      "ends_on": "2026-06-25",
+      "name": "令和8年第2回定例会（6月）",
+      "kind": "regular",
+      "starts_on": "2026-06-02",
+      "ends_on": "2026-06-10",
       "status": "held",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
       "sort_order": 2,
-      "summary": "令和8年度の流れ：4月21日の第2回臨時会（議長・副議長選挙）、6月15日〜25日の第3回定例会、9月7日〜17日の第4回定例会（令和7年度決算認定）、12月7日〜17日の第5回定例会と続き、令和9年3月定例会が開催予定です。第3回定例会は6月15日から25日までの11日間で、工事請負契約、条例改正、一般会計補正予算（第1号）、繰越計算書等の報告4件、農業委員会委員の任命同意14件、町民体育館特別委員会の設置など計27件を収録し、いずれも原案どおり可決・同意・報告済みとなりました。一般質問は6月24日に小川榮一議員と鈴木愛子議員の2人が行いました。答弁要旨は公式会議録に基づきます。議員別賛否は公式サイトで公表されていません。"
+      "summary": "令和8年度（2026年4月〜2027年3月）の輪之内町議会は、5月8日の第2回臨時会、6月2日〜10日の第2回定例会、9月8日〜18日の第3回定例会、12月の第4回定例会が開かれ、次は令和9年3月の第1回定例会が予定されています。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。 6月定例会では議第27号から議第35号までの9件が審議され、農業委員会委員の任命同意、一般会計・国民健康保険の補正予算、条例改正などが同意・可決されました。一般質問は6人が登壇しました（議会だより151号、2026年8月）。一般質問の通告内容と答弁要旨は転記待ちです。"
     },
     {
-      "id": "r8-sept",
-      "name": "令和8年第4回神戸町議会定例会（9月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-09-07",
-      "ends_on": "2026-09-17",
+      "id": "r8-september",
+      "name": "令和8年第3回定例会（9月）",
+      "kind": "regular",
+      "starts_on": "2026-09-08",
+      "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "sort_order": 3,
-      "summary": "令和8年度の流れ：4月21日の第2回臨時会（議長・副議長選挙）、6月15日〜25日の第3回定例会、9月7日〜17日の第4回定例会（令和7年度決算認定）、12月7日〜17日の第5回定例会と続き、令和9年3月定例会が開催予定です。第4回定例会は9月7日から17日までの11日間で、令和7年度各会計決算7件を全会一致で認定し、一般会計補正予算（第2号）など、議会だよりNo.198（令和8年11月1日号）で確認できた17件を収録しています（会議録は公式サイトで未公表のため、議案番号と最終日追加案件の一部は未確認で、件数は収録できた範囲です）。一般質問は飯沼満議員、小川榮一議員、大場光晴議員、鈴木愛子議員の4人が行い、質問項目は議会だよりNo.198に基づきますが、答弁要旨は縦組みPDFのため目視転記待ちです。議員別賛否は公式サイトで公表されていません。"
+      "summary": "令和8年度（2026年4月〜2027年3月）の輪之内町議会は、5月8日の第2回臨時会、6月2日〜10日の第2回定例会、9月8日〜18日の第3回定例会、12月の第4回定例会が開かれ、次は令和9年3月の第1回定例会が予定されています。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。 9月定例会では議第36号から議第52号までの17件が審議され、令和7年度各会計決算の認定、補正予算、条例改正、大吉新田防災拠点整備工事の請負契約などが同意・可決・認定されました。一般質問は6人が登壇しました（議会だより152号、2026年11月）。答弁要旨は議会だより152号からの転記待ちです。"
     },
     {
-      "id": "r8-dec",
-      "name": "令和8年第5回神戸町議会定例会（12月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-12-07",
-      "ends_on": "2026-12-17",
+      "id": "r8-december",
+      "name": "令和8年第4回定例会（12月）",
+      "kind": "regular",
+      "starts_on": null,
+      "ends_on": null,
       "status": "held",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/osirase/post0067432/",
       "sort_order": 4,
-      "summary": "令和8年度の流れ：4月21日の第2回臨時会（議長・副議長選挙）、6月15日〜25日の第3回定例会、9月7日〜17日の第4回定例会（令和7年度決算認定）、12月7日〜17日の第5回定例会と続き、令和9年3月定例会が開催予定です。第5回定例会は、議会だよりNo.198のお知らせでは12月7日開会・12月16日一般質問・12月17日議案審議の日程でした。会議録と議会だより次号が公式サイトで未公表のため、議案・一般質問者は未収録です。議員別賛否は公式サイトで公表されていません。"
+      "summary": "令和8年度（2026年4月〜2027年3月）の輪之内町議会は、5月8日の第2回臨時会、6月2日〜10日の第2回定例会、9月8日〜18日の第3回定例会、12月の第4回定例会が開かれ、次は令和9年3月の第1回定例会が予定されています。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。 12月定例会の議決結果と一般質問通告一覧は公式サイトに掲載されていますが、本seed作成時点ではPDF本文の転記ができておらず、会期・議案・一般質問は転記待ちです。会議録は公式サイトの令和8年会議録一覧にまだ掲載されていません（9月分まで）。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年3月定例会",
-      "kind": "定例会",
+      "name": "令和9年第1回定例会（3月・予定）",
+      "kind": "regular",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.godo.gifu.jp/",
+      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/",
       "sort_order": 5,
-      "summary": "令和8年度の流れ：4月21日の第2回臨時会（議長・副議長選挙）、6月15日〜25日の第3回定例会、9月7日〜17日の第4回定例会（令和7年度決算認定）、12月7日〜17日の第5回定例会と続き、令和9年3月定例会が開催予定です。令和9年3月定例会は開催予定としてのみ掲載します。日程・議案・質問者は公式サイトで未公表です。"
+      "summary": "令和8年度（2026年4月〜2027年3月）の輪之内町議会は、5月8日の第2回臨時会、6月2日〜10日の第2回定例会、9月8日〜18日の第3回定例会、12月の第4回定例会が開かれ、次は令和9年3月の第1回定例会が予定されています。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。 令和9年3月の定例会は開催予定としてのみ掲載し、議案等の資料は入れていません。日程は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "godo-r8-april-01",
-      "session_id": "r8-april",
-      "number_label": "報第3号",
-      "kind": "報告（専決処分）",
-      "title": "令和7年度神戸町一般会計補正予算（専決第2号）の専決処分の承認について",
-      "result": "原案承認",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "id": "wanouchi-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議第27号",
+      "kind": "議案",
+      "title": "輪之内町農業委員会委員の任命同意について",
+      "result": "同意（6月2日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "godo-r8-april-02",
-      "session_id": "r8-april",
-      "number_label": "報第4号",
-      "kind": "報告（専決処分）",
-      "title": "神戸町税条例の一部を改正する条例の専決処分の承認について",
-      "result": "原案承認",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
+      "id": "wanouchi-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議第28号",
+      "kind": "議案",
+      "title": "令和８年度 輪之内町一般会計補正予算（第1号）",
+      "result": "可決（6月10日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "godo-r8-april-03",
-      "session_id": "r8-april",
-      "number_label": "報第5号",
-      "kind": "報告（専決処分）",
-      "title": "神戸町国民健康保険税条例の一部を改正する条例の専決処分の承認について",
-      "result": "原案承認",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "godo-r8-april-04",
-      "session_id": "r8-april",
-      "number_label": "選第1号",
-      "kind": "選挙・選任",
-      "title": "議長の選挙について",
-      "result": "宮嶋健太郎議員が当選（有効6票・無効4票）",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "godo-r8-april-05",
-      "session_id": "r8-april",
-      "number_label": "選第2号",
-      "kind": "選挙・選任",
-      "title": "副議長の選挙について",
-      "result": "飯沼満議員が当選（有効6票・無効4票）",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "godo-r8-april-06",
-      "session_id": "r8-april",
-      "number_label": "選第3号",
-      "kind": "選挙・選任",
-      "title": "議会運営委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "godo-r8-april-07",
-      "session_id": "r8-april",
-      "number_label": "選第4号",
-      "kind": "選挙・選任",
-      "title": "広報編集特別委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "godo-r8-april-08",
-      "session_id": "r8-april",
-      "number_label": "選第5号",
-      "kind": "選挙・選任",
-      "title": "議会改革特別委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "godo-r8-april-09",
-      "session_id": "r8-april",
-      "number_label": "選第6号",
-      "kind": "選挙・選任",
-      "title": "安八郡広域連合議会議員の選挙について",
-      "result": "林利雄議員・小川榮一議員・宮嶋健太郎議員が当選",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "godo-r8-april-10",
-      "session_id": "r8-april",
-      "number_label": "議第28号",
-      "kind": "議案",
-      "title": "監査委員の選任について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "godo-r8-june-01",
+      "id": "wanouchi-r8-june-03",
       "session_id": "r8-june",
       "number_label": "議第29号",
       "kind": "議案",
-      "title": "中央公民館大規模改修工事の請負変更契約について",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "title": "令和８年度輪之内町国民健康保険事業特別会計補正予算（第１号）",
+      "result": "可決（6月10日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
       "source_is_pdf": true,
-      "sort_order": 1
+      "sort_order": 3
     },
     {
-      "id": "godo-r8-june-02",
+      "id": "wanouchi-r8-june-04",
       "session_id": "r8-june",
       "number_label": "議第30号",
       "kind": "議案",
-      "title": "南平野小学校屋内運動場空調機器設置工事の請負契約について",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "godo-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "議第31号",
-      "kind": "議案",
-      "title": "下水管布設（R8補・面整備）第2工区工事の請負契約について",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "godo-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議第32号",
-      "kind": "議案",
-      "title": "神戸町印鑑条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "title": "輪之内町公共施設等総合管理計画検討委員会設置条例の一部を改正する条例について",
+      "result": "可決（6月2日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "godo-r8-june-05",
+      "id": "wanouchi-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "議第33号",
+      "number_label": "議第31号",
       "kind": "議案",
-      "title": "神戸町税条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "title": "輪之内町印鑑条例の一部を改正する条例について",
+      "result": "可決（6月2日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "godo-r8-june-06",
+      "id": "wanouchi-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "議第34号",
+      "number_label": "議第32号",
       "kind": "議案",
-      "title": "令和8年度神戸町一般会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "title": "輪之内町職員の特殊勤務手当に関する条例の一部を改正する条例について",
+      "result": "可決（6月2日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "godo-r8-june-07",
+      "id": "wanouchi-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "報第6号",
-      "kind": "報告",
-      "title": "令和7年度神戸町一般会計繰越明許費に係る繰越計算書について",
-      "result": "報告済み",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "number_label": "議第33号",
+      "kind": "議案",
+      "title": "輪之内町廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
+      "result": "可決（6月2日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "godo-r8-june-08",
+      "id": "wanouchi-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "報第7号",
-      "kind": "報告",
-      "title": "令和7年度神戸町一般会計継続費繰越計算書について",
-      "result": "報告済み",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "number_label": "議第34号",
+      "kind": "議案",
+      "title": "輪之内町消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "可決（6月2日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "godo-r8-june-09",
+      "id": "wanouchi-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "報第8号",
-      "kind": "報告",
-      "title": "令和7年度神戸町水道事業会計予算繰越計算書について",
-      "result": "報告済み",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "number_label": "議第35号",
+      "kind": "議案",
+      "title": "町の字区域の変更について",
+      "result": "可決（6月2日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "godo-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "報第9号",
-      "kind": "報告",
-      "title": "令和7年度神戸町土地開発公社事業経営状況について",
-      "result": "報告済み",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "godo-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議第35号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "godo-r8-june-12",
-      "session_id": "r8-june",
+      "id": "wanouchi-r8-september-01",
+      "session_id": "r8-september",
       "number_label": "議第36号",
       "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "godo-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "議第37号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "godo-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "議第38号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "godo-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "議第39号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "godo-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "議第40号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "godo-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "議第41号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "godo-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "議第42号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "godo-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "議第43号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "godo-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "議第44号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "godo-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "議第45号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "godo-r8-june-22",
-      "session_id": "r8-june",
-      "number_label": "議第46号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "godo-r8-june-23",
-      "session_id": "r8-june",
-      "number_label": "議第47号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "godo-r8-june-24",
-      "session_id": "r8-june",
-      "number_label": "議第48号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "godo-r8-june-25",
-      "session_id": "r8-june",
-      "number_label": "選第7号",
-      "kind": "選挙・選任",
-      "title": "岐阜県後期高齢者医療広域連合議会議員の選挙について",
-      "result": "藤井弘之町長が当選",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "godo-r8-june-26",
-      "session_id": "r8-june",
-      "number_label": "町議第1号",
-      "kind": "議員提出議案",
-      "title": "町民体育館特別委員会の設置について",
-      "result": "設置決定",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "godo-r8-june-27",
-      "session_id": "r8-june",
-      "number_label": "選第8号",
-      "kind": "選挙・選任",
-      "title": "町民体育館特別委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "godo-r8-sept-01",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "報告（専決処分）",
-      "title": "専決処分の承認について（件名は議会だよりNo.198で確認できず、会議録公表待ち）",
-      "result": "原案承認",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "result": "同意（9月8日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "godo-r8-sept-02",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "議第37号",
       "kind": "議案",
-      "title": "令和8年度神戸町一般会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "輪之内町教育委員会委員の任命につき同意を求める事について",
+      "result": "同意（9月8日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "godo-r8-sept-03",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "議第38号",
       "kind": "議案",
-      "title": "令和8年度神戸町国民健康保険特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "令和８年度輪之内町一般会計補正予算(第２号)について",
+      "result": "可決（9月18日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "godo-r8-sept-04",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "議第39号",
       "kind": "議案",
-      "title": "認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "令和８年度輪之内町国民健康保険事業特別会計補正予算（第2号）",
+      "result": "可決（9月18日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "godo-r8-sept-05",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議第40号",
       "kind": "議案",
-      "title": "家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "令和７年度輪之内町一般会計歳入歳出決算の認定について",
+      "result": "認定（9月18日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "godo-r8-sept-06",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議第41号",
       "kind": "議案",
-      "title": "特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "令和７年度輪之内町国民健康保険事業特別会計歳入歳出決算の認定について",
+      "result": "認定（9月18日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "godo-r8-sept-07",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議第42号",
       "kind": "議案",
-      "title": "乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "令和７年度輪之内町後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "認定（9月18日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "godo-r8-sept-08",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議第43号",
       "kind": "議案",
-      "title": "令和7年度神戸町水道事業会計未処分利益剰余金の処分について",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "令和７年度輪之内町児童発達支援事業特別会計歳入歳出決算の認定について",
+      "result": "認定（9月18日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "godo-r8-sept-09",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議第44号",
       "kind": "議案",
-      "title": "令和7年度神戸町一般会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "令和7年度輪之内町水道事業会計決算の認定及び剰余金処分について",
+      "result": "認定（9月18日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "godo-r8-sept-10",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議第45号",
       "kind": "議案",
-      "title": "令和7年度神戸町国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "（件名は公式議決結果PDFの転記待ち）",
+      "result": "結果は公式議決結果PDFの転記待ち",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "godo-r8-sept-11",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議第46号",
       "kind": "議案",
-      "title": "令和7年度神戸町後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "輪之内町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "result": "可決（9月8日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "godo-r8-sept-12",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議第47号",
       "kind": "議案",
-      "title": "令和7年度神戸町障がい福祉サービス事業特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "輪之内町職員の特殊勤務手当に関する条例の一部を改正する条例について",
+      "result": "可決（9月8日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "godo-r8-sept-13",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議第48号",
       "kind": "議案",
-      "title": "令和7年度神戸町学校給食事業特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "輪之内町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決（9月8日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "godo-r8-sept-14",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議第49号",
       "kind": "議案",
-      "title": "令和7年度神戸町水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "特定教育･保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "result": "可決（9月8日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "godo-r8-sept-15",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議第50号",
       "kind": "議案",
-      "title": "令和7年度神戸町下水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "輪之内町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決（9月8日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "godo-r8-sept-16",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
+      "id": "wanouchi-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議第51号",
       "kind": "議案",
-      "title": "教育委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "title": "輪之内町企業立地促進条例の一部を改正する条例",
+      "result": "可決（9月18日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "godo-r8-sept-17",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "派遣",
-      "title": "議員派遣について",
-      "result": "原案可決",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "id": "wanouchi-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議第52号",
+      "kind": "議案",
+      "title": "大吉新田防災拠点整備工事（３期工事）請負契約の締結について",
+      "result": "可決（9月8日）",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "godo-r8-april-01",
+      "bill_id": "wanouchi-r8-june-01",
       "level": "normal",
-      "summary": "「令和7年度神戸町一般会計補正予算（専決第2号）の専決処分の承認について」は、令和8年第2回神戸町議会臨時会の公式資料に報第3号として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度神戸町一般会計補正予算（専決第2号）の専決処分の承認について」は、令和8年第2回神戸町議会臨時会の公式資料に報第3号として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "summary": "令和8年第2回定例会（6月）の議第27号「輪之内町農業委員会委員の任命同意について」です。議決結果は「同意（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第2回定例会（6月）の議第27号「輪之内町農業委員会委員の任命同意について」です。議決結果は「同意（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
     },
     {
-      "bill_id": "godo-r8-april-02",
+      "bill_id": "wanouchi-r8-june-02",
       "level": "normal",
-      "summary": "「神戸町税条例の一部を改正する条例の専決処分の承認について」は、令和8年第2回神戸町議会臨時会の公式資料に報第4号として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「神戸町税条例の一部を改正する条例の専決処分の承認について」は、令和8年第2回神戸町議会臨時会の公式資料に報第4号として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "summary": "令和8年第2回定例会（6月）の議第28号「令和８年度 輪之内町一般会計補正予算（第1号）」です。議決結果は「可決（6月10日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第2回定例会（6月）の議第28号「令和８年度 輪之内町一般会計補正予算（第1号）」です。議決結果は「可決（6月10日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
     },
     {
-      "bill_id": "godo-r8-april-03",
+      "bill_id": "wanouchi-r8-june-03",
       "level": "normal",
-      "summary": "「神戸町国民健康保険税条例の一部を改正する条例の専決処分の承認について」は、令和8年第2回神戸町議会臨時会の公式資料に報第5号として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「神戸町国民健康保険税条例の一部を改正する条例の専決処分の承認について」は、令和8年第2回神戸町議会臨時会の公式資料に報第5号として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "summary": "令和8年第2回定例会（6月）の議第29号「令和８年度輪之内町国民健康保険事業特別会計補正予算（第１号）」です。議決結果は「可決（6月10日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第2回定例会（6月）の議第29号「令和８年度輪之内町国民健康保険事業特別会計補正予算（第１号）」です。議決結果は「可決（6月10日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
     },
     {
-      "bill_id": "godo-r8-april-04",
+      "bill_id": "wanouchi-r8-june-04",
       "level": "normal",
-      "summary": "「議長の選挙について」は、令和8年第2回神戸町議会臨時会の公式資料に選第1号として掲載されています。結果は「宮嶋健太郎議員が当選（有効6票・無効4票）」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「議長の選挙について」は、令和8年第2回神戸町議会臨時会の公式資料に選第1号として掲載されています。結果は「宮嶋健太郎議員が当選（有効6票・無効4票）」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "summary": "令和8年第2回定例会（6月）の議第30号「輪之内町公共施設等総合管理計画検討委員会設置条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第2回定例会（6月）の議第30号「輪之内町公共施設等総合管理計画検討委員会設置条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
     },
     {
-      "bill_id": "godo-r8-april-05",
+      "bill_id": "wanouchi-r8-june-05",
       "level": "normal",
-      "summary": "「副議長の選挙について」は、令和8年第2回神戸町議会臨時会の公式資料に選第2号として掲載されています。結果は「飯沼満議員が当選（有効6票・無効4票）」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「副議長の選挙について」は、令和8年第2回神戸町議会臨時会の公式資料に選第2号として掲載されています。結果は「飯沼満議員が当選（有効6票・無効4票）」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "summary": "令和8年第2回定例会（6月）の議第31号「輪之内町印鑑条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第2回定例会（6月）の議第31号「輪之内町印鑑条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
     },
     {
-      "bill_id": "godo-r8-april-06",
+      "bill_id": "wanouchi-r8-june-06",
       "level": "normal",
-      "summary": "「議会運営委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に選第3号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「議会運営委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に選第3号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "summary": "令和8年第2回定例会（6月）の議第32号「輪之内町職員の特殊勤務手当に関する条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第2回定例会（6月）の議第32号「輪之内町職員の特殊勤務手当に関する条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
     },
     {
-      "bill_id": "godo-r8-april-07",
+      "bill_id": "wanouchi-r8-june-07",
       "level": "normal",
-      "summary": "「広報編集特別委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に選第4号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「広報編集特別委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に選第4号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "summary": "令和8年第2回定例会（6月）の議第33号「輪之内町廃棄物の処理及び清掃に関する条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第2回定例会（6月）の議第33号「輪之内町廃棄物の処理及び清掃に関する条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
     },
     {
-      "bill_id": "godo-r8-april-08",
+      "bill_id": "wanouchi-r8-june-08",
       "level": "normal",
-      "summary": "「議会改革特別委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に選第5号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「議会改革特別委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に選第5号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "summary": "令和8年第2回定例会（6月）の議第34号「輪之内町消防団員等公務災害補償条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第2回定例会（6月）の議第34号「輪之内町消防団員等公務災害補償条例の一部を改正する条例について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
     },
     {
-      "bill_id": "godo-r8-april-09",
+      "bill_id": "wanouchi-r8-june-09",
       "level": "normal",
-      "summary": "「安八郡広域連合議会議員の選挙について」は、令和8年第2回神戸町議会臨時会の公式資料に選第6号として掲載されています。結果は「林利雄議員・小川榮一議員・宮嶋健太郎議員が当選」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「安八郡広域連合議会議員の選挙について」は、令和8年第2回神戸町議会臨時会の公式資料に選第6号として掲載されています。結果は「林利雄議員・小川榮一議員・宮嶋健太郎議員が当選」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "summary": "令和8年第2回定例会（6月）の議第35号「町の字区域の変更について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第2回定例会（6月）の議第35号「町の字区域の変更について」です。議決結果は「可決（6月2日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.6gikaigiketsu.pdf"
     },
     {
-      "bill_id": "godo-r8-april-10",
+      "bill_id": "wanouchi-r8-september-01",
       "level": "normal",
-      "summary": "「監査委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に議第28号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「監査委員の選任について」は、令和8年第2回神戸町議会臨時会の公式資料に議第28号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第36号「固定資産評価審査委員会委員の選任につき同意を求めることについて」です。議決結果は「同意（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第36号「固定資産評価審査委員会委員の選任につき同意を求めることについて」です。議決結果は「同意（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-01",
+      "bill_id": "wanouchi-r8-september-02",
       "level": "normal",
-      "summary": "「中央公民館大規模改修工事の請負変更契約について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第29号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「中央公民館大規模改修工事の請負変更契約について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第29号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第37号「輪之内町教育委員会委員の任命につき同意を求める事について」です。議決結果は「同意（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第37号「輪之内町教育委員会委員の任命につき同意を求める事について」です。議決結果は「同意（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-02",
+      "bill_id": "wanouchi-r8-september-03",
       "level": "normal",
-      "summary": "「南平野小学校屋内運動場空調機器設置工事の請負契約について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第30号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「南平野小学校屋内運動場空調機器設置工事の請負契約について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第30号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第38号「令和８年度輪之内町一般会計補正予算(第２号)について」です。議決結果は「可決（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第38号「令和８年度輪之内町一般会計補正予算(第２号)について」です。議決結果は「可決（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-03",
+      "bill_id": "wanouchi-r8-september-04",
       "level": "normal",
-      "summary": "「下水管布設（R8補・面整備）第2工区工事の請負契約について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第31号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「下水管布設（R8補・面整備）第2工区工事の請負契約について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第31号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第39号「令和８年度輪之内町国民健康保険事業特別会計補正予算（第2号）」です。議決結果は「可決（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第39号「令和８年度輪之内町国民健康保険事業特別会計補正予算（第2号）」です。議決結果は「可決（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-04",
+      "bill_id": "wanouchi-r8-september-05",
       "level": "normal",
-      "summary": "「神戸町印鑑条例の一部を改正する条例について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第32号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「神戸町印鑑条例の一部を改正する条例について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第32号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第40号「令和７年度輪之内町一般会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第40号「令和７年度輪之内町一般会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-05",
+      "bill_id": "wanouchi-r8-september-06",
       "level": "normal",
-      "summary": "「神戸町税条例の一部を改正する条例について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第33号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「神戸町税条例の一部を改正する条例について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第33号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第41号「令和７年度輪之内町国民健康保険事業特別会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第41号「令和７年度輪之内町国民健康保険事業特別会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-06",
+      "bill_id": "wanouchi-r8-september-07",
       "level": "normal",
-      "summary": "「令和8年度神戸町一般会計補正予算（第1号）」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第34号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和8年度神戸町一般会計補正予算（第1号）」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第34号として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第42号「令和７年度輪之内町後期高齢者医療特別会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第42号「令和７年度輪之内町後期高齢者医療特別会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-07",
+      "bill_id": "wanouchi-r8-september-08",
       "level": "normal",
-      "summary": "「令和7年度神戸町一般会計繰越明許費に係る繰越計算書について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第6号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度神戸町一般会計繰越明許費に係る繰越計算書について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第6号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第43号「令和７年度輪之内町児童発達支援事業特別会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第43号「令和７年度輪之内町児童発達支援事業特別会計歳入歳出決算の認定について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-08",
+      "bill_id": "wanouchi-r8-september-09",
       "level": "normal",
-      "summary": "「令和7年度神戸町一般会計継続費繰越計算書について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第7号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度神戸町一般会計継続費繰越計算書について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第7号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第44号「令和7年度輪之内町水道事業会計決算の認定及び剰余金処分について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第44号「令和7年度輪之内町水道事業会計決算の認定及び剰余金処分について」です。議決結果は「認定（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-09",
+      "bill_id": "wanouchi-r8-september-10",
       "level": "normal",
-      "summary": "「令和7年度神戸町水道事業会計予算繰越計算書について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第8号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度神戸町水道事業会計予算繰越計算書について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第8号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第45号「（件名は公式議決結果PDFの転記待ち）」です。議決結果は「結果は公式議決結果PDFの転記待ち」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第45号「（件名は公式議決結果PDFの転記待ち）」です。議決結果は「結果は公式議決結果PDFの転記待ち」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-10",
+      "bill_id": "wanouchi-r8-september-11",
       "level": "normal",
-      "summary": "「令和7年度神戸町土地開発公社事業経営状況について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第9号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度神戸町土地開発公社事業経営状況について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に報第9号として掲載されています。結果は「報告済み」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第46号「輪之内町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第46号「輪之内町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-11",
+      "bill_id": "wanouchi-r8-september-12",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第35号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第35号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第47号「輪之内町職員の特殊勤務手当に関する条例の一部を改正する条例について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第47号「輪之内町職員の特殊勤務手当に関する条例の一部を改正する条例について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-12",
+      "bill_id": "wanouchi-r8-september-13",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第36号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第36号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第48号「輪之内町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第48号「輪之内町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-13",
+      "bill_id": "wanouchi-r8-september-14",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第37号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第37号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第49号「特定教育･保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第49号「特定教育･保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-14",
+      "bill_id": "wanouchi-r8-september-15",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第38号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第38号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第50号「輪之内町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第50号「輪之内町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-15",
+      "bill_id": "wanouchi-r8-september-16",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第39号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第39号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第51号「輪之内町企業立地促進条例の一部を改正する条例」です。議決結果は「可決（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第51号「輪之内町企業立地促進条例の一部を改正する条例」です。議決結果は「可決（9月18日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     },
     {
-      "bill_id": "godo-r8-june-16",
+      "bill_id": "wanouchi-r8-september-17",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第40号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第40号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
-    },
-    {
-      "bill_id": "godo-r8-june-17",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第41号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第41号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
-    },
-    {
-      "bill_id": "godo-r8-june-18",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第42号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第42号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
-    },
-    {
-      "bill_id": "godo-r8-june-19",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第43号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第43号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
-    },
-    {
-      "bill_id": "godo-r8-june-20",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第44号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第44号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
-    },
-    {
-      "bill_id": "godo-r8-june-21",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第45号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第45号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
-    },
-    {
-      "bill_id": "godo-r8-june-22",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第46号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第46号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
-    },
-    {
-      "bill_id": "godo-r8-june-23",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第47号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第47号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
-    },
-    {
-      "bill_id": "godo-r8-june-24",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第48号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「農業委員会委員の任命について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に議第48号として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
-    },
-    {
-      "bill_id": "godo-r8-june-25",
-      "level": "normal",
-      "summary": "「岐阜県後期高齢者医療広域連合議会議員の選挙について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に選第7号として掲載されています。結果は「藤井弘之町長が当選」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「岐阜県後期高齢者医療広域連合議会議員の選挙について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に選第7号として掲載されています。結果は「藤井弘之町長が当選」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
-    },
-    {
-      "bill_id": "godo-r8-june-26",
-      "level": "normal",
-      "summary": "「町民体育館特別委員会の設置について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に町議第1号として掲載されています。結果は「設置決定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「町民体育館特別委員会の設置について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に町議第1号として掲載されています。結果は「設置決定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
-    },
-    {
-      "bill_id": "godo-r8-june-27",
-      "level": "normal",
-      "summary": "「町民体育館特別委員の選任について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に選第8号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「町民体育館特別委員の選任について」は、令和8年第3回神戸町議会定例会（6月定例会）の公式資料に選第8号として掲載されています。結果は「選任」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-01",
-      "level": "normal",
-      "summary": "「専決処分の承認について（件名は議会だよりNo.198で確認できず、会議録公表待ち）」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「専決処分の承認について（件名は議会だよりNo.198で確認できず、会議録公表待ち）」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案承認」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-02",
-      "level": "normal",
-      "summary": "「令和8年度神戸町一般会計補正予算（第2号）」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和8年度神戸町一般会計補正予算（第2号）」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-03",
-      "level": "normal",
-      "summary": "「令和8年度神戸町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和8年度神戸町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-04",
-      "level": "normal",
-      "summary": "「認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-05",
-      "level": "normal",
-      "summary": "「家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-06",
-      "level": "normal",
-      "summary": "「特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-07",
-      "level": "normal",
-      "summary": "「乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-08",
-      "level": "normal",
-      "summary": "「令和7年度神戸町水道事業会計未処分利益剰余金の処分について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度神戸町水道事業会計未処分利益剰余金の処分について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-09",
-      "level": "normal",
-      "summary": "「令和7年度神戸町一般会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度神戸町一般会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-10",
-      "level": "normal",
-      "summary": "「令和7年度神戸町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度神戸町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-11",
-      "level": "normal",
-      "summary": "「令和7年度神戸町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度神戸町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-12",
-      "level": "normal",
-      "summary": "「令和7年度神戸町障がい福祉サービス事業特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度神戸町障がい福祉サービス事業特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-13",
-      "level": "normal",
-      "summary": "「令和7年度神戸町学校給食事業特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度神戸町学校給食事業特別会計歳入歳出決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-14",
-      "level": "normal",
-      "summary": "「令和7年度神戸町水道事業会計決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度神戸町水道事業会計決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-15",
-      "level": "normal",
-      "summary": "「令和7年度神戸町下水道事業会計決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「令和7年度神戸町下水道事業会計決算の認定について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「認定」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-16",
-      "level": "normal",
-      "summary": "「教育委員会委員の任命について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「教育委員会委員の任命について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案同意」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
-    },
-    {
-      "bill_id": "godo-r8-sept-17",
-      "level": "normal",
-      "summary": "「議員派遣について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "body": "「議員派遣について」は、令和8年第4回神戸町議会定例会（9月定例会）の公式資料に番号は公式サイトで未公表として掲載されています。結果は「原案可決」です。公式資料（神戸町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf"
+      "summary": "令和8年第3回定例会（9月）の議第52号「大吉新田防災拠点整備工事（３期工事）請負契約の締結について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "body": "令和8年第3回定例会（9月）の議第52号「大吉新田防災拠点整備工事（３期工事）請負契約の締結について」です。議決結果は「可決（9月8日）」で、出典は輪之内町公式サイトの議決結果PDFです。議員別の賛否は、公式サイトの議決結果一覧では公表が確認できていないため、賛否表は作成していません。",
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/R8.9gikaigiketsu-1.pdf"
     }
   ],
   "general_questions": [
     {
-      "session_id": "r8-june",
-      "member_name": "小川榮一",
+      "session_id": "r8-september",
+      "member_name": "田中実",
       "faction": null,
       "topics": [
-        "リサイクル拠点施設エコプラザごうどを活用したごみ減量化事業について"
+        "総合防災訓練実施と防災計画内容について",
+        "福束地区・大藪地区防災用堤防階段の新設について",
+        "こども誰でも通園制度の障がい児利用について",
+        "東江川防草シート工事について",
+        "粗大ゴミ個別回収の利用制限について",
+        "スポーツ少年団の地域クラブへの移行について"
       ],
-      "answer_summary": "新しいエコプラザごうどは開館日・時間の拡大で利便性が向上し好評で、1日平均約700人が利用していると答えました。分別場所の分かりにくさや粗大ごみの想定以上の持ち込みには、声かけや搬出回数の増加、ボランティア団体との連絡調整会議で対応し、環境学習施設として小学校の見学や段ボールコンポスト講習会も行っているとしました。旧エコプラザの利活用は協議・検討中と答えました（公式会議録）。",
-      "notice_only": false,
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/4833c2ffeb6281c6eecd84ea71a543e0.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-june",
-      "member_name": "鈴木愛子",
+      "session_id": "r8-september",
+      "member_name": "林日出雄",
       "faction": null,
       "topics": [
-        "2027年問題（家電・照明の省エネ基準引上げ）への現状と対策について",
-        "住民の命に関わる熊対策について"
+        "能登半島地震の教訓を踏まえた感震ブレイカーの設置推進について"
       ],
-      "answer_summary": "公共施設の照明は約6割がLED化済みで、今年度12施設、幼児園は神戸幼児園、小・中学校は令和9年度夏休みから校舎内のLED化を進めると答えました。地域公民館や一般家庭への補助は国の動向や他市町の状況を踏まえた研究課題としました。熊対策は令和8年5月に緊急銃猟対策マニュアルを作成済みで、県・近隣市町と情報を共有し、発見時は対策本部を設置して警察等と連携すると答えました（公式会議録）。",
-      "notice_only": false,
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_3.pdf",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/4833c2ffeb6281c6eecd84ea71a543e0.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "飯沼満",
+      "session_id": "r8-september",
+      "member_name": "浅野重行",
       "faction": null,
       "topics": [
-        "「これからの学校のあり方についての研究」をどのように具体化するか"
+        "防災訓練のあり方について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "小川榮一",
-      "faction": null,
-      "topics": [
-        "「複合災害」から得られた教訓は何か",
-        "学校プール指導の現状と今後について",
-        "主権者教育の取り組みについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "大場光晴",
-      "faction": null,
-      "topics": [
-        "道路照明灯・防犯灯の設置と維持管理について",
-        "狭あい道路の解消について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "notice_only": true,
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/4833c2ffeb6281c6eecd84ea71a543e0.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "鈴木愛子",
+      "session_id": "r8-september",
+      "member_name": "浅野進",
       "faction": null,
       "topics": [
-        "小中学校の教材の備品化と保護者の負担軽減について"
+        "中学校給食費無償化について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/198_01_sanitized.pdf",
+      "notice_only": true,
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/4833c2ffeb6281c6eecd84ea71a543e0.pdf",
       "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "大橋慶裕",
+      "faction": null,
+      "topics": [
+        "小中学校におけるライフジャケット（救命胴衣）着用啓発について",
+        "避難所生活の支援対策について",
+        "地盤沈下、地下水位、地盤収縮の状況から視る町政について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/4833c2ffeb6281c6eecd84ea71a543e0.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "田中政治",
+      "faction": null,
+      "topics": [
+        "輪之内町の情報発信について",
+        "ふるさと納税と特産品開発について",
+        "空家対策について",
+        "防災について",
+        "越境避難について",
+        "輪之内町の将来を見据えた自然環境への取り組みについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/4833c2ffeb6281c6eecd84ea71a543e0.pdf",
+      "sort_order": 6
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "深貝仁則",
-      "role": null,
+      "name": "田中実",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
     },
     {
       "seat_number": 2,
-      "name": "大場光晴",
-      "role": null,
+      "name": "大橋慶裕",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
     },
     {
       "seat_number": 3,
-      "name": "宮嶋健太郎",
-      "role": "議長",
+      "name": "林日出雄",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
     },
     {
       "seat_number": 4,
-      "name": "小川榮一",
-      "role": null,
+      "name": "浅野重行",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
     },
     {
       "seat_number": 5,
-      "name": "西脇博文",
-      "role": null,
+      "name": "浅野進",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
     },
     {
       "seat_number": 6,
-      "name": "林利雄",
-      "role": null,
+      "name": "上野賢二",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0069121/"
     },
     {
       "seat_number": 7,
-      "name": "宮嶋三郎",
-      "role": null,
+      "name": "髙橋愛子",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
-    },
-    {
-      "seat_number": 8,
-      "name": "飯沼満",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
     },
     {
       "seat_number": 9,
-      "name": "宮川一美",
-      "role": null,
+      "name": "田中政治",
+      "role": "議員",
       "faction": null,
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
-    },
-    {
-      "seat_number": 10,
-      "name": "鈴木愛子",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_2.pdf"
+      "source_url": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
     }
   ]
 }
